@@ -1,0 +1,1122 @@
+[0.027s] Invoking command in '/home/wheeltec/wheeltec_ros2/build/nav2_msgs': CMAKE_PREFIX_PATH=/home/wheeltec/wheeltec_ros2/install/nav2_common:/home/wheeltec/wheeltec_ros2/install/yesense_std_ros2:/home/wheeltec/wheeltec_ros2/install/yesense_interface:/home/wheeltec/wheeltec_ros2/install/wheeltec_slam_toolbox:/home/wheeltec/wheeltec_ros2/install/wheeltec_rviz2:/home/wheeltec/wheeltec_ros2/install/wheeltec_rrt_msg:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_urdf:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rtab:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt:/home/wheeltec/wheeltec_ros2/install/turn_on_wheeltec_robot:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_msg:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_kcf:/home/wheeltec/wheeltec_ros2/install/wheeltec_path_follow:/home/wheeltec/wheeltec_ros2/install/wheeltec_nav2:/home/wheeltec/wheeltec_ros2/install/wheeltec_multi:/home/wheeltec/wheeltec_ros2/install/wheeltec_mic_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_mic_msg:/home/wheeltec/wheeltec_ros2/install/wheeltec_joy:/home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver:/home/wheeltec/wheeltec_ros2/install/wheeltec_cartographer:/home/wheeltec/wheeltec_ros2/install/wheeltec_aiui:/home/wheeltec/wheeltec_ros2/install/web_video_server:/home/wheeltec/wheeltec_ros2/install/usb_cam:/home/wheeltec/wheeltec_ros2/install/ublox:/home/wheeltec/wheeltec_ros2/install/ublox_gps:/home/wheeltec/wheeltec_ros2/install/ublox_msgs:/home/wheeltec/wheeltec_ros2/install/ublox_serialization:/home/wheeltec/wheeltec_ros2/install/tts:/home/wheeltec/wheeltec_ros2/install/slam_gmapping:/home/wheeltec/wheeltec_ros2/install/bodyreader:/home/wheeltec/wheeltec_ros2/install/serial:/home/wheeltec/wheeltec_ros2/install/qt_ros_test:/home/wheeltec/wheeltec_ros2/install/orb_slam2_ros:/home/wheeltec/wheeltec_ros2/install/openslam_gmapping:/home/wheeltec/wheeltec_ros2/install/ollama_ros_msgs:/home/wheeltec/wheeltec_ros2/install/nmea_msgs:/home/wheeltec/wheeltec_ros2/install/nav2_bringup:/home/wheeltec/wheeltec_ros2/install/navigation2:/home/wheeltec/wheeltec_ros2/install/nav2_smoother:/home/wheeltec/wheeltec_ros2/install/nav2_dwb_controller:/home/wheeltec/wheeltec_ros2/install/nav2_controller:/home/wheeltec/wheeltec_ros2/install/dwb_plugins:/home/wheeltec/wheeltec_ros2/install/dwb_critics:/home/wheeltec/wheeltec_ros2/install/dwb_core:/home/wheeltec/wheeltec_ros2/install/nav_2d_utils:/home/wheeltec/wheeltec_ros2/install/dwb_msgs:/home/wheeltec/wheeltec_ros2/install/nav_2d_msgs:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_follower:/home/wheeltec/wheeltec_ros2/install/nav2_theta_star_planner:/home/wheeltec/wheeltec_ros2/install/nav2_smac_planner:/home/wheeltec/wheeltec_ros2/install/nav2_rotation_shim_controller:/home/wheeltec/wheeltec_ros2/install/nav2_regulated_pure_pursuit_controller:/home/wheeltec/wheeltec_ros2/install/nav2_planner:/home/wheeltec/wheeltec_ros2/install/nav2_navfn_planner:/home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller:/home/wheeltec/wheeltec_ros2/install/nav2_constrained_smoother:/home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator:/home/wheeltec/wheeltec_ros2/install/nav2_behaviors:/home/wheeltec/wheeltec_ros2/install/nav2_core:/home/wheeltec/wheeltec_ros2/install/nav2_collision_monitor:/home/wheeltec/wheeltec_ros2/install/costmap_queue:/home/wheeltec/wheeltec_ros2/install/nav2_costmap_2d:/home/wheeltec/wheeltec_ros2/install/nav2_voxel_grid:/home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother:/home/wheeltec/wheeltec_ros2/install/nav2_rviz_plugins:/home/wheeltec/wheeltec_ros2/install/nav2_map_server:/home/wheeltec/wheeltec_ros2/install/nav2_lifecycle_manager:/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree:/home/wheeltec/wheeltec_ros2/install/nav2_amcl:/home/wheeltec/wheeltec_ros2/install/nav2_util:/home/wheeltec/wheeltec_ros2/install/nav2_msgs:/home/wheeltec/wheeltec_ros2/install/lslidar_driver:/home/wheeltec/wheeltec_ros2/install/lslidar_msgs:/home/wheeltec/wheeltec_ros2/install/ldlidar_stl_ros2:/home/wheeltec/wheeltec_ros2/install/ldlidar_sl_ros2:/home/wheeltec/wheeltec_ros2/install/bodyreader_msg:/home/wheeltec/wheeltec_ros2/install/astra_camera:/home/wheeltec/wheeltec_ros2/install/astra_camera_msgs:/home/wheeltec/wheeltec_ros2/install/aruco_ros:/home/wheeltec/wheeltec_ros2/install/aruco_msgs:/home/wheeltec/wheeltec_ros2/install/aruco:/home/wheeltec/wheeltec_ros2/install/ackermann_msgs:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake /home/wheeltec/wheeltec_ros2/src/navigation2-humble/nav2_msgs -DCMAKE_INSTALL_PREFIX=/home/wheeltec/wheeltec_ros2/install/nav2_msgs
+[1.141s] -- The C compiler identification is GNU 11.4.0
+[1.141s] -- The CXX compiler identification is GNU 11.4.0
+[1.141s] -- Detecting C compiler ABI info
+[1.141s] -- Detecting C compiler ABI info - done
+[1.141s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.142s] -- Detecting C compile features
+[1.142s] -- Detecting C compile features - done
+[1.142s] -- Detecting CXX compiler ABI info
+[1.142s] -- Detecting CXX compiler ABI info - done
+[1.142s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.142s] -- Detecting CXX compile features
+[1.142s] -- Detecting CXX compile features - done
+[1.142s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.418s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.659s] -- Found nav2_common: 1.1.6 (/home/wheeltec/wheeltec_ros2/install/nav2_common/share/nav2_common/cmake)
+[1.663s] -- Found builtin_interfaces: 1.2.1 (/opt/ros/humble/share/builtin_interfaces/cmake)
+[1.736s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.747s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.767s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.799s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.843s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.895s] -- Found nav_msgs: 4.2.4 (/opt/ros/humble/share/nav_msgs/cmake)
+[2.040s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[2.087s] -- Found action_msgs: 1.2.1 (/opt/ros/humble/share/action_msgs/cmake)
+[2.145s] -- Setting build type to Release as none was specified.
+[4.320s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[7.492s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[9.394s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[9.670s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[9.674s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[10.009s] -- Found PythonLibs: /usr/lib/aarch64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[10.015s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[10.030s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[10.031s] -- Using PYTHON_LIBRARIES: /usr/lib/aarch64-linux-gnu/libpython3.10.so
+[10.282s] -- Found PythonExtra: .so  
+[11.865s] -- Configuring done
+[12.901s] -- Generating done
+[13.090s] -- Build files have been written to: /home/wheeltec/wheeltec_ros2/build/nav2_msgs
+[13.290s] Invoked command in '/home/wheeltec/wheeltec_ros2/build/nav2_msgs' returned '0': CMAKE_PREFIX_PATH=/home/wheeltec/wheeltec_ros2/install/nav2_common:/home/wheeltec/wheeltec_ros2/install/yesense_std_ros2:/home/wheeltec/wheeltec_ros2/install/yesense_interface:/home/wheeltec/wheeltec_ros2/install/wheeltec_slam_toolbox:/home/wheeltec/wheeltec_ros2/install/wheeltec_rviz2:/home/wheeltec/wheeltec_ros2/install/wheeltec_rrt_msg:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_urdf:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rtab:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt:/home/wheeltec/wheeltec_ros2/install/turn_on_wheeltec_robot:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_msg:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_kcf:/home/wheeltec/wheeltec_ros2/install/wheeltec_path_follow:/home/wheeltec/wheeltec_ros2/install/wheeltec_nav2:/home/wheeltec/wheeltec_ros2/install/wheeltec_multi:/home/wheeltec/wheeltec_ros2/install/wheeltec_mic_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_mic_msg:/home/wheeltec/wheeltec_ros2/install/wheeltec_joy:/home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver:/home/wheeltec/wheeltec_ros2/install/wheeltec_cartographer:/home/wheeltec/wheeltec_ros2/install/wheeltec_aiui:/home/wheeltec/wheeltec_ros2/install/web_video_server:/home/wheeltec/wheeltec_ros2/install/usb_cam:/home/wheeltec/wheeltec_ros2/install/ublox:/home/wheeltec/wheeltec_ros2/install/ublox_gps:/home/wheeltec/wheeltec_ros2/install/ublox_msgs:/home/wheeltec/wheeltec_ros2/install/ublox_serialization:/home/wheeltec/wheeltec_ros2/install/tts:/home/wheeltec/wheeltec_ros2/install/slam_gmapping:/home/wheeltec/wheeltec_ros2/install/bodyreader:/home/wheeltec/wheeltec_ros2/install/serial:/home/wheeltec/wheeltec_ros2/install/qt_ros_test:/home/wheeltec/wheeltec_ros2/install/orb_slam2_ros:/home/wheeltec/wheeltec_ros2/install/openslam_gmapping:/home/wheeltec/wheeltec_ros2/install/ollama_ros_msgs:/home/wheeltec/wheeltec_ros2/install/nmea_msgs:/home/wheeltec/wheeltec_ros2/install/nav2_bringup:/home/wheeltec/wheeltec_ros2/install/navigation2:/home/wheeltec/wheeltec_ros2/install/nav2_smoother:/home/wheeltec/wheeltec_ros2/install/nav2_dwb_controller:/home/wheeltec/wheeltec_ros2/install/nav2_controller:/home/wheeltec/wheeltec_ros2/install/dwb_plugins:/home/wheeltec/wheeltec_ros2/install/dwb_critics:/home/wheeltec/wheeltec_ros2/install/dwb_core:/home/wheeltec/wheeltec_ros2/install/nav_2d_utils:/home/wheeltec/wheeltec_ros2/install/dwb_msgs:/home/wheeltec/wheeltec_ros2/install/nav_2d_msgs:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_follower:/home/wheeltec/wheeltec_ros2/install/nav2_theta_star_planner:/home/wheeltec/wheeltec_ros2/install/nav2_smac_planner:/home/wheeltec/wheeltec_ros2/install/nav2_rotation_shim_controller:/home/wheeltec/wheeltec_ros2/install/nav2_regulated_pure_pursuit_controller:/home/wheeltec/wheeltec_ros2/install/nav2_planner:/home/wheeltec/wheeltec_ros2/install/nav2_navfn_planner:/home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller:/home/wheeltec/wheeltec_ros2/install/nav2_constrained_smoother:/home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator:/home/wheeltec/wheeltec_ros2/install/nav2_behaviors:/home/wheeltec/wheeltec_ros2/install/nav2_core:/home/wheeltec/wheeltec_ros2/install/nav2_collision_monitor:/home/wheeltec/wheeltec_ros2/install/costmap_queue:/home/wheeltec/wheeltec_ros2/install/nav2_costmap_2d:/home/wheeltec/wheeltec_ros2/install/nav2_voxel_grid:/home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother:/home/wheeltec/wheeltec_ros2/install/nav2_rviz_plugins:/home/wheeltec/wheeltec_ros2/install/nav2_map_server:/home/wheeltec/wheeltec_ros2/install/nav2_lifecycle_manager:/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree:/home/wheeltec/wheeltec_ros2/install/nav2_amcl:/home/wheeltec/wheeltec_ros2/install/nav2_util:/home/wheeltec/wheeltec_ros2/install/nav2_msgs:/home/wheeltec/wheeltec_ros2/install/lslidar_driver:/home/wheeltec/wheeltec_ros2/install/lslidar_msgs:/home/wheeltec/wheeltec_ros2/install/ldlidar_stl_ros2:/home/wheeltec/wheeltec_ros2/install/ldlidar_sl_ros2:/home/wheeltec/wheeltec_ros2/install/bodyreader_msg:/home/wheeltec/wheeltec_ros2/install/astra_camera:/home/wheeltec/wheeltec_ros2/install/astra_camera_msgs:/home/wheeltec/wheeltec_ros2/install/aruco_ros:/home/wheeltec/wheeltec_ros2/install/aruco_msgs:/home/wheeltec/wheeltec_ros2/install/aruco:/home/wheeltec/wheeltec_ros2/install/ackermann_msgs:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake /home/wheeltec/wheeltec_ros2/src/navigation2-humble/nav2_msgs -DCMAKE_INSTALL_PREFIX=/home/wheeltec/wheeltec_ros2/install/nav2_msgs
+[13.291s] Invoking command in '/home/wheeltec/wheeltec_ros2/build/nav2_msgs': CMAKE_PREFIX_PATH=/home/wheeltec/wheeltec_ros2/install/nav2_common:/home/wheeltec/wheeltec_ros2/install/yesense_std_ros2:/home/wheeltec/wheeltec_ros2/install/yesense_interface:/home/wheeltec/wheeltec_ros2/install/wheeltec_slam_toolbox:/home/wheeltec/wheeltec_ros2/install/wheeltec_rviz2:/home/wheeltec/wheeltec_ros2/install/wheeltec_rrt_msg:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_urdf:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rtab:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt:/home/wheeltec/wheeltec_ros2/install/turn_on_wheeltec_robot:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_msg:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_kcf:/home/wheeltec/wheeltec_ros2/install/wheeltec_path_follow:/home/wheeltec/wheeltec_ros2/install/wheeltec_nav2:/home/wheeltec/wheeltec_ros2/install/wheeltec_multi:/home/wheeltec/wheeltec_ros2/install/wheeltec_mic_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_mic_msg:/home/wheeltec/wheeltec_ros2/install/wheeltec_joy:/home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver:/home/wheeltec/wheeltec_ros2/install/wheeltec_cartographer:/home/wheeltec/wheeltec_ros2/install/wheeltec_aiui:/home/wheeltec/wheeltec_ros2/install/web_video_server:/home/wheeltec/wheeltec_ros2/install/usb_cam:/home/wheeltec/wheeltec_ros2/install/ublox:/home/wheeltec/wheeltec_ros2/install/ublox_gps:/home/wheeltec/wheeltec_ros2/install/ublox_msgs:/home/wheeltec/wheeltec_ros2/install/ublox_serialization:/home/wheeltec/wheeltec_ros2/install/tts:/home/wheeltec/wheeltec_ros2/install/slam_gmapping:/home/wheeltec/wheeltec_ros2/install/bodyreader:/home/wheeltec/wheeltec_ros2/install/serial:/home/wheeltec/wheeltec_ros2/install/qt_ros_test:/home/wheeltec/wheeltec_ros2/install/orb_slam2_ros:/home/wheeltec/wheeltec_ros2/install/openslam_gmapping:/home/wheeltec/wheeltec_ros2/install/ollama_ros_msgs:/home/wheeltec/wheeltec_ros2/install/nmea_msgs:/home/wheeltec/wheeltec_ros2/install/nav2_bringup:/home/wheeltec/wheeltec_ros2/install/navigation2:/home/wheeltec/wheeltec_ros2/install/nav2_smoother:/home/wheeltec/wheeltec_ros2/install/nav2_dwb_controller:/home/wheeltec/wheeltec_ros2/install/nav2_controller:/home/wheeltec/wheeltec_ros2/install/dwb_plugins:/home/wheeltec/wheeltec_ros2/install/dwb_critics:/home/wheeltec/wheeltec_ros2/install/dwb_core:/home/wheeltec/wheeltec_ros2/install/nav_2d_utils:/home/wheeltec/wheeltec_ros2/install/dwb_msgs:/home/wheeltec/wheeltec_ros2/install/nav_2d_msgs:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_follower:/home/wheeltec/wheeltec_ros2/install/nav2_theta_star_planner:/home/wheeltec/wheeltec_ros2/install/nav2_smac_planner:/home/wheeltec/wheeltec_ros2/install/nav2_rotation_shim_controller:/home/wheeltec/wheeltec_ros2/install/nav2_regulated_pure_pursuit_controller:/home/wheeltec/wheeltec_ros2/install/nav2_planner:/home/wheeltec/wheeltec_ros2/install/nav2_navfn_planner:/home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller:/home/wheeltec/wheeltec_ros2/install/nav2_constrained_smoother:/home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator:/home/wheeltec/wheeltec_ros2/install/nav2_behaviors:/home/wheeltec/wheeltec_ros2/install/nav2_core:/home/wheeltec/wheeltec_ros2/install/nav2_collision_monitor:/home/wheeltec/wheeltec_ros2/install/costmap_queue:/home/wheeltec/wheeltec_ros2/install/nav2_costmap_2d:/home/wheeltec/wheeltec_ros2/install/nav2_voxel_grid:/home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother:/home/wheeltec/wheeltec_ros2/install/nav2_rviz_plugins:/home/wheeltec/wheeltec_ros2/install/nav2_map_server:/home/wheeltec/wheeltec_ros2/install/nav2_lifecycle_manager:/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree:/home/wheeltec/wheeltec_ros2/install/nav2_amcl:/home/wheeltec/wheeltec_ros2/install/nav2_util:/home/wheeltec/wheeltec_ros2/install/nav2_msgs:/home/wheeltec/wheeltec_ros2/install/lslidar_driver:/home/wheeltec/wheeltec_ros2/install/lslidar_msgs:/home/wheeltec/wheeltec_ros2/install/ldlidar_stl_ros2:/home/wheeltec/wheeltec_ros2/install/ldlidar_sl_ros2:/home/wheeltec/wheeltec_ros2/install/bodyreader_msg:/home/wheeltec/wheeltec_ros2/install/astra_camera:/home/wheeltec/wheeltec_ros2/install/astra_camera_msgs:/home/wheeltec/wheeltec_ros2/install/aruco_ros:/home/wheeltec/wheeltec_ros2/install/aruco_msgs:/home/wheeltec/wheeltec_ros2/install/aruco:/home/wheeltec/wheeltec_ros2/install/ackermann_msgs:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --build /home/wheeltec/wheeltec_ros2/build/nav2_msgs -- -j6 -l6
+[25.582s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[25.583s] [  1%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[25.583s] [  1%] Built target ament_cmake_python_copy_nav2_msgs
+[25.583s] running egg_info
+[25.583s] creating nav2_msgs.egg-info
+[25.583s] writing nav2_msgs.egg-info/PKG-INFO
+[25.583s] writing dependency_links to nav2_msgs.egg-info/dependency_links.txt
+[25.583s] writing top-level names to nav2_msgs.egg-info/top_level.txt
+[25.584s] writing manifest file 'nav2_msgs.egg-info/SOURCES.txt'
+[25.584s] reading manifest file 'nav2_msgs.egg-info/SOURCES.txt'
+[25.584s] writing manifest file 'nav2_msgs.egg-info/SOURCES.txt'
+[25.584s] [  1%] Built target ament_cmake_python_build_nav2_msgs_egg
+[38.344s] [  1%] Built target nav2_msgs__cpp
+[38.420s] [  1%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/msg/detail/costmap__functions.c.o[0m
+[38.702s] [  2%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/msg/detail/costmap_filter_info__functions.c.o[0m
+[38.972s] [  2%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/msg/detail/speed_limit__functions.c.o[0m
+[39.211s] [  3%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/msg/detail/voxel_grid__functions.c.o[0m
+[39.474s] [  3%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/msg/detail/behavior_tree_status_change__functions.c.o[0m
+[39.762s] [  3%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/msg/detail/behavior_tree_log__functions.c.o[0m
+[40.002s] [  4%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/msg/detail/particle__functions.c.o[0m
+[40.258s] [  4%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/msg/detail/particle_cloud__functions.c.o[0m
+[40.502s] [  4%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/srv/detail/get_costmap__functions.c.o[0m
+[40.836s] [  5%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/srv/detail/is_path_valid__functions.c.o[0m
+[41.198s] [  5%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/srv/detail/clear_costmap_except_region__functions.c.o[0m
+[41.556s] [  6%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/srv/detail/clear_costmap_around_robot__functions.c.o[0m
+[41.910s] [  6%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/srv/detail/clear_entire_costmap__functions.c.o[0m
+[42.258s] [  6%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/srv/detail/manage_lifecycle_nodes__functions.c.o[0m
+[42.629s] [  7%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/srv/detail/load_map__functions.c.o[0m
+[43.006s] [  7%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/srv/detail/save_map__functions.c.o[0m
+[43.401s] [  7%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/action/detail/assisted_teleop__functions.c.o[0m
+[44.586s] [  8%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/action/detail/back_up__functions.c.o[0m
+[45.604s] [  8%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/action/detail/compute_path_to_pose__functions.c.o[0m
+[46.681s] [  9%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/action/detail/compute_path_through_poses__functions.c.o[0m
+[47.872s] [  9%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/action/detail/drive_on_heading__functions.c.o[0m
+[49.050s] [  9%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/action/detail/smooth_path__functions.c.o[0m
+[50.216s] [ 10%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/action/detail/follow_path__functions.c.o[0m
+[51.249s] [ 10%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/action/detail/navigate_to_pose__functions.c.o[0m
+[52.314s] [ 11%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/action/detail/navigate_through_poses__functions.c.o[0m
+[53.391s] [ 11%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/action/detail/wait__functions.c.o[0m
+[54.418s] [ 11%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/action/detail/spin__functions.c.o[0m
+[55.539s] [ 12%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/action/detail/dummy_behavior__functions.c.o[0m
+[56.645s] [ 12%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/action/detail/follow_waypoints__functions.c.o[0m
+[57.776s] [ 12%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/msg/detail/costmap_meta_data__functions.c.o[0m
+[58.043s] [ 12%] [32m[1mLinking C shared library libnav2_msgs__rosidl_generator_c.so[0m
+[58.143s] [ 12%] Built target nav2_msgs__rosidl_generator_c
+[58.165s] [ 13%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[65.926s] [ 13%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/msg/detail/costmap__type_support.cpp.o[0m
+[67.205s] [ 13%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/msg/detail/costmap_meta_data__type_support.cpp.o[0m
+[68.147s] [ 14%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/msg/detail/costmap_filter_info__type_support.cpp.o[0m
+[69.069s] [ 14%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/msg/detail/speed_limit__type_support.cpp.o[0m
+[70.026s] [ 15%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/msg/detail/voxel_grid__type_support.cpp.o[0m
+[71.067s] [ 15%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/msg/detail/behavior_tree_status_change__type_support.cpp.o[0m
+[71.973s] [ 15%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/msg/detail/behavior_tree_log__type_support.cpp.o[0m
+[73.154s] [ 16%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/msg/detail/particle__type_support.cpp.o[0m
+[74.090s] [ 16%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/msg/detail/particle_cloud__type_support.cpp.o[0m
+[75.230s] [ 17%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/srv/detail/get_costmap__type_support.cpp.o[0m
+[76.278s] [ 17%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/srv/detail/is_path_valid__type_support.cpp.o[0m
+[77.434s] [ 17%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/srv/detail/clear_costmap_except_region__type_support.cpp.o[0m
+[78.431s] [ 18%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/srv/detail/clear_costmap_around_robot__type_support.cpp.o[0m
+[79.424s] [ 18%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/srv/detail/clear_entire_costmap__type_support.cpp.o[0m
+[80.403s] [ 18%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/srv/detail/manage_lifecycle_nodes__type_support.cpp.o[0m
+[81.358s] [ 19%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/srv/detail/load_map__type_support.cpp.o[0m
+[82.343s] [ 19%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/srv/detail/save_map__type_support.cpp.o[0m
+[83.364s] [ 20%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/action/detail/assisted_teleop__type_support.cpp.o[0m
+[84.858s] [ 20%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/action/detail/back_up__type_support.cpp.o[0m
+[86.415s] [ 20%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/action/detail/compute_path_to_pose__type_support.cpp.o[0m
+[88.115s] [ 21%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/action/detail/compute_path_through_poses__type_support.cpp.o[0m
+[89.930s] [ 21%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/action/detail/drive_on_heading__type_support.cpp.o[0m
+[91.427s] [ 21%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/action/detail/smooth_path__type_support.cpp.o[0m
+[93.094s] [ 22%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/action/detail/follow_path__type_support.cpp.o[0m
+[94.730s] [ 22%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/action/detail/navigate_to_pose__type_support.cpp.o[0m
+[96.359s] [ 23%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/action/detail/navigate_through_poses__type_support.cpp.o[0m
+[98.036s] [ 23%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/action/detail/wait__type_support.cpp.o[0m
+[99.465s] [ 23%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/action/detail/spin__type_support.cpp.o[0m
+[100.865s] [ 24%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/action/detail/dummy_behavior__type_support.cpp.o[0m
+[102.332s] [ 24%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/action/detail/follow_waypoints__type_support.cpp.o[0m
+[104.057s] [ 25%] [32m[1mLinking CXX shared library libnav2_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[104.262s] [ 25%] Built target nav2_msgs__rosidl_typesupport_introspection_cpp
+[104.284s] [ 26%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[109.579s] [ 26%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/msg/costmap__type_support.cpp.o[0m
+[109.679s] [ 26%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/msg/costmap_meta_data__type_support.cpp.o[0m
+[109.750s] [ 27%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/msg/costmap_filter_info__type_support.cpp.o[0m
+[109.820s] [ 27%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/msg/speed_limit__type_support.cpp.o[0m
+[109.891s] [ 27%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/msg/voxel_grid__type_support.cpp.o[0m
+[109.956s] [ 28%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/msg/behavior_tree_status_change__type_support.cpp.o[0m
+[110.023s] [ 28%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/msg/behavior_tree_log__type_support.cpp.o[0m
+[110.092s] [ 29%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/msg/particle__type_support.cpp.o[0m
+[110.161s] [ 29%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/msg/particle_cloud__type_support.cpp.o[0m
+[110.230s] [ 29%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/srv/get_costmap__type_support.cpp.o[0m
+[110.306s] [ 30%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/srv/is_path_valid__type_support.cpp.o[0m
+[110.406s] [ 30%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/srv/clear_costmap_except_region__type_support.cpp.o[0m
+[110.488s] [ 31%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/srv/clear_costmap_around_robot__type_support.cpp.o[0m
+[110.569s] [ 31%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/srv/clear_entire_costmap__type_support.cpp.o[0m
+[110.653s] [ 31%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/srv/manage_lifecycle_nodes__type_support.cpp.o[0m
+[110.745s] [ 32%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/srv/load_map__type_support.cpp.o[0m
+[110.840s] [ 32%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/srv/save_map__type_support.cpp.o[0m
+[110.969s] [ 32%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/action/assisted_teleop__type_support.cpp.o[0m
+[111.139s] [ 33%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/action/back_up__type_support.cpp.o[0m
+[111.262s] [ 33%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/action/compute_path_to_pose__type_support.cpp.o[0m
+[111.445s] [ 34%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/action/compute_path_through_poses__type_support.cpp.o[0m
+[111.632s] [ 34%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/action/drive_on_heading__type_support.cpp.o[0m
+[111.763s] [ 34%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/action/smooth_path__type_support.cpp.o[0m
+[111.947s] [ 35%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/action/follow_path__type_support.cpp.o[0m
+[112.100s] [ 35%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/action/navigate_to_pose__type_support.cpp.o[0m
+[112.255s] [ 35%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/action/navigate_through_poses__type_support.cpp.o[0m
+[112.424s] [ 36%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/action/wait__type_support.cpp.o[0m
+[112.618s] [ 36%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/action/spin__type_support.cpp.o[0m
+[112.764s] [ 37%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/action/dummy_behavior__type_support.cpp.o[0m
+[112.934s] [ 37%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/action/follow_waypoints__type_support.cpp.o[0m
+[113.055s] [ 37%] [32m[1mLinking CXX shared library libnav2_msgs__rosidl_typesupport_c.so[0m
+[113.143s] [ 37%] Built target nav2_msgs__rosidl_typesupport_c
+[113.164s] [ 38%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[121.755s] [ 38%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/msg/detail/costmap__type_support.c.o[0m
+[121.873s] [ 38%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/msg/detail/costmap_filter_info__type_support.c.o[0m
+[121.965s] [ 38%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/msg/detail/speed_limit__type_support.c.o[0m
+[122.067s] [ 39%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/msg/detail/voxel_grid__type_support.c.o[0m
+[122.187s] [ 39%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/msg/detail/behavior_tree_status_change__type_support.c.o[0m
+[122.289s] [ 39%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/msg/detail/behavior_tree_log__type_support.c.o[0m
+[122.402s] [ 40%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/msg/detail/particle__type_support.c.o[0m
+[122.499s] [ 40%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/msg/detail/particle_cloud__type_support.c.o[0m
+[122.617s] [ 41%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/srv/detail/get_costmap__type_support.c.o[0m
+[122.725s] [ 41%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/srv/detail/is_path_valid__type_support.c.o[0m
+[122.845s] [ 41%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/srv/detail/clear_costmap_except_region__type_support.c.o[0m
+[122.963s] [ 42%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/srv/detail/clear_costmap_around_robot__type_support.c.o[0m
+[123.127s] [ 42%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/srv/detail/clear_entire_costmap__type_support.c.o[0m
+[123.237s] [ 42%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/srv/detail/manage_lifecycle_nodes__type_support.c.o[0m
+[123.346s] [ 43%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/srv/detail/load_map__type_support.c.o[0m
+[123.450s] [ 43%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/srv/detail/save_map__type_support.c.o[0m
+[123.552s] [ 44%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/action/detail/assisted_teleop__type_support.c.o[0m
+[123.727s] [ 44%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/action/detail/back_up__type_support.c.o[0m
+[123.909s] [ 44%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/action/detail/compute_path_to_pose__type_support.c.o[0m
+[124.084s] [ 45%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/action/detail/compute_path_through_poses__type_support.c.o[0m
+[124.302s] [ 45%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/action/detail/drive_on_heading__type_support.c.o[0m
+[124.506s] [ 46%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/action/detail/smooth_path__type_support.c.o[0m
+[124.747s] [ 46%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/action/detail/follow_path__type_support.c.o[0m
+[124.956s] [ 46%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/action/detail/navigate_to_pose__type_support.c.o[0m
+[125.168s] [ 47%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/action/detail/navigate_through_poses__type_support.c.o[0m
+[125.369s] [ 47%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/action/detail/wait__type_support.c.o[0m
+[125.543s] [ 47%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/action/detail/spin__type_support.c.o[0m
+[125.733s] [ 48%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/action/detail/dummy_behavior__type_support.c.o[0m
+[125.906s] [ 48%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/action/detail/follow_waypoints__type_support.c.o[0m
+[126.143s] [ 49%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/msg/detail/costmap_meta_data__type_support.c.o[0m
+[126.231s] [ 50%] [32m[1mLinking C shared library libnav2_msgs__rosidl_typesupport_introspection_c.so[0m
+[126.326s] [ 50%] Built target nav2_msgs__rosidl_typesupport_introspection_c
+[126.352s] [ 51%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[135.409s] [ 51%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/msg/detail/costmap__type_support_c.cpp.o[0m
+[136.310s] [ 51%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/msg/detail/speed_limit__type_support_c.cpp.o[0m
+[137.136s] [ 52%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/msg/detail/voxel_grid__type_support_c.cpp.o[0m
+[138.041s] [ 52%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/msg/detail/behavior_tree_status_change__type_support_c.cpp.o[0m
+[139.065s] [ 52%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/msg/detail/behavior_tree_log__type_support_c.cpp.o[0m
+[139.993s] [ 53%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/msg/detail/particle__type_support_c.cpp.o[0m
+[140.861s] [ 53%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/msg/detail/particle_cloud__type_support_c.cpp.o[0m
+[141.772s] [ 53%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/srv/detail/get_costmap__type_support_c.cpp.o[0m
+[142.852s] [ 54%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/srv/detail/is_path_valid__type_support_c.cpp.o[0m
+[143.827s] [ 54%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/srv/detail/clear_costmap_except_region__type_support_c.cpp.o[0m
+[144.909s] [ 55%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/srv/detail/clear_costmap_around_robot__type_support_c.cpp.o[0m
+[145.786s] [ 55%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/srv/detail/clear_entire_costmap__type_support_c.cpp.o[0m
+[146.669s] [ 55%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/srv/detail/manage_lifecycle_nodes__type_support_c.cpp.o[0m
+[147.651s] [ 56%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/srv/detail/load_map__type_support_c.cpp.o[0m
+[148.676s] [ 56%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/srv/detail/save_map__type_support_c.cpp.o[0m
+[149.751s] [ 57%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/action/detail/assisted_teleop__type_support_c.cpp.o[0m
+[150.957s] [ 57%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/action/detail/back_up__type_support_c.cpp.o[0m
+[152.116s] [ 57%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/action/detail/compute_path_to_pose__type_support_c.cpp.o[0m
+[153.396s] [ 58%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/action/detail/compute_path_through_poses__type_support_c.cpp.o[0m
+[154.667s] [ 58%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/action/detail/drive_on_heading__type_support_c.cpp.o[0m
+[155.809s] [ 58%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/action/detail/smooth_path__type_support_c.cpp.o[0m
+[157.029s] [ 59%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/action/detail/follow_path__type_support_c.cpp.o[0m
+[158.280s] [ 59%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/action/detail/navigate_to_pose__type_support_c.cpp.o[0m
+[159.540s] [ 60%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/action/detail/navigate_through_poses__type_support_c.cpp.o[0m
+[160.847s] [ 60%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/action/detail/wait__type_support_c.cpp.o[0m
+[162.059s] [ 60%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/action/detail/spin__type_support_c.cpp.o[0m
+[163.304s] [ 61%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/action/detail/dummy_behavior__type_support_c.cpp.o[0m
+[164.455s] [ 61%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/action/detail/follow_waypoints__type_support_c.cpp.o[0m
+[165.678s] [ 62%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/msg/detail/costmap_filter_info__type_support_c.cpp.o[0m
+[166.611s] [ 62%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/msg/detail/costmap_meta_data__type_support_c.cpp.o[0m
+[167.582s] [ 62%] [32m[1mLinking CXX shared library libnav2_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[167.836s] [ 62%] Built target nav2_msgs__rosidl_typesupport_fastrtps_c
+[167.858s] [ 63%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[177.544s] [ 63%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/msg/detail/dds_fastrtps/costmap__type_support.cpp.o[0m
+[178.756s] [ 64%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/msg/detail/dds_fastrtps/voxel_grid__type_support.cpp.o[0m
+[179.875s] [ 64%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/msg/detail/dds_fastrtps/behavior_tree_status_change__type_support.cpp.o[0m
+[180.946s] [ 64%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/msg/detail/dds_fastrtps/behavior_tree_log__type_support.cpp.o[0m
+[182.137s] [ 65%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/msg/detail/dds_fastrtps/particle__type_support.cpp.o[0m
+[183.161s] [ 65%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/msg/detail/dds_fastrtps/particle_cloud__type_support.cpp.o[0m
+[184.289s] [ 65%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/srv/detail/dds_fastrtps/get_costmap__type_support.cpp.o[0m
+[185.375s] [ 66%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/srv/detail/dds_fastrtps/is_path_valid__type_support.cpp.o[0m
+[186.641s] [ 66%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/srv/detail/dds_fastrtps/clear_costmap_except_region__type_support.cpp.o[0m
+[187.701s] [ 67%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/srv/detail/dds_fastrtps/clear_costmap_around_robot__type_support.cpp.o[0m
+[188.761s] [ 67%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/srv/detail/dds_fastrtps/clear_entire_costmap__type_support.cpp.o[0m
+[189.853s] [ 67%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/srv/detail/dds_fastrtps/manage_lifecycle_nodes__type_support.cpp.o[0m
+[191.063s] [ 68%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/srv/detail/dds_fastrtps/load_map__type_support.cpp.o[0m
+[192.250s] [ 68%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/srv/detail/dds_fastrtps/save_map__type_support.cpp.o[0m
+[193.586s] [ 68%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/action/detail/dds_fastrtps/assisted_teleop__type_support.cpp.o[0m
+[195.150s] [ 69%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/action/detail/dds_fastrtps/back_up__type_support.cpp.o[0m
+[196.700s] [ 69%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/action/detail/dds_fastrtps/compute_path_to_pose__type_support.cpp.o[0m
+[198.320s] [ 70%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/action/detail/dds_fastrtps/compute_path_through_poses__type_support.cpp.o[0m
+[200.204s] [ 70%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/action/detail/dds_fastrtps/drive_on_heading__type_support.cpp.o[0m
+[201.859s] [ 70%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/action/detail/dds_fastrtps/smooth_path__type_support.cpp.o[0m
+[203.585s] [ 71%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/action/detail/dds_fastrtps/follow_path__type_support.cpp.o[0m
+[205.396s] [ 71%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/action/detail/dds_fastrtps/navigate_to_pose__type_support.cpp.o[0m
+[206.993s] [ 72%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/action/detail/dds_fastrtps/navigate_through_poses__type_support.cpp.o[0m
+[208.910s] [ 72%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/action/detail/dds_fastrtps/wait__type_support.cpp.o[0m
+[210.568s] [ 72%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/action/detail/dds_fastrtps/spin__type_support.cpp.o[0m
+[212.152s] [ 73%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/action/detail/dds_fastrtps/dummy_behavior__type_support.cpp.o[0m
+[213.718s] [ 73%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/action/detail/dds_fastrtps/follow_waypoints__type_support.cpp.o[0m
+[215.571s] [ 73%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/msg/detail/dds_fastrtps/speed_limit__type_support.cpp.o[0m
+[216.529s] [ 74%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/msg/detail/dds_fastrtps/costmap_filter_info__type_support.cpp.o[0m
+[217.581s] [ 74%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/msg/detail/dds_fastrtps/costmap_meta_data__type_support.cpp.o[0m
+[218.681s] [ 74%] [32m[1mLinking CXX shared library libnav2_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[218.922s] [ 74%] Built target nav2_msgs__rosidl_typesupport_fastrtps_cpp
+[218.948s] [ 75%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[225.530s] [ 75%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/msg/costmap__type_support.cpp.o[0m
+[226.239s] [ 76%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/msg/behavior_tree_status_change__type_support.cpp.o[0m
+[226.905s] [ 76%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/msg/behavior_tree_log__type_support.cpp.o[0m
+[227.746s] [ 77%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/msg/particle__type_support.cpp.o[0m
+[228.530s] [ 77%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/msg/particle_cloud__type_support.cpp.o[0m
+[229.303s] [ 77%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/srv/get_costmap__type_support.cpp.o[0m
+[230.029s] [ 78%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/srv/is_path_valid__type_support.cpp.o[0m
+[230.681s] [ 78%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/srv/clear_costmap_except_region__type_support.cpp.o[0m
+[231.306s] [ 78%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/srv/clear_costmap_around_robot__type_support.cpp.o[0m
+[231.939s] [ 79%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/srv/clear_entire_costmap__type_support.cpp.o[0m
+[232.607s] [ 79%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/srv/manage_lifecycle_nodes__type_support.cpp.o[0m
+[233.399s] [ 80%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/srv/load_map__type_support.cpp.o[0m
+[234.183s] [ 80%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/srv/save_map__type_support.cpp.o[0m
+[234.899s] [ 80%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/action/assisted_teleop__type_support.cpp.o[0m
+[235.985s] [ 81%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/action/back_up__type_support.cpp.o[0m
+[237.391s] [ 81%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/action/compute_path_to_pose__type_support.cpp.o[0m
+[238.779s] [ 82%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/action/compute_path_through_poses__type_support.cpp.o[0m
+[240.027s] [ 82%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/action/drive_on_heading__type_support.cpp.o[0m
+[241.308s] [ 82%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/action/smooth_path__type_support.cpp.o[0m
+[242.460s] [ 83%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/action/follow_path__type_support.cpp.o[0m
+[243.663s] [ 83%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/action/navigate_to_pose__type_support.cpp.o[0m
+[244.881s] [ 83%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/action/navigate_through_poses__type_support.cpp.o[0m
+[246.223s] [ 84%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/action/wait__type_support.cpp.o[0m
+[247.540s] [ 84%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/action/spin__type_support.cpp.o[0m
+[248.756s] [ 85%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/action/dummy_behavior__type_support.cpp.o[0m
+[249.855s] [ 85%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/action/follow_waypoints__type_support.cpp.o[0m
+[250.995s] [ 85%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/msg/voxel_grid__type_support.cpp.o[0m
+[251.635s] [ 85%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/msg/speed_limit__type_support.cpp.o[0m
+[252.272s] [ 86%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/msg/costmap_filter_info__type_support.cpp.o[0m
+[253.013s] [ 86%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/msg/costmap_meta_data__type_support.cpp.o[0m
+[253.709s] [ 86%] [32m[1mLinking CXX shared library libnav2_msgs__rosidl_typesupport_cpp.so[0m
+[253.827s] [ 86%] Built target nav2_msgs__rosidl_typesupport_cpp
+[253.873s] [ 86%] Built target nav2_msgs
+[253.936s] [ 86%] [34m[1mGenerating Python code for ROS interfaces[0m
+[278.246s] [ 86%] Built target nav2_msgs__py
+[278.297s] [ 87%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/msg/_costmap_s.c.o[0m
+[278.768s] [ 88%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/msg/_behavior_tree_status_change_s.c.o[0m
+[279.163s] [ 88%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/msg/_behavior_tree_log_s.c.o[0m
+[279.492s] [ 88%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/msg/_particle_s.c.o[0m
+[279.869s] [ 89%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/msg/_particle_cloud_s.c.o[0m
+[280.203s] [ 89%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/srv/_get_costmap_s.c.o[0m
+[280.634s] [ 90%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/srv/_is_path_valid_s.c.o[0m
+[281.085s] [ 90%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/srv/_clear_costmap_except_region_s.c.o[0m
+[281.403s] [ 90%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/srv/_clear_costmap_around_robot_s.c.o[0m
+[281.860s] [ 91%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/srv/_clear_entire_costmap_s.c.o[0m
+[282.186s] [ 91%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/srv/_manage_lifecycle_nodes_s.c.o[0m
+[282.489s] [ 92%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/srv/_load_map_s.c.o[0m
+[283.067s] [ 92%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/srv/_save_map_s.c.o[0m
+[283.434s] [ 92%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/action/_assisted_teleop_s.c.o[0m
+[284.261s] [ 93%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/action/_back_up_s.c.o[0m
+[284.927s] [ 93%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/action/_compute_path_to_pose_s.c.o[0m
+[285.616s] [ 93%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/action/_compute_path_through_poses_s.c.o[0m
+[286.354s] [ 94%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/action/_drive_on_heading_s.c.o[0m
+[286.979s] [ 94%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/action/_smooth_path_s.c.o[0m
+[287.682s] [ 95%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/action/_follow_path_s.c.o[0m
+[288.320s] [ 95%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/action/_navigate_to_pose_s.c.o[0m
+[288.946s] [ 95%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/action/_navigate_through_poses_s.c.o[0m
+[289.613s] [ 96%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/action/_wait_s.c.o[0m
+[290.231s] [ 96%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/action/_spin_s.c.o[0m
+[290.878s] [ 96%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/action/_dummy_behavior_s.c.o[0m
+[291.549s] [ 97%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/action/_follow_waypoints_s.c.o[0m
+[292.394s] [ 97%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/msg/_voxel_grid_s.c.o[0m
+[292.809s] [ 97%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/msg/_speed_limit_s.c.o[0m
+[293.126s] [ 98%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/msg/_costmap_filter_info_s.c.o[0m
+[293.427s] [ 98%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/msg/_costmap_meta_data_s.c.o[0m
+[293.770s] [ 98%] [32m[1mLinking C shared library rosidl_generator_py/nav2_msgs/libnav2_msgs__rosidl_generator_py.so[0m
+[293.945s] [ 98%] Built target nav2_msgs__rosidl_generator_py
+[294.000s] [ 99%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/nav2_msgs/_nav2_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[298.809s] [ 99%] [32m[1mLinking C shared library rosidl_generator_py/nav2_msgs/nav2_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so[0m
+[298.980s] [ 99%] Built target nav2_msgs__rosidl_typesupport_fastrtps_c__pyext
+[299.040s] [100%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/nav2_msgs/_nav2_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[303.476s] [100%] [32m[1mLinking C shared library rosidl_generator_py/nav2_msgs/nav2_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so[0m
+[303.631s] [100%] Built target nav2_msgs__rosidl_typesupport_c__pyext
+[303.671s] [100%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/nav2_msgs/_nav2_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[308.068s] [100%] [32m[1mLinking C shared library rosidl_generator_py/nav2_msgs/nav2_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so[0m
+[308.196s] [100%] Built target nav2_msgs__rosidl_typesupport_introspection_c__pyext
+[308.276s] Invoked command in '/home/wheeltec/wheeltec_ros2/build/nav2_msgs' returned '0': CMAKE_PREFIX_PATH=/home/wheeltec/wheeltec_ros2/install/nav2_common:/home/wheeltec/wheeltec_ros2/install/yesense_std_ros2:/home/wheeltec/wheeltec_ros2/install/yesense_interface:/home/wheeltec/wheeltec_ros2/install/wheeltec_slam_toolbox:/home/wheeltec/wheeltec_ros2/install/wheeltec_rviz2:/home/wheeltec/wheeltec_ros2/install/wheeltec_rrt_msg:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_urdf:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rtab:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt:/home/wheeltec/wheeltec_ros2/install/turn_on_wheeltec_robot:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_msg:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_kcf:/home/wheeltec/wheeltec_ros2/install/wheeltec_path_follow:/home/wheeltec/wheeltec_ros2/install/wheeltec_nav2:/home/wheeltec/wheeltec_ros2/install/wheeltec_multi:/home/wheeltec/wheeltec_ros2/install/wheeltec_mic_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_mic_msg:/home/wheeltec/wheeltec_ros2/install/wheeltec_joy:/home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver:/home/wheeltec/wheeltec_ros2/install/wheeltec_cartographer:/home/wheeltec/wheeltec_ros2/install/wheeltec_aiui:/home/wheeltec/wheeltec_ros2/install/web_video_server:/home/wheeltec/wheeltec_ros2/install/usb_cam:/home/wheeltec/wheeltec_ros2/install/ublox:/home/wheeltec/wheeltec_ros2/install/ublox_gps:/home/wheeltec/wheeltec_ros2/install/ublox_msgs:/home/wheeltec/wheeltec_ros2/install/ublox_serialization:/home/wheeltec/wheeltec_ros2/install/tts:/home/wheeltec/wheeltec_ros2/install/slam_gmapping:/home/wheeltec/wheeltec_ros2/install/bodyreader:/home/wheeltec/wheeltec_ros2/install/serial:/home/wheeltec/wheeltec_ros2/install/qt_ros_test:/home/wheeltec/wheeltec_ros2/install/orb_slam2_ros:/home/wheeltec/wheeltec_ros2/install/openslam_gmapping:/home/wheeltec/wheeltec_ros2/install/ollama_ros_msgs:/home/wheeltec/wheeltec_ros2/install/nmea_msgs:/home/wheeltec/wheeltec_ros2/install/nav2_bringup:/home/wheeltec/wheeltec_ros2/install/navigation2:/home/wheeltec/wheeltec_ros2/install/nav2_smoother:/home/wheeltec/wheeltec_ros2/install/nav2_dwb_controller:/home/wheeltec/wheeltec_ros2/install/nav2_controller:/home/wheeltec/wheeltec_ros2/install/dwb_plugins:/home/wheeltec/wheeltec_ros2/install/dwb_critics:/home/wheeltec/wheeltec_ros2/install/dwb_core:/home/wheeltec/wheeltec_ros2/install/nav_2d_utils:/home/wheeltec/wheeltec_ros2/install/dwb_msgs:/home/wheeltec/wheeltec_ros2/install/nav_2d_msgs:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_follower:/home/wheeltec/wheeltec_ros2/install/nav2_theta_star_planner:/home/wheeltec/wheeltec_ros2/install/nav2_smac_planner:/home/wheeltec/wheeltec_ros2/install/nav2_rotation_shim_controller:/home/wheeltec/wheeltec_ros2/install/nav2_regulated_pure_pursuit_controller:/home/wheeltec/wheeltec_ros2/install/nav2_planner:/home/wheeltec/wheeltec_ros2/install/nav2_navfn_planner:/home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller:/home/wheeltec/wheeltec_ros2/install/nav2_constrained_smoother:/home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator:/home/wheeltec/wheeltec_ros2/install/nav2_behaviors:/home/wheeltec/wheeltec_ros2/install/nav2_core:/home/wheeltec/wheeltec_ros2/install/nav2_collision_monitor:/home/wheeltec/wheeltec_ros2/install/costmap_queue:/home/wheeltec/wheeltec_ros2/install/nav2_costmap_2d:/home/wheeltec/wheeltec_ros2/install/nav2_voxel_grid:/home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother:/home/wheeltec/wheeltec_ros2/install/nav2_rviz_plugins:/home/wheeltec/wheeltec_ros2/install/nav2_map_server:/home/wheeltec/wheeltec_ros2/install/nav2_lifecycle_manager:/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree:/home/wheeltec/wheeltec_ros2/install/nav2_amcl:/home/wheeltec/wheeltec_ros2/install/nav2_util:/home/wheeltec/wheeltec_ros2/install/nav2_msgs:/home/wheeltec/wheeltec_ros2/install/lslidar_driver:/home/wheeltec/wheeltec_ros2/install/lslidar_msgs:/home/wheeltec/wheeltec_ros2/install/ldlidar_stl_ros2:/home/wheeltec/wheeltec_ros2/install/ldlidar_sl_ros2:/home/wheeltec/wheeltec_ros2/install/bodyreader_msg:/home/wheeltec/wheeltec_ros2/install/astra_camera:/home/wheeltec/wheeltec_ros2/install/astra_camera_msgs:/home/wheeltec/wheeltec_ros2/install/aruco_ros:/home/wheeltec/wheeltec_ros2/install/aruco_msgs:/home/wheeltec/wheeltec_ros2/install/aruco:/home/wheeltec/wheeltec_ros2/install/ackermann_msgs:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --build /home/wheeltec/wheeltec_ros2/build/nav2_msgs -- -j6 -l6
+[308.321s] Invoking command in '/home/wheeltec/wheeltec_ros2/build/nav2_msgs': CMAKE_PREFIX_PATH=/home/wheeltec/wheeltec_ros2/install/nav2_common:/home/wheeltec/wheeltec_ros2/install/yesense_std_ros2:/home/wheeltec/wheeltec_ros2/install/yesense_interface:/home/wheeltec/wheeltec_ros2/install/wheeltec_slam_toolbox:/home/wheeltec/wheeltec_ros2/install/wheeltec_rviz2:/home/wheeltec/wheeltec_ros2/install/wheeltec_rrt_msg:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_urdf:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rtab:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt:/home/wheeltec/wheeltec_ros2/install/turn_on_wheeltec_robot:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_msg:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_kcf:/home/wheeltec/wheeltec_ros2/install/wheeltec_path_follow:/home/wheeltec/wheeltec_ros2/install/wheeltec_nav2:/home/wheeltec/wheeltec_ros2/install/wheeltec_multi:/home/wheeltec/wheeltec_ros2/install/wheeltec_mic_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_mic_msg:/home/wheeltec/wheeltec_ros2/install/wheeltec_joy:/home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver:/home/wheeltec/wheeltec_ros2/install/wheeltec_cartographer:/home/wheeltec/wheeltec_ros2/install/wheeltec_aiui:/home/wheeltec/wheeltec_ros2/install/web_video_server:/home/wheeltec/wheeltec_ros2/install/usb_cam:/home/wheeltec/wheeltec_ros2/install/ublox:/home/wheeltec/wheeltec_ros2/install/ublox_gps:/home/wheeltec/wheeltec_ros2/install/ublox_msgs:/home/wheeltec/wheeltec_ros2/install/ublox_serialization:/home/wheeltec/wheeltec_ros2/install/tts:/home/wheeltec/wheeltec_ros2/install/slam_gmapping:/home/wheeltec/wheeltec_ros2/install/bodyreader:/home/wheeltec/wheeltec_ros2/install/serial:/home/wheeltec/wheeltec_ros2/install/qt_ros_test:/home/wheeltec/wheeltec_ros2/install/orb_slam2_ros:/home/wheeltec/wheeltec_ros2/install/openslam_gmapping:/home/wheeltec/wheeltec_ros2/install/ollama_ros_msgs:/home/wheeltec/wheeltec_ros2/install/nmea_msgs:/home/wheeltec/wheeltec_ros2/install/nav2_bringup:/home/wheeltec/wheeltec_ros2/install/navigation2:/home/wheeltec/wheeltec_ros2/install/nav2_smoother:/home/wheeltec/wheeltec_ros2/install/nav2_dwb_controller:/home/wheeltec/wheeltec_ros2/install/nav2_controller:/home/wheeltec/wheeltec_ros2/install/dwb_plugins:/home/wheeltec/wheeltec_ros2/install/dwb_critics:/home/wheeltec/wheeltec_ros2/install/dwb_core:/home/wheeltec/wheeltec_ros2/install/nav_2d_utils:/home/wheeltec/wheeltec_ros2/install/dwb_msgs:/home/wheeltec/wheeltec_ros2/install/nav_2d_msgs:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_follower:/home/wheeltec/wheeltec_ros2/install/nav2_theta_star_planner:/home/wheeltec/wheeltec_ros2/install/nav2_smac_planner:/home/wheeltec/wheeltec_ros2/install/nav2_rotation_shim_controller:/home/wheeltec/wheeltec_ros2/install/nav2_regulated_pure_pursuit_controller:/home/wheeltec/wheeltec_ros2/install/nav2_planner:/home/wheeltec/wheeltec_ros2/install/nav2_navfn_planner:/home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller:/home/wheeltec/wheeltec_ros2/install/nav2_constrained_smoother:/home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator:/home/wheeltec/wheeltec_ros2/install/nav2_behaviors:/home/wheeltec/wheeltec_ros2/install/nav2_core:/home/wheeltec/wheeltec_ros2/install/nav2_collision_monitor:/home/wheeltec/wheeltec_ros2/install/costmap_queue:/home/wheeltec/wheeltec_ros2/install/nav2_costmap_2d:/home/wheeltec/wheeltec_ros2/install/nav2_voxel_grid:/home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother:/home/wheeltec/wheeltec_ros2/install/nav2_rviz_plugins:/home/wheeltec/wheeltec_ros2/install/nav2_map_server:/home/wheeltec/wheeltec_ros2/install/nav2_lifecycle_manager:/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree:/home/wheeltec/wheeltec_ros2/install/nav2_amcl:/home/wheeltec/wheeltec_ros2/install/nav2_util:/home/wheeltec/wheeltec_ros2/install/nav2_msgs:/home/wheeltec/wheeltec_ros2/install/lslidar_driver:/home/wheeltec/wheeltec_ros2/install/lslidar_msgs:/home/wheeltec/wheeltec_ros2/install/ldlidar_stl_ros2:/home/wheeltec/wheeltec_ros2/install/ldlidar_sl_ros2:/home/wheeltec/wheeltec_ros2/install/bodyreader_msg:/home/wheeltec/wheeltec_ros2/install/astra_camera:/home/wheeltec/wheeltec_ros2/install/astra_camera_msgs:/home/wheeltec/wheeltec_ros2/install/aruco_ros:/home/wheeltec/wheeltec_ros2/install/aruco_msgs:/home/wheeltec/wheeltec_ros2/install/aruco:/home/wheeltec/wheeltec_ros2/install/ackermann_msgs:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --install /home/wheeltec/wheeltec_ros2/build/nav2_msgs
+[308.787s] -- Install configuration: "Release"
+[308.788s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/ament_index/resource_index/rosidl_interfaces/nav2_msgs
+[308.788s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs
+[308.788s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg
+[308.788s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/behavior_tree_log.h
+[308.788s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/costmap.h
+[308.788s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/costmap_filter_info.h
+[308.788s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/particle_cloud.h
+[308.789s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/costmap_meta_data.h
+[308.789s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/particle.h
+[308.789s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/voxel_grid.h
+[308.790s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/rosidl_generator_c__visibility_control.h
+[308.790s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail
+[308.792s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle_cloud__type_support.h
+[308.792s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_meta_data__functions.h
+[308.792s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap__struct.h
+[308.793s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle__functions.h
+[308.793s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap__functions.h
+[308.793s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/speed_limit__functions.c
+[308.794s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap__type_support.h
+[308.794s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_log__functions.h
+[308.795s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/speed_limit__struct.h
+[308.795s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_filter_info__struct.h
+[308.796s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle__struct.h
+[308.796s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/voxel_grid__functions.c
+[308.796s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/voxel_grid__type_support.h
+[308.796s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle_cloud__struct.h
+[308.796s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle__functions.c
+[308.797s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_filter_info__type_support.h
+[308.797s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_meta_data__type_support.h
+[308.797s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_filter_info__functions.h
+[308.797s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_meta_data__functions.c
+[308.797s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_meta_data__struct.h
+[308.798s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle_cloud__functions.h
+[308.798s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/speed_limit__functions.h
+[308.798s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle__type_support.h
+[308.800s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_filter_info__functions.c
+[308.801s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_log__type_support.h
+[308.801s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_status_change__struct.h
+[308.801s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/speed_limit__type_support.h
+[308.801s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_log__functions.c
+[308.801s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_status_change__functions.c
+[308.802s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/voxel_grid__struct.h
+[308.802s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap__functions.c
+[308.802s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_status_change__functions.h
+[308.805s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_status_change__type_support.h
+[308.805s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/voxel_grid__functions.h
+[308.805s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_log__struct.h
+[308.806s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle_cloud__functions.c
+[308.806s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/speed_limit.h
+[308.806s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/behavior_tree_status_change.h
+[308.806s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv
+[308.806s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/is_path_valid.h
+[308.806s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/save_map.h
+[308.807s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/get_costmap.h
+[308.807s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/clear_costmap_around_robot.h
+[308.808s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/manage_lifecycle_nodes.h
+[308.808s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail
+[308.810s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/save_map__struct.h
+[308.810s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/is_path_valid__struct.h
+[308.810s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/is_path_valid__functions.h
+[308.810s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_around_robot__type_support.h
+[308.810s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/load_map__functions.h
+[308.810s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/is_path_valid__type_support.h
+[308.811s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_around_robot__struct.h
+[308.811s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/get_costmap__type_support.h
+[308.811s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_around_robot__functions.h
+[308.812s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/get_costmap__functions.h
+[308.812s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/save_map__type_support.h
+[308.813s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_entire_costmap__functions.h
+[308.813s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/load_map__functions.c
+[308.813s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_except_region__functions.h
+[308.814s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/get_costmap__functions.c
+[308.815s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_entire_costmap__struct.h
+[308.815s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_except_region__type_support.h
+[308.815s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/load_map__type_support.h
+[308.816s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/get_costmap__struct.h
+[308.816s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_except_region__functions.c
+[308.817s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_entire_costmap__functions.c
+[308.817s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/manage_lifecycle_nodes__struct.h
+[308.817s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/load_map__struct.h
+[308.818s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_entire_costmap__type_support.h
+[308.818s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/save_map__functions.h
+[308.819s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/manage_lifecycle_nodes__functions.c
+[308.819s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/is_path_valid__functions.c
+[308.819s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_around_robot__functions.c
+[308.820s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/save_map__functions.c
+[308.820s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/manage_lifecycle_nodes__functions.h
+[308.820s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_except_region__struct.h
+[308.823s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/manage_lifecycle_nodes__type_support.h
+[308.823s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/load_map.h
+[308.824s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/clear_entire_costmap.h
+[308.824s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/clear_costmap_except_region.h
+[308.824s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action
+[308.824s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/wait.h
+[308.825s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/follow_path.h
+[308.825s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/compute_path_to_pose.h
+[308.825s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/smooth_path.h
+[308.825s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/follow_waypoints.h
+[308.826s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/navigate_through_poses.h
+[308.827s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/dummy_behavior.h
+[308.827s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/navigate_to_pose.h
+[308.828s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail
+[308.828s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_to_pose__functions.h
+[308.828s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__type_support.h
+[308.829s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__struct.h
+[308.829s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_path__struct.h
+[308.829s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_through_poses__functions.h
+[308.829s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_through_poses__functions.c
+[308.829s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/back_up__struct.h
+[308.830s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_waypoints__functions.c
+[308.830s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_through_poses__struct.h
+[308.830s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/wait__struct.h
+[308.831s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/assisted_teleop__functions.c
+[308.832s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dummy_behavior__type_support.h
+[308.832s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/spin__functions.c
+[308.833s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dummy_behavior__struct.h
+[308.833s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_through_poses__functions.c
+[308.834s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/smooth_path__functions.c
+[308.834s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_path__functions.c
+[308.835s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/wait__functions.h
+[308.835s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/wait__type_support.h
+[308.836s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/back_up__type_support.h
+[308.836s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/back_up__functions.h
+[308.836s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/smooth_path__functions.h
+[308.837s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/drive_on_heading__struct.h
+[308.837s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_path__functions.h
+[308.837s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dummy_behavior__functions.c
+[308.837s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_waypoints__functions.h
+[308.838s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/assisted_teleop__struct.h
+[308.838s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__functions.c
+[308.838s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/spin__type_support.h
+[308.838s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_path__type_support.h
+[308.839s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/drive_on_heading__type_support.h
+[308.839s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_waypoints__type_support.h
+[308.840s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/drive_on_heading__functions.c
+[308.841s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__functions.h
+[308.841s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/assisted_teleop__type_support.h
+[308.841s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/back_up__functions.c
+[308.842s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/drive_on_heading__functions.h
+[308.842s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_to_pose__struct.h
+[308.843s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dummy_behavior__functions.h
+[308.843s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_waypoints__struct.h
+[308.843s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/smooth_path__type_support.h
+[308.843s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/assisted_teleop__functions.h
+[308.843s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_through_poses__struct.h
+[308.844s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/spin__functions.h
+[308.845s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_through_poses__functions.h
+[308.845s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_through_poses__type_support.h
+[308.845s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/wait__functions.c
+[308.845s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/smooth_path__struct.h
+[308.847s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_to_pose__type_support.h
+[308.847s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/spin__struct.h
+[308.847s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_to_pose__functions.c
+[308.847s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_through_poses__type_support.h
+[308.848s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/spin.h
+[308.848s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/compute_path_through_poses.h
+[308.848s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/back_up.h
+[308.848s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/drive_on_heading.h
+[308.848s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/assisted_teleop.h
+[308.848s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/environment/library_path.sh
+[308.849s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/environment/library_path.dsv
+[308.849s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/lib/libnav2_msgs__rosidl_generator_c.so
+[308.849s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_msgs/lib/libnav2_msgs__rosidl_generator_c.so" to ""
+[308.849s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs
+[308.851s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg
+[308.851s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[308.852s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail
+[308.853s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_filter_info__rosidl_typesupport_fastrtps_c.h
+[308.853s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle_cloud__rosidl_typesupport_fastrtps_c.h
+[308.853s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_log__rosidl_typesupport_fastrtps_c.h
+[308.854s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle__rosidl_typesupport_fastrtps_c.h
+[308.854s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap__rosidl_typesupport_fastrtps_c.h
+[308.855s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_meta_data__rosidl_typesupport_fastrtps_c.h
+[308.855s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/speed_limit__rosidl_typesupport_fastrtps_c.h
+[308.855s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_status_change__rosidl_typesupport_fastrtps_c.h
+[308.857s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/voxel_grid__rosidl_typesupport_fastrtps_c.h
+[308.857s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv
+[308.858s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail
+[308.858s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_except_region__rosidl_typesupport_fastrtps_c.h
+[308.858s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/load_map__rosidl_typesupport_fastrtps_c.h
+[308.858s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/manage_lifecycle_nodes__rosidl_typesupport_fastrtps_c.h
+[308.858s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_entire_costmap__rosidl_typesupport_fastrtps_c.h
+[308.858s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/get_costmap__rosidl_typesupport_fastrtps_c.h
+[308.860s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/save_map__rosidl_typesupport_fastrtps_c.h
+[308.860s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/is_path_valid__rosidl_typesupport_fastrtps_c.h
+[308.860s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_around_robot__rosidl_typesupport_fastrtps_c.h
+[308.861s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action
+[308.861s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail
+[308.861s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/spin__rosidl_typesupport_fastrtps_c.h
+[308.862s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_through_poses__rosidl_typesupport_fastrtps_c.h
+[308.862s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dummy_behavior__rosidl_typesupport_fastrtps_c.h
+[308.862s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/drive_on_heading__rosidl_typesupport_fastrtps_c.h
+[308.862s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/wait__rosidl_typesupport_fastrtps_c.h
+[308.863s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/back_up__rosidl_typesupport_fastrtps_c.h
+[308.864s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_through_poses__rosidl_typesupport_fastrtps_c.h
+[308.864s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__rosidl_typesupport_fastrtps_c.h
+[308.864s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/smooth_path__rosidl_typesupport_fastrtps_c.h
+[308.864s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_waypoints__rosidl_typesupport_fastrtps_c.h
+[308.866s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/assisted_teleop__rosidl_typesupport_fastrtps_c.h
+[308.866s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_path__rosidl_typesupport_fastrtps_c.h
+[308.866s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_to_pose__rosidl_typesupport_fastrtps_c.h
+[308.867s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/lib/libnav2_msgs__rosidl_typesupport_fastrtps_c.so
+[308.867s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_msgs/lib/libnav2_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[308.868s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs
+[308.868s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg
+[308.868s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/behavior_tree_log.hpp
+[308.868s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/voxel_grid.hpp
+[308.869s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/costmap_meta_data.hpp
+[308.870s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/particle_cloud.hpp
+[308.870s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/particle.hpp
+[308.871s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/speed_limit.hpp
+[308.871s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/behavior_tree_status_change.hpp
+[308.871s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/costmap.hpp
+[308.872s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/costmap_filter_info.hpp
+[308.872s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail
+[308.872s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/speed_limit__type_support.hpp
+[308.873s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle_cloud__builder.hpp
+[308.874s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/voxel_grid__struct.hpp
+[308.874s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_filter_info__builder.hpp
+[308.874s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_meta_data__traits.hpp
+[308.875s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_log__traits.hpp
+[308.876s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap__traits.hpp
+[308.876s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle__type_support.hpp
+[308.876s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/speed_limit__builder.hpp
+[308.876s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_status_change__traits.hpp
+[308.877s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap__builder.hpp
+[308.878s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_meta_data__builder.hpp
+[308.878s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle_cloud__struct.hpp
+[308.878s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap__type_support.hpp
+[308.878s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_meta_data__struct.hpp
+[308.879s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/voxel_grid__builder.hpp
+[308.879s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_log__type_support.hpp
+[308.879s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_log__struct.hpp
+[308.881s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle__builder.hpp
+[308.881s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/voxel_grid__traits.hpp
+[308.881s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_status_change__builder.hpp
+[308.881s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/voxel_grid__type_support.hpp
+[308.881s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_status_change__type_support.hpp
+[308.884s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle__struct.hpp
+[308.884s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle_cloud__traits.hpp
+[308.885s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/speed_limit__traits.hpp
+[308.885s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle__traits.hpp
+[308.885s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle_cloud__type_support.hpp
+[308.885s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_log__builder.hpp
+[308.885s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_filter_info__traits.hpp
+[308.885s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap__struct.hpp
+[308.886s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_filter_info__struct.hpp
+[308.886s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_filter_info__type_support.hpp
+[308.886s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_meta_data__type_support.hpp
+[308.886s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_status_change__struct.hpp
+[308.886s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/speed_limit__struct.hpp
+[308.887s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[308.890s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv
+[308.890s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/get_costmap.hpp
+[308.890s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/is_path_valid.hpp
+[308.890s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/clear_entire_costmap.hpp
+[308.890s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/manage_lifecycle_nodes.hpp
+[308.890s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/clear_costmap_around_robot.hpp
+[308.891s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/clear_costmap_except_region.hpp
+[308.891s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/save_map.hpp
+[308.891s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail
+[308.891s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/save_map__builder.hpp
+[308.891s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_entire_costmap__traits.hpp
+[308.891s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/load_map__traits.hpp
+[308.891s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/manage_lifecycle_nodes__builder.hpp
+[308.891s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/get_costmap__type_support.hpp
+[308.891s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/get_costmap__builder.hpp
+[308.892s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_entire_costmap__type_support.hpp
+[308.892s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/manage_lifecycle_nodes__traits.hpp
+[308.892s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_around_robot__type_support.hpp
+[308.892s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/save_map__struct.hpp
+[308.892s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/get_costmap__traits.hpp
+[308.892s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/is_path_valid__type_support.hpp
+[308.892s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/save_map__type_support.hpp
+[308.892s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_except_region__type_support.hpp
+[308.893s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/get_costmap__struct.hpp
+[308.893s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/save_map__traits.hpp
+[308.893s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/load_map__builder.hpp
+[308.893s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/manage_lifecycle_nodes__type_support.hpp
+[308.893s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_entire_costmap__struct.hpp
+[308.893s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_around_robot__traits.hpp
+[308.893s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/manage_lifecycle_nodes__struct.hpp
+[308.893s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_except_region__struct.hpp
+[308.894s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/load_map__type_support.hpp
+[308.894s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_around_robot__struct.hpp
+[308.894s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/is_path_valid__traits.hpp
+[308.894s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/load_map__struct.hpp
+[308.894s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_except_region__traits.hpp
+[308.894s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/is_path_valid__struct.hpp
+[308.894s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_entire_costmap__builder.hpp
+[308.894s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/is_path_valid__builder.hpp
+[308.895s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_around_robot__builder.hpp
+[308.895s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_except_region__builder.hpp
+[308.895s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/load_map.hpp
+[308.895s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action
+[308.895s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/back_up.hpp
+[308.895s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/spin.hpp
+[308.895s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/drive_on_heading.hpp
+[308.895s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/compute_path_through_poses.hpp
+[308.895s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/wait.hpp
+[308.896s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/follow_path.hpp
+[308.896s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/navigate_through_poses.hpp
+[308.896s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/compute_path_to_pose.hpp
+[308.896s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail
+[308.896s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_through_poses__traits.hpp
+[308.896s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_through_poses__builder.hpp
+[308.896s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_waypoints__builder.hpp
+[308.896s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/spin__struct.hpp
+[308.897s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__type_support.hpp
+[308.897s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_to_pose__builder.hpp
+[308.897s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_through_poses__type_support.hpp
+[308.897s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/drive_on_heading__struct.hpp
+[308.897s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_path__traits.hpp
+[308.897s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_waypoints__struct.hpp
+[308.897s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/back_up__traits.hpp
+[308.897s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/smooth_path__builder.hpp
+[308.897s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/smooth_path__type_support.hpp
+[308.898s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__builder.hpp
+[308.898s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_to_pose__type_support.hpp
+[308.898s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_path__builder.hpp
+[308.898s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/wait__struct.hpp
+[308.898s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/drive_on_heading__builder.hpp
+[308.898s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__struct.hpp
+[308.898s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dummy_behavior__builder.hpp
+[308.898s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_to_pose__struct.hpp
+[308.899s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_through_poses__struct.hpp
+[308.899s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/wait__type_support.hpp
+[308.899s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dummy_behavior__type_support.hpp
+[308.899s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/assisted_teleop__struct.hpp
+[308.899s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/assisted_teleop__traits.hpp
+[308.899s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/assisted_teleop__builder.hpp
+[308.899s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/drive_on_heading__type_support.hpp
+[308.899s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dummy_behavior__struct.hpp
+[308.900s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/back_up__type_support.hpp
+[308.900s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__traits.hpp
+[308.901s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_through_poses__struct.hpp
+[308.901s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/wait__traits.hpp
+[308.901s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_to_pose__traits.hpp
+[308.902s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_through_poses__traits.hpp
+[308.902s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_waypoints__type_support.hpp
+[308.902s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/spin__builder.hpp
+[308.902s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/back_up__struct.hpp
+[308.902s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_through_poses__builder.hpp
+[308.902s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/smooth_path__traits.hpp
+[308.902s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_path__struct.hpp
+[308.902s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/wait__builder.hpp
+[308.903s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/smooth_path__struct.hpp
+[308.903s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_waypoints__traits.hpp
+[308.903s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/spin__traits.hpp
+[308.903s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/assisted_teleop__type_support.hpp
+[308.903s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/back_up__builder.hpp
+[308.903s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dummy_behavior__traits.hpp
+[308.903s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_path__type_support.hpp
+[308.903s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_through_poses__type_support.hpp
+[308.903s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/drive_on_heading__traits.hpp
+[308.904s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/spin__type_support.hpp
+[308.904s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/assisted_teleop.hpp
+[308.904s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/navigate_to_pose.hpp
+[308.904s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/dummy_behavior.hpp
+[308.904s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/smooth_path.hpp
+[308.904s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/follow_waypoints.hpp
+[308.904s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs
+[308.904s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg
+[308.905s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[308.905s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail
+[308.905s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle_cloud__rosidl_typesupport_fastrtps_cpp.hpp
+[308.905s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_status_change__rosidl_typesupport_fastrtps_cpp.hpp
+[308.905s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_filter_info__rosidl_typesupport_fastrtps_cpp.hpp
+[308.905s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap__rosidl_typesupport_fastrtps_cpp.hpp
+[308.905s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/dds_fastrtps
+[308.905s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/speed_limit__rosidl_typesupport_fastrtps_cpp.hpp
+[308.906s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle__rosidl_typesupport_fastrtps_cpp.hpp
+[308.906s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/voxel_grid__rosidl_typesupport_fastrtps_cpp.hpp
+[308.906s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_log__rosidl_typesupport_fastrtps_cpp.hpp
+[308.906s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_meta_data__rosidl_typesupport_fastrtps_cpp.hpp
+[308.906s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv
+[308.906s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail
+[308.906s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_except_region__rosidl_typesupport_fastrtps_cpp.hpp
+[308.906s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/save_map__rosidl_typesupport_fastrtps_cpp.hpp
+[308.906s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_entire_costmap__rosidl_typesupport_fastrtps_cpp.hpp
+[308.907s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/dds_fastrtps
+[308.907s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/is_path_valid__rosidl_typesupport_fastrtps_cpp.hpp
+[308.907s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_around_robot__rosidl_typesupport_fastrtps_cpp.hpp
+[308.907s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/manage_lifecycle_nodes__rosidl_typesupport_fastrtps_cpp.hpp
+[308.907s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/get_costmap__rosidl_typesupport_fastrtps_cpp.hpp
+[308.907s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/load_map__rosidl_typesupport_fastrtps_cpp.hpp
+[308.907s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action
+[308.907s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail
+[308.908s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/wait__rosidl_typesupport_fastrtps_cpp.hpp
+[308.908s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/assisted_teleop__rosidl_typesupport_fastrtps_cpp.hpp
+[308.908s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_through_poses__rosidl_typesupport_fastrtps_cpp.hpp
+[308.908s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/drive_on_heading__rosidl_typesupport_fastrtps_cpp.hpp
+[308.908s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_path__rosidl_typesupport_fastrtps_cpp.hpp
+[308.908s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/smooth_path__rosidl_typesupport_fastrtps_cpp.hpp
+[308.908s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/back_up__rosidl_typesupport_fastrtps_cpp.hpp
+[308.908s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__rosidl_typesupport_fastrtps_cpp.hpp
+[308.909s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dds_fastrtps
+[308.909s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/spin__rosidl_typesupport_fastrtps_cpp.hpp
+[308.909s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_waypoints__rosidl_typesupport_fastrtps_cpp.hpp
+[308.909s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_to_pose__rosidl_typesupport_fastrtps_cpp.hpp
+[308.909s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dummy_behavior__rosidl_typesupport_fastrtps_cpp.hpp
+[308.909s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_through_poses__rosidl_typesupport_fastrtps_cpp.hpp
+[308.909s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/lib/libnav2_msgs__rosidl_typesupport_fastrtps_cpp.so
+[308.909s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_msgs/lib/libnav2_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[308.909s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs
+[308.910s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg
+[308.910s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail
+[308.910s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap__type_support.c
+[308.910s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_meta_data__rosidl_typesupport_introspection_c.h
+[308.910s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/voxel_grid__rosidl_typesupport_introspection_c.h
+[308.910s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_log__type_support.c
+[308.910s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_filter_info__rosidl_typesupport_introspection_c.h
+[308.910s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_status_change__rosidl_typesupport_introspection_c.h
+[308.911s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle__rosidl_typesupport_introspection_c.h
+[308.911s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/speed_limit__rosidl_typesupport_introspection_c.h
+[308.911s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle__type_support.c
+[308.911s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_log__rosidl_typesupport_introspection_c.h
+[308.911s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_filter_info__type_support.c
+[308.911s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_meta_data__type_support.c
+[308.911s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_status_change__type_support.c
+[308.911s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle_cloud__type_support.c
+[308.911s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/voxel_grid__type_support.c
+[308.912s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle_cloud__rosidl_typesupport_introspection_c.h
+[308.912s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap__rosidl_typesupport_introspection_c.h
+[308.912s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/speed_limit__type_support.c
+[308.912s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[308.912s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv
+[308.912s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail
+[308.912s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_around_robot__rosidl_typesupport_introspection_c.h
+[308.912s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/save_map__type_support.c
+[308.913s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_entire_costmap__type_support.c
+[308.913s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/save_map__rosidl_typesupport_introspection_c.h
+[308.913s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/load_map__type_support.c
+[308.913s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/get_costmap__type_support.c
+[308.913s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/is_path_valid__type_support.c
+[308.913s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/get_costmap__rosidl_typesupport_introspection_c.h
+[308.913s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_except_region__rosidl_typesupport_introspection_c.h
+[308.913s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/load_map__rosidl_typesupport_introspection_c.h
+[308.913s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/manage_lifecycle_nodes__type_support.c
+[308.914s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_except_region__type_support.c
+[308.924s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/is_path_valid__rosidl_typesupport_introspection_c.h
+[308.924s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_around_robot__type_support.c
+[308.926s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_entire_costmap__rosidl_typesupport_introspection_c.h
+[308.926s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/manage_lifecycle_nodes__rosidl_typesupport_introspection_c.h
+[308.926s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action
+[308.926s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail
+[308.929s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/drive_on_heading__type_support.c
+[308.929s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/spin__type_support.c
+[308.929s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_path__rosidl_typesupport_introspection_c.h
+[308.929s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/wait__type_support.c
+[308.929s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_through_poses__type_support.c
+[308.930s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/assisted_teleop__type_support.c
+[308.930s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__type_support.c
+[308.930s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_through_poses__type_support.c
+[308.930s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_to_pose__rosidl_typesupport_introspection_c.h
+[308.931s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/drive_on_heading__rosidl_typesupport_introspection_c.h
+[308.931s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/back_up__rosidl_typesupport_introspection_c.h
+[308.932s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_waypoints__rosidl_typesupport_introspection_c.h
+[308.932s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__rosidl_typesupport_introspection_c.h
+[308.933s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/smooth_path__type_support.c
+[308.933s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_through_poses__rosidl_typesupport_introspection_c.h
+[308.933s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/smooth_path__rosidl_typesupport_introspection_c.h
+[308.933s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dummy_behavior__rosidl_typesupport_introspection_c.h
+[308.933s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_path__type_support.c
+[308.934s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/spin__rosidl_typesupport_introspection_c.h
+[308.935s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_waypoints__type_support.c
+[308.935s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dummy_behavior__type_support.c
+[308.935s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/back_up__type_support.c
+[308.935s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_to_pose__type_support.c
+[308.935s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/wait__rosidl_typesupport_introspection_c.h
+[308.935s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_through_poses__rosidl_typesupport_introspection_c.h
+[308.938s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/assisted_teleop__rosidl_typesupport_introspection_c.h
+[308.938s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/lib/libnav2_msgs__rosidl_typesupport_introspection_c.so
+[308.938s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_msgs/lib/libnav2_msgs__rosidl_typesupport_introspection_c.so" to ""
+[308.938s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/lib/libnav2_msgs__rosidl_typesupport_c.so
+[308.938s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_msgs/lib/libnav2_msgs__rosidl_typesupport_c.so" to ""
+[308.939s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs
+[308.939s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg
+[308.939s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail
+[308.939s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_meta_data__rosidl_typesupport_introspection_cpp.hpp
+[308.940s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_meta_data__type_support.cpp
+[308.940s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/speed_limit__rosidl_typesupport_introspection_cpp.hpp
+[308.941s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/voxel_grid__rosidl_typesupport_introspection_cpp.hpp
+[308.941s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_log__rosidl_typesupport_introspection_cpp.hpp
+[308.941s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap__type_support.cpp
+[308.941s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle_cloud__rosidl_typesupport_introspection_cpp.hpp
+[308.942s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_filter_info__type_support.cpp
+[308.943s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_status_change__type_support.cpp
+[308.943s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_filter_info__rosidl_typesupport_introspection_cpp.hpp
+[308.943s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap__rosidl_typesupport_introspection_cpp.hpp
+[308.943s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle__rosidl_typesupport_introspection_cpp.hpp
+[308.944s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_log__type_support.cpp
+[308.944s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/speed_limit__type_support.cpp
+[308.945s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle_cloud__type_support.cpp
+[308.945s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/voxel_grid__type_support.cpp
+[308.945s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle__type_support.cpp
+[308.945s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_status_change__rosidl_typesupport_introspection_cpp.hpp
+[308.946s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv
+[308.946s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail
+[308.946s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_entire_costmap__type_support.cpp
+[308.946s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/load_map__rosidl_typesupport_introspection_cpp.hpp
+[308.949s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/save_map__type_support.cpp
+[308.950s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/get_costmap__type_support.cpp
+[308.950s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/manage_lifecycle_nodes__type_support.cpp
+[308.950s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/load_map__type_support.cpp
+[308.950s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/save_map__rosidl_typesupport_introspection_cpp.hpp
+[308.950s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_entire_costmap__rosidl_typesupport_introspection_cpp.hpp
+[308.950s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/get_costmap__rosidl_typesupport_introspection_cpp.hpp
+[308.950s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/is_path_valid__type_support.cpp
+[308.951s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_except_region__type_support.cpp
+[308.951s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_around_robot__type_support.cpp
+[308.951s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/is_path_valid__rosidl_typesupport_introspection_cpp.hpp
+[308.951s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/manage_lifecycle_nodes__rosidl_typesupport_introspection_cpp.hpp
+[308.953s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_around_robot__rosidl_typesupport_introspection_cpp.hpp
+[308.953s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_except_region__rosidl_typesupport_introspection_cpp.hpp
+[308.953s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action
+[308.953s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail
+[308.953s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_waypoints__type_support.cpp
+[308.953s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__type_support.cpp
+[308.954s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_to_pose__type_support.cpp
+[308.954s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_through_poses__type_support.cpp
+[308.954s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dummy_behavior__rosidl_typesupport_introspection_cpp.hpp
+[308.954s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/smooth_path__rosidl_typesupport_introspection_cpp.hpp
+[308.954s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/smooth_path__type_support.cpp
+[308.954s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/assisted_teleop__type_support.cpp
+[308.954s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/drive_on_heading__type_support.cpp
+[308.954s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_path__type_support.cpp
+[308.955s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/wait__type_support.cpp
+[308.955s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_through_poses__type_support.cpp
+[308.955s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_through_poses__rosidl_typesupport_introspection_cpp.hpp
+[308.955s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/back_up__type_support.cpp
+[308.955s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_path__rosidl_typesupport_introspection_cpp.hpp
+[308.955s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/assisted_teleop__rosidl_typesupport_introspection_cpp.hpp
+[308.955s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_through_poses__rosidl_typesupport_introspection_cpp.hpp
+[308.955s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/spin__rosidl_typesupport_introspection_cpp.hpp
+[308.956s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/spin__type_support.cpp
+[308.956s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_to_pose__rosidl_typesupport_introspection_cpp.hpp
+[308.956s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dummy_behavior__type_support.cpp
+[308.956s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__rosidl_typesupport_introspection_cpp.hpp
+[308.956s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/wait__rosidl_typesupport_introspection_cpp.hpp
+[308.956s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_waypoints__rosidl_typesupport_introspection_cpp.hpp
+[308.956s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/drive_on_heading__rosidl_typesupport_introspection_cpp.hpp
+[308.956s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/back_up__rosidl_typesupport_introspection_cpp.hpp
+[308.956s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/lib/libnav2_msgs__rosidl_typesupport_introspection_cpp.so
+[308.957s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_msgs/lib/libnav2_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[308.957s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/lib/libnav2_msgs__rosidl_typesupport_cpp.so
+[308.962s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_msgs/lib/libnav2_msgs__rosidl_typesupport_cpp.so" to ""
+[308.963s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/environment/pythonpath.sh
+[308.963s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/environment/pythonpath.dsv
+[308.963s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs-1.1.6-py3.10.egg-info
+[308.963s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs-1.1.6-py3.10.egg-info/PKG-INFO
+[308.963s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs-1.1.6-py3.10.egg-info/dependency_links.txt
+[308.964s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs-1.1.6-py3.10.egg-info/SOURCES.txt
+[308.966s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs-1.1.6-py3.10.egg-info/top_level.txt
+[308.967s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs
+[308.969s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg
+[308.970s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_behavior_tree_status_change_s.c
+[308.972s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_speed_limit.py
+[308.973s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_behavior_tree_status_change.py
+[308.974s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_costmap_s.c
+[308.975s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_speed_limit_s.c
+[308.976s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_particle_cloud.py
+[308.978s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_particle_s.c
+[308.979s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_costmap_filter_info.py
+[308.980s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/__init__.py
+[308.980s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_costmap.py
+[308.980s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_particle.py
+[308.981s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_costmap_filter_info_s.c
+[308.981s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_behavior_tree_log_s.c
+[308.982s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_costmap_meta_data_s.c
+[308.982s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_particle_cloud_s.c
+[308.983s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_behavior_tree_log.py
+[308.983s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_voxel_grid_s.c
+[308.984s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_voxel_grid.py
+[308.984s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_costmap_meta_data.py
+[308.985s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/nav2_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so
+[308.985s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/nav2_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so
+[308.986s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/nav2_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so
+[308.988s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/_nav2_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[309.004s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/__init__.py
+[309.004s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/libnav2_msgs__rosidl_generator_py.so
+[309.004s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/_nav2_msgs_s.ep.rosidl_typesupport_c.c
+[309.004s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv
+[309.004s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_manage_lifecycle_nodes_s.c
+[309.005s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_manage_lifecycle_nodes.py
+[309.005s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_is_path_valid.py
+[309.005s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_is_path_valid_s.c
+[309.005s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_clear_costmap_around_robot_s.c
+[309.005s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_clear_entire_costmap_s.c
+[309.005s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_get_costmap_s.c
+[309.006s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_save_map.py
+[309.006s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/__init__.py
+[309.006s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_load_map_s.c
+[309.006s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_clear_costmap_except_region.py
+[309.006s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_load_map.py
+[309.006s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_clear_entire_costmap.py
+[309.006s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_save_map_s.c
+[309.007s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_clear_costmap_except_region_s.c
+[309.007s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_get_costmap.py
+[309.007s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_clear_costmap_around_robot.py
+[309.007s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/_nav2_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[309.007s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action
+[309.007s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_follow_waypoints.py
+[309.007s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_navigate_through_poses_s.c
+[309.008s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_follow_path_s.c
+[309.008s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_wait_s.c
+[309.008s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_follow_waypoints_s.c
+[309.008s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_dummy_behavior_s.c
+[309.008s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_compute_path_to_pose.py
+[309.010s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_dummy_behavior.py
+[309.011s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_spin_s.c
+[309.012s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_compute_path_through_poses.py
+[309.012s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_back_up_s.c
+[309.013s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/__init__.py
+[309.013s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_assisted_teleop_s.c
+[309.013s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_compute_path_to_pose_s.c
+[309.013s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_smooth_path_s.c
+[309.013s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_follow_path.py
+[309.014s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_spin.py
+[309.014s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_navigate_to_pose.py
+[309.015s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_assisted_teleop.py
+[309.020s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_compute_path_through_poses_s.c
+[309.021s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_navigate_to_pose_s.c
+[309.023s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_smooth_path.py
+[309.024s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_back_up.py
+[309.024s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_drive_on_heading.py
+[309.024s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_wait.py
+[309.024s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_drive_on_heading_s.c
+[309.024s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_navigate_through_poses.py
+[309.316s] Listing '/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs'...
+[309.316s] Compiling '/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/__init__.py'...
+[309.316s] Listing '/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action'...
+[309.316s] Compiling '/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/__init__.py'...
+[309.316s] Compiling '/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_assisted_teleop.py'...
+[309.317s] Compiling '/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_back_up.py'...
+[309.317s] Compiling '/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_compute_path_through_poses.py'...
+[309.317s] Compiling '/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_compute_path_to_pose.py'...
+[309.317s] Compiling '/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_drive_on_heading.py'...
+[309.317s] Compiling '/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_dummy_behavior.py'...
+[309.317s] Compiling '/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_follow_path.py'...
+[309.317s] Compiling '/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_follow_waypoints.py'...
+[309.317s] Compiling '/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_navigate_through_poses.py'...
+[309.318s] Compiling '/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_navigate_to_pose.py'...
+[309.318s] Compiling '/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_smooth_path.py'...
+[309.318s] Compiling '/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_spin.py'...
+[309.318s] Compiling '/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_wait.py'...
+[309.318s] Listing '/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg'...
+[309.318s] Compiling '/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/__init__.py'...
+[309.318s] Compiling '/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_behavior_tree_log.py'...
+[309.318s] Compiling '/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_behavior_tree_status_change.py'...
+[309.319s] Compiling '/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_costmap.py'...
+[309.319s] Compiling '/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_costmap_filter_info.py'...
+[309.319s] Compiling '/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_costmap_meta_data.py'...
+[309.319s] Compiling '/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_particle.py'...
+[309.319s] Compiling '/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_particle_cloud.py'...
+[309.319s] Compiling '/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_speed_limit.py'...
+[309.319s] Compiling '/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_voxel_grid.py'...
+[309.319s] Listing '/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv'...
+[309.319s] Compiling '/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/__init__.py'...
+[309.320s] Compiling '/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_clear_costmap_around_robot.py'...
+[309.320s] Compiling '/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_clear_costmap_except_region.py'...
+[309.320s] Compiling '/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_clear_entire_costmap.py'...
+[309.320s] Compiling '/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_get_costmap.py'...
+[309.320s] Compiling '/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_is_path_valid.py'...
+[309.320s] Compiling '/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_load_map.py'...
+[309.320s] Compiling '/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_manage_lifecycle_nodes.py'...
+[309.320s] Compiling '/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_save_map.py'...
+[309.331s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/nav2_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so
+[309.332s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/nav2_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so" to ""
+[309.333s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/nav2_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so
+[309.334s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/nav2_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so" to ""
+[309.335s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/nav2_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so
+[309.338s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/nav2_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so" to ""
+[309.338s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/lib/libnav2_msgs__rosidl_generator_py.so
+[309.338s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_msgs/lib/libnav2_msgs__rosidl_generator_py.so" to ""
+[309.339s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/msg/Costmap.idl
+[309.339s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/msg/CostmapMetaData.idl
+[309.340s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/msg/CostmapFilterInfo.idl
+[309.340s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/msg/SpeedLimit.idl
+[309.341s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/msg/VoxelGrid.idl
+[309.341s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/msg/BehaviorTreeStatusChange.idl
+[309.342s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/msg/BehaviorTreeLog.idl
+[309.342s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/msg/Particle.idl
+[309.343s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/msg/ParticleCloud.idl
+[309.344s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/srv/GetCostmap.idl
+[309.344s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/srv/IsPathValid.idl
+[309.344s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/srv/ClearCostmapExceptRegion.idl
+[309.345s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/srv/ClearCostmapAroundRobot.idl
+[309.345s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/srv/ClearEntireCostmap.idl
+[309.346s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/srv/ManageLifecycleNodes.idl
+[309.346s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/srv/LoadMap.idl
+[309.347s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/srv/SaveMap.idl
+[309.348s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/action/AssistedTeleop.idl
+[309.348s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/action/BackUp.idl
+[309.349s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/action/ComputePathToPose.idl
+[309.349s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/action/ComputePathThroughPoses.idl
+[309.350s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/action/DriveOnHeading.idl
+[309.350s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/action/SmoothPath.idl
+[309.350s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/action/FollowPath.idl
+[309.351s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/action/NavigateToPose.idl
+[309.351s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/action/NavigateThroughPoses.idl
+[309.352s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/action/Wait.idl
+[309.352s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/action/Spin.idl
+[309.361s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/action/DummyBehavior.idl
+[309.361s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/action/FollowWaypoints.idl
+[309.362s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/msg/Costmap.msg
+[309.362s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/msg/CostmapMetaData.msg
+[309.362s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/msg/CostmapFilterInfo.msg
+[309.363s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/msg/SpeedLimit.msg
+[309.363s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/msg/VoxelGrid.msg
+[309.363s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/msg/BehaviorTreeStatusChange.msg
+[309.364s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/msg/BehaviorTreeLog.msg
+[309.364s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/msg/Particle.msg
+[309.364s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/msg/ParticleCloud.msg
+[309.364s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/srv/GetCostmap.srv
+[309.365s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/srv/GetCostmap_Request.msg
+[309.367s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/srv/GetCostmap_Response.msg
+[309.367s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/srv/IsPathValid.srv
+[309.368s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/srv/IsPathValid_Request.msg
+[309.368s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/srv/IsPathValid_Response.msg
+[309.368s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/srv/ClearCostmapExceptRegion.srv
+[309.368s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/srv/ClearCostmapExceptRegion_Request.msg
+[309.368s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/srv/ClearCostmapExceptRegion_Response.msg
+[309.368s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/srv/ClearCostmapAroundRobot.srv
+[309.369s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/srv/ClearCostmapAroundRobot_Request.msg
+[309.369s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/srv/ClearCostmapAroundRobot_Response.msg
+[309.369s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/srv/ClearEntireCostmap.srv
+[309.369s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/srv/ClearEntireCostmap_Request.msg
+[309.369s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/srv/ClearEntireCostmap_Response.msg
+[309.369s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/srv/ManageLifecycleNodes.srv
+[309.369s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/srv/ManageLifecycleNodes_Request.msg
+[309.370s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/srv/ManageLifecycleNodes_Response.msg
+[309.370s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/srv/LoadMap.srv
+[309.370s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/srv/LoadMap_Request.msg
+[309.370s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/srv/LoadMap_Response.msg
+[309.371s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/srv/SaveMap.srv
+[309.371s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/srv/SaveMap_Request.msg
+[309.372s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/srv/SaveMap_Response.msg
+[309.372s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/action/AssistedTeleop.action
+[309.373s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/action/BackUp.action
+[309.373s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/action/ComputePathToPose.action
+[309.374s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/action/ComputePathThroughPoses.action
+[309.375s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/action/DriveOnHeading.action
+[309.375s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/action/SmoothPath.action
+[309.375s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/action/FollowPath.action
+[309.376s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/action/NavigateToPose.action
+[309.376s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/action/NavigateThroughPoses.action
+[309.377s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/action/Wait.action
+[309.377s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/action/Spin.action
+[309.378s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/action/DummyBehavior.action
+[309.378s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/action/FollowWaypoints.action
+[309.379s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/ament_index/resource_index/package_run_dependencies/nav2_msgs
+[309.380s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/ament_index/resource_index/parent_prefix_path/nav2_msgs
+[309.380s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/environment/ament_prefix_path.sh
+[309.381s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/environment/ament_prefix_path.dsv
+[309.381s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/environment/path.sh
+[309.382s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/environment/path.dsv
+[309.382s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/local_setup.bash
+[309.383s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/local_setup.sh
+[309.383s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/local_setup.zsh
+[309.384s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/local_setup.dsv
+[309.384s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/package.dsv
+[309.385s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/ament_index/resource_index/packages/nav2_msgs
+[309.386s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/cmake/export_nav2_msgs__rosidl_generator_cExport.cmake
+[309.386s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/cmake/export_nav2_msgs__rosidl_generator_cExport-release.cmake
+[309.387s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/cmake/export_nav2_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[309.387s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/cmake/export_nav2_msgs__rosidl_typesupport_fastrtps_cExport-release.cmake
+[309.388s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/cmake/export_nav2_msgs__rosidl_generator_cppExport.cmake
+[309.388s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/cmake/export_nav2_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[309.389s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/cmake/export_nav2_msgs__rosidl_typesupport_fastrtps_cppExport-release.cmake
+[309.390s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/cmake/nav2_msgs__rosidl_typesupport_introspection_cExport.cmake
+[309.390s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/cmake/nav2_msgs__rosidl_typesupport_introspection_cExport-release.cmake
+[309.391s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/cmake/nav2_msgs__rosidl_typesupport_cExport.cmake
+[309.391s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/cmake/nav2_msgs__rosidl_typesupport_cExport-release.cmake
+[309.392s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/cmake/nav2_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[309.392s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/cmake/nav2_msgs__rosidl_typesupport_introspection_cppExport-release.cmake
+[309.393s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/cmake/nav2_msgs__rosidl_typesupport_cppExport.cmake
+[309.394s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/cmake/nav2_msgs__rosidl_typesupport_cppExport-release.cmake
+[309.394s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/cmake/export_nav2_msgs__rosidl_generator_pyExport.cmake
+[309.395s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/cmake/export_nav2_msgs__rosidl_generator_pyExport-release.cmake
+[309.395s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/cmake/rosidl_cmake-extras.cmake
+[309.396s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[309.397s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[309.397s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[309.398s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[309.398s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[309.399s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[309.399s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/cmake/nav2_msgsConfig.cmake
+[309.400s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/cmake/nav2_msgsConfig-version.cmake
+[309.400s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/package.xml
+[310.075s] Invoked command in '/home/wheeltec/wheeltec_ros2/build/nav2_msgs' returned '0': CMAKE_PREFIX_PATH=/home/wheeltec/wheeltec_ros2/install/nav2_common:/home/wheeltec/wheeltec_ros2/install/yesense_std_ros2:/home/wheeltec/wheeltec_ros2/install/yesense_interface:/home/wheeltec/wheeltec_ros2/install/wheeltec_slam_toolbox:/home/wheeltec/wheeltec_ros2/install/wheeltec_rviz2:/home/wheeltec/wheeltec_ros2/install/wheeltec_rrt_msg:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_urdf:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rtab:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt:/home/wheeltec/wheeltec_ros2/install/turn_on_wheeltec_robot:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_msg:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_kcf:/home/wheeltec/wheeltec_ros2/install/wheeltec_path_follow:/home/wheeltec/wheeltec_ros2/install/wheeltec_nav2:/home/wheeltec/wheeltec_ros2/install/wheeltec_multi:/home/wheeltec/wheeltec_ros2/install/wheeltec_mic_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_mic_msg:/home/wheeltec/wheeltec_ros2/install/wheeltec_joy:/home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver:/home/wheeltec/wheeltec_ros2/install/wheeltec_cartographer:/home/wheeltec/wheeltec_ros2/install/wheeltec_aiui:/home/wheeltec/wheeltec_ros2/install/web_video_server:/home/wheeltec/wheeltec_ros2/install/usb_cam:/home/wheeltec/wheeltec_ros2/install/ublox:/home/wheeltec/wheeltec_ros2/install/ublox_gps:/home/wheeltec/wheeltec_ros2/install/ublox_msgs:/home/wheeltec/wheeltec_ros2/install/ublox_serialization:/home/wheeltec/wheeltec_ros2/install/tts:/home/wheeltec/wheeltec_ros2/install/slam_gmapping:/home/wheeltec/wheeltec_ros2/install/bodyreader:/home/wheeltec/wheeltec_ros2/install/serial:/home/wheeltec/wheeltec_ros2/install/qt_ros_test:/home/wheeltec/wheeltec_ros2/install/orb_slam2_ros:/home/wheeltec/wheeltec_ros2/install/openslam_gmapping:/home/wheeltec/wheeltec_ros2/install/ollama_ros_msgs:/home/wheeltec/wheeltec_ros2/install/nmea_msgs:/home/wheeltec/wheeltec_ros2/install/nav2_bringup:/home/wheeltec/wheeltec_ros2/install/navigation2:/home/wheeltec/wheeltec_ros2/install/nav2_smoother:/home/wheeltec/wheeltec_ros2/install/nav2_dwb_controller:/home/wheeltec/wheeltec_ros2/install/nav2_controller:/home/wheeltec/wheeltec_ros2/install/dwb_plugins:/home/wheeltec/wheeltec_ros2/install/dwb_critics:/home/wheeltec/wheeltec_ros2/install/dwb_core:/home/wheeltec/wheeltec_ros2/install/nav_2d_utils:/home/wheeltec/wheeltec_ros2/install/dwb_msgs:/home/wheeltec/wheeltec_ros2/install/nav_2d_msgs:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_follower:/home/wheeltec/wheeltec_ros2/install/nav2_theta_star_planner:/home/wheeltec/wheeltec_ros2/install/nav2_smac_planner:/home/wheeltec/wheeltec_ros2/install/nav2_rotation_shim_controller:/home/wheeltec/wheeltec_ros2/install/nav2_regulated_pure_pursuit_controller:/home/wheeltec/wheeltec_ros2/install/nav2_planner:/home/wheeltec/wheeltec_ros2/install/nav2_navfn_planner:/home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller:/home/wheeltec/wheeltec_ros2/install/nav2_constrained_smoother:/home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator:/home/wheeltec/wheeltec_ros2/install/nav2_behaviors:/home/wheeltec/wheeltec_ros2/install/nav2_core:/home/wheeltec/wheeltec_ros2/install/nav2_collision_monitor:/home/wheeltec/wheeltec_ros2/install/costmap_queue:/home/wheeltec/wheeltec_ros2/install/nav2_costmap_2d:/home/wheeltec/wheeltec_ros2/install/nav2_voxel_grid:/home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother:/home/wheeltec/wheeltec_ros2/install/nav2_rviz_plugins:/home/wheeltec/wheeltec_ros2/install/nav2_map_server:/home/wheeltec/wheeltec_ros2/install/nav2_lifecycle_manager:/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree:/home/wheeltec/wheeltec_ros2/install/nav2_amcl:/home/wheeltec/wheeltec_ros2/install/nav2_util:/home/wheeltec/wheeltec_ros2/install/nav2_msgs:/home/wheeltec/wheeltec_ros2/install/lslidar_driver:/home/wheeltec/wheeltec_ros2/install/lslidar_msgs:/home/wheeltec/wheeltec_ros2/install/ldlidar_stl_ros2:/home/wheeltec/wheeltec_ros2/install/ldlidar_sl_ros2:/home/wheeltec/wheeltec_ros2/install/bodyreader_msg:/home/wheeltec/wheeltec_ros2/install/astra_camera:/home/wheeltec/wheeltec_ros2/install/astra_camera_msgs:/home/wheeltec/wheeltec_ros2/install/aruco_ros:/home/wheeltec/wheeltec_ros2/install/aruco_msgs:/home/wheeltec/wheeltec_ros2/install/aruco:/home/wheeltec/wheeltec_ros2/install/ackermann_msgs:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --install /home/wheeltec/wheeltec_ros2/build/nav2_msgs

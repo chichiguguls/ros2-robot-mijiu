@@ -1,0 +1,53 @@
+# WebSocket跟随控制节点参数配置
+
+ws_follow_control:
+  ros__parameters:
+    # ==================== 机器人标识 ====================
+    # robot_13: 跟随控制频道
+    robot_id: 'robot_13'
+    
+    # ==================== WebSocket服务器配置 ====================
+    websocket_server: 'ws://websocket.lovelyrobot.cn:8874'
+    reconnect_interval: 5.0  # WebSocket断开后重连间隔（秒）
+    
+    # ==================== UWB跟随脚本配置 ====================
+    # 跟随脚本的完整路径
+    # 该脚本会启动 uwb_follower_ros2 和 stm32_usart_ros2 节点
+    follow_script_path: '/home/wheeltec/wheeltec_ros2/start_uwb_and_usart.sh'
+    
+    # ==================== 遥控模式速度配置 ====================
+    # flagType=0（遥控模式）时的速度参数
+    linear_speed: 0.3   # 线速度（m/s）
+    angular_speed: 0.5  # 角速度（rad/s）
+
+# ==================== 消息协议说明 ====================
+# 
+# WebSocket接收消息格式：
+# {
+#     "message_location": "robot_13",          // 必须是robot_13
+#     "receivingUserId": "1_robot_8",          // 目标机器人ID
+#     "sentTime": "2025-10-24 13:36:47",
+#     "flag": true,                             // 开关标志
+#     "message": "",
+#     "flagType": "0",                          // 控制类型：0=遥控，1=跟随
+#     "port": "8874",
+#     "url": "/webSocketApi/webSocketApiController/sendInfoJSON"
+# }
+#
+# flagType说明：
+#   "0": 遥控模式 - 停止跟随，允许手动遥控
+#   "1": 跟随模式 - 启动UWB跟随脚本，机器人自动跟随目标
+#
+# ==================== 功能分工 ====================
+#
+# robot_8 (ws_nav_bridge_node):
+#   - 导航功能（单点/多点导航）
+#   - 速度控制（前进/后退/左转/右转/停止）
+#
+# robot_13 (ws_follow_control_node):
+#   - 跟随模式切换
+#   - UWB跟随功能控制
+#   - 遥控/跟随模式切换
+
+
+

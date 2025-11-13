@@ -1,0 +1,126 @@
+[  4%] [32mBuilding CXX object CMakeFiles/mppi_controller.dir/src/optimizer.cpp.o[0m
+[  4%] [32mBuilding CXX object CMakeFiles/mppi_controller.dir/src/controller.cpp.o[0m
+[  6%] [32mBuilding CXX object CMakeFiles/mppi_critics.dir/src/critics/goal_critic.cpp.o[0m
+[  8%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[ 10%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[ 13%] [32mBuilding CXX object CMakeFiles/mppi_critics.dir/src/critics/obstacles_critic.cpp.o[0m
+[ 15%] [32m[1mLinking CXX static library libgtest_main.a[0m
+[ 15%] Built target gtest_main
+[ 17%] [32mBuilding CXX object CMakeFiles/mppi_controller.dir/src/critic_manager.cpp.o[0m
+[ 19%] [32m[1mLinking CXX static library libgtest.a[0m
+[ 19%] Built target gtest
+[ 21%] [32mBuilding CXX object CMakeFiles/mppi_controller.dir/src/trajectory_visualizer.cpp.o[0m
+[ 23%] [32mBuilding CXX object CMakeFiles/mppi_critics.dir/src/critics/goal_angle_critic.cpp.o[0m
+[ 26%] [32mBuilding CXX object CMakeFiles/mppi_critics.dir/src/critics/path_angle_critic.cpp.o[0m
+[ 28%] [32mBuilding CXX object CMakeFiles/mppi_controller.dir/src/parameters_handler.cpp.o[0m
+[ 30%] [32mBuilding CXX object CMakeFiles/mppi_critics.dir/src/critics/prefer_forward_critic.cpp.o[0m
+[ 32%] [32mBuilding CXX object CMakeFiles/mppi_controller.dir/src/path_handler.cpp.o[0m
+[ 34%] [32mBuilding CXX object CMakeFiles/mppi_critics.dir/src/critics/path_follow_critic.cpp.o[0m
+[ 36%] [32mBuilding CXX object CMakeFiles/mppi_critics.dir/src/critics/path_align_critic.cpp.o[0m
+[ 39%] [32mBuilding CXX object CMakeFiles/mppi_critics.dir/src/critics/twirling_critic.cpp.o[0m
+[ 41%] [32mBuilding CXX object CMakeFiles/mppi_controller.dir/src/noise_generator.cpp.o[0m
+[ 43%] [32m[1mLinking CXX shared library libmppi_controller.so[0m
+[ 43%] Built target mppi_controller
+[ 45%] [32mBuilding CXX object CMakeFiles/mppi_critics.dir/src/critics/constraint_critic.cpp.o[0m
+[ 50%] [32mBuilding CXX object test/CMakeFiles/noise_generator_test.dir/noise_generator_test.cpp.o[0m
+[ 50%] [32mBuilding CXX object test/CMakeFiles/parameter_handler_test.dir/parameter_handler_test.cpp.o[0m
+[ 52%] [32mBuilding CXX object test/CMakeFiles/models_test.dir/models_test.cpp.o[0m
+[ 54%] [32mBuilding CXX object test/CMakeFiles/controller_state_transition_test.dir/controller_state_transition_test.cpp.o[0m
+[ 56%] [32mBuilding CXX object test/CMakeFiles/optimizer_smoke_test.dir/optimizer_smoke_test.cpp.o[0m
+[ 58%] [32m[1mLinking CXX shared library libmppi_critics.so[0m
+[ 58%] Built target mppi_critics
+[ 60%] [32m[1mLinking CXX executable parameter_handler_test[0m
+[ 60%] Built target parameter_handler_test
+[ 63%] [32m[1mLinking CXX executable models_test[0m
+[ 63%] Built target models_test
+[ 65%] [32m[1mLinking CXX executable noise_generator_test[0m
+[ 65%] Built target noise_generator_test
+[ 67%] [32m[1mLinking CXX executable controller_state_transition_test[0m
+[ 69%] [32m[1mLinking CXX executable optimizer_smoke_test[0m
+[ 69%] Built target controller_state_transition_test
+[ 69%] Built target optimizer_smoke_test
+[ 71%] [32mBuilding CXX object test/CMakeFiles/critic_manager_test.dir/critic_manager_test.cpp.o[0m
+[ 73%] [32m[1mLinking CXX executable critic_manager_test[0m
+[ 73%] Built target critic_manager_test
+[ 76%] [32mBuilding CXX object test/CMakeFiles/optimizer_unit_tests.dir/optimizer_unit_tests.cpp.o[0m
+[01m[K/home/wheeltec/wheeltec_ros2/src/navigation2-humble/nav2_mppi_controller/test/optimizer_unit_tests.cpp:[m[K In member function ‘[01m[Kstd::pair<double, double> OptimizerTester::getVelLimits()[m[K’:
+[01m[K/home/wheeltec/wheeltec_ros2/src/navigation2-humble/nav2_mppi_controller/test/optimizer_unit_tests.cpp:147:3:[m[K [01;36m[Knote: [m[Kparameter passing for argument of type ‘[01m[Kstd::pair<double, double>[m[K’ when C++17 is enabled changed to match C++14 ]8;;https://gcc.gnu.org/gcc-10/changes.html#empty_basein GCC 10.1]8;;
+  147 |   [01;36m[K{[m[K
+      |   [01;36m[K^[m[K
+[ 78%] [32m[1mLinking CXX executable optimizer_unit_tests[0m
+[ 78%] Built target optimizer_unit_tests
+[ 80%] [32mBuilding CXX object test/CMakeFiles/critics_tests.dir/critics_tests.cpp.o[0m
+[ 82%] [32mBuilding CXX object test/CMakeFiles/path_handler_test.dir/path_handler_test.cpp.o[0m
+[ 84%] [32m[1mLinking CXX executable path_handler_test[0m
+[ 84%] Built target path_handler_test
+[ 86%] [32m[1mLinking CXX executable critics_tests[0m
+[ 86%] Built target critics_tests
+[ 91%] [32mBuilding CXX object test/CMakeFiles/trajectory_visualizer_tests.dir/trajectory_visualizer_tests.cpp.o[0m
+[ 91%] [32mBuilding CXX object test/CMakeFiles/utils_test.dir/utils_test.cpp.o[0m
+[ 93%] [32m[1mLinking CXX executable utils_test[0m
+[ 93%] Built target utils_test
+[ 95%] [32m[1mLinking CXX executable trajectory_visualizer_tests[0m
+[ 95%] Built target trajectory_visualizer_tests
+[ 97%] [32mBuilding CXX object test/CMakeFiles/motion_model_tests.dir/motion_model_tests.cpp.o[0m
+[100%] [32m[1mLinking CXX executable motion_model_tests[0m
+[100%] Built target motion_model_tests
+-- Install configuration: "Release"
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/lib/libmppi_controller.so
+-- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/lib/libmppi_controller.so" to ""
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/lib/libmppi_critics.so
+-- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/lib/libmppi_critics.so" to ""
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/include/
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/include//nav2_mppi_controller
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/include//nav2_mppi_controller/controller.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/include//nav2_mppi_controller/motion_models.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/include//nav2_mppi_controller/critics
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/include//nav2_mppi_controller/critics/prefer_forward_critic.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/include//nav2_mppi_controller/critics/path_angle_critic.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/include//nav2_mppi_controller/critics/goal_critic.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/include//nav2_mppi_controller/critics/obstacles_critic.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/include//nav2_mppi_controller/critics/path_align_critic.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/include//nav2_mppi_controller/critics/path_follow_critic.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/include//nav2_mppi_controller/critics/constraint_critic.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/include//nav2_mppi_controller/critics/goal_angle_critic.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/include//nav2_mppi_controller/critics/twirling_critic.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/include//nav2_mppi_controller/models
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/include//nav2_mppi_controller/models/control_sequence.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/include//nav2_mppi_controller/models/optimizer_settings.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/include//nav2_mppi_controller/models/constraints.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/include//nav2_mppi_controller/models/path.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/include//nav2_mppi_controller/models/state.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/include//nav2_mppi_controller/models/trajectories.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/include//nav2_mppi_controller/tools
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/include//nav2_mppi_controller/tools/utils.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/include//nav2_mppi_controller/tools/noise_generator.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/include//nav2_mppi_controller/tools/trajectory_visualizer.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/include//nav2_mppi_controller/tools/path_handler.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/include//nav2_mppi_controller/tools/parameters_handler.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/include//nav2_mppi_controller/optimizer.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/include//nav2_mppi_controller/critic_function.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/include//nav2_mppi_controller/critic_manager.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/include//nav2_mppi_controller/critic_data.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/share/nav2_mppi_controller/environment/library_path.sh
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/share/nav2_mppi_controller/environment/library_path.dsv
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/share/nav2_mppi_controller/mppic.xml
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/share/nav2_mppi_controller/critics.xml
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/share/ament_index/resource_index/package_run_dependencies/nav2_mppi_controller
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/share/ament_index/resource_index/parent_prefix_path/nav2_mppi_controller
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/share/nav2_mppi_controller/environment/ament_prefix_path.sh
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/share/nav2_mppi_controller/environment/ament_prefix_path.dsv
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/share/nav2_mppi_controller/environment/path.sh
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/share/nav2_mppi_controller/environment/path.dsv
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/share/nav2_mppi_controller/local_setup.bash
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/share/nav2_mppi_controller/local_setup.sh
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/share/nav2_mppi_controller/local_setup.zsh
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/share/nav2_mppi_controller/local_setup.dsv
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/share/nav2_mppi_controller/package.dsv
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/share/ament_index/resource_index/packages/nav2_mppi_controller
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/share/ament_index/resource_index/nav2_core__pluginlib__plugin/nav2_mppi_controller
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/share/ament_index/resource_index/nav2_mppi_controller__pluginlib__plugin/nav2_mppi_controller
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/share/nav2_mppi_controller/cmake/ament_cmake_export_libraries-extras.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/share/nav2_mppi_controller/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/share/nav2_mppi_controller/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/share/nav2_mppi_controller/cmake/nav2_mppi_controllerConfig.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/share/nav2_mppi_controller/cmake/nav2_mppi_controllerConfig-version.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/share/nav2_mppi_controller/package.xml

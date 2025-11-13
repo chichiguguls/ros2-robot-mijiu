@@ -1,0 +1,264 @@
+[0.077s] Invoking command in '/home/wheeltec/wheeltec_ros2/build/nmea_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --build /home/wheeltec/wheeltec_ros2/build/nmea_msgs -- -j6 -l6
+[0.220s] [  1%] Built target nmea_msgs__cpp
+[0.239s] [ 12%] Built target nmea_msgs__rosidl_generator_c
+[0.298s] [ 12%] Built target ament_cmake_python_copy_nmea_msgs
+[0.306s] [ 24%] Built target nmea_msgs__rosidl_typesupport_cpp
+[0.346s] [ 35%] Built target nmea_msgs__rosidl_typesupport_c
+[0.360s] [ 46%] Built target nmea_msgs__rosidl_typesupport_fastrtps_c
+[0.406s] [ 58%] Built target nmea_msgs__rosidl_typesupport_introspection_c
+[0.460s] [ 69%] Built target nmea_msgs__rosidl_typesupport_introspection_cpp
+[0.513s] [ 81%] Built target nmea_msgs__rosidl_typesupport_fastrtps_cpp
+[0.554s] [ 81%] Built target nmea_msgs
+[0.598s] [ 82%] Built target nmea_msgs__py
+[0.656s] [ 92%] Built target nmea_msgs__rosidl_generator_py
+[0.706s] [ 94%] Built target nmea_msgs__rosidl_typesupport_fastrtps_c__pyext
+[0.752s] [ 97%] Built target nmea_msgs__rosidl_typesupport_c__pyext
+[0.799s] [100%] Built target nmea_msgs__rosidl_typesupport_introspection_c__pyext
+[1.330s] running egg_info
+[1.331s] writing nmea_msgs.egg-info/PKG-INFO
+[1.332s] writing dependency_links to nmea_msgs.egg-info/dependency_links.txt
+[1.333s] writing top-level names to nmea_msgs.egg-info/top_level.txt
+[1.350s] reading manifest file 'nmea_msgs.egg-info/SOURCES.txt'
+[1.352s] writing manifest file 'nmea_msgs.egg-info/SOURCES.txt'
+[1.438s] [100%] Built target ament_cmake_python_build_nmea_msgs_egg
+[1.464s] Invoked command in '/home/wheeltec/wheeltec_ros2/build/nmea_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --build /home/wheeltec/wheeltec_ros2/build/nmea_msgs -- -j6 -l6
+[1.468s] Invoking command in '/home/wheeltec/wheeltec_ros2/build/nmea_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --install /home/wheeltec/wheeltec_ros2/build/nmea_msgs
+[1.484s] -- Install configuration: ""
+[1.484s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/ament_index/resource_index/rosidl_interfaces/nmea_msgs
+[1.485s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs
+[1.485s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg
+[1.485s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/gprmc.h
+[1.485s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/sentence.h
+[1.486s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/gpgsv.h
+[1.486s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/gpgst.h
+[1.487s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/rosidl_generator_c__visibility_control.h
+[1.488s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/gpgga.h
+[1.488s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail
+[1.488s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgga__struct.h
+[1.488s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgsa__type_support.h
+[1.488s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gprmc__functions.h
+[1.488s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgga__type_support.h
+[1.488s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgsa__functions.h
+[1.488s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgsv__functions.h
+[1.489s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgst__type_support.h
+[1.489s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgst__functions.h
+[1.489s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgsv_satellite__struct.h
+[1.489s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gprmc__type_support.h
+[1.489s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/sentence__type_support.h
+[1.489s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgsv_satellite__type_support.h
+[1.489s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgga__functions.c
+[1.490s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgga__functions.h
+[1.490s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gprmc__functions.c
+[1.490s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/sentence__struct.h
+[1.490s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/sentence__functions.h
+[1.490s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgsv__functions.c
+[1.490s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgsa__functions.c
+[1.490s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgsa__struct.h
+[1.491s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/sentence__functions.c
+[1.491s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgst__functions.c
+[1.491s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgsv__struct.h
+[1.491s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgsv_satellite__functions.h
+[1.491s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgsv__type_support.h
+[1.491s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgsv_satellite__functions.c
+[1.492s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgst__struct.h
+[1.492s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gprmc__struct.h
+[1.492s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/gpgsa.h
+[1.492s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/gpgsv_satellite.h
+[1.492s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/environment/library_path.sh
+[1.492s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/environment/library_path.dsv
+[1.492s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/lib/libnmea_msgs__rosidl_generator_c.so
+[1.493s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs
+[1.493s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg
+[1.493s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[1.493s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail
+[1.493s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgsa__rosidl_typesupport_fastrtps_c.h
+[1.493s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgga__rosidl_typesupport_fastrtps_c.h
+[1.493s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgst__rosidl_typesupport_fastrtps_c.h
+[1.493s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgsv_satellite__rosidl_typesupport_fastrtps_c.h
+[1.494s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgsv__rosidl_typesupport_fastrtps_c.h
+[1.494s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gprmc__rosidl_typesupport_fastrtps_c.h
+[1.494s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/sentence__rosidl_typesupport_fastrtps_c.h
+[1.494s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/lib/libnmea_msgs__rosidl_typesupport_fastrtps_c.so
+[1.494s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs
+[1.494s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg
+[1.495s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail
+[1.495s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/sentence__rosidl_typesupport_introspection_c.h
+[1.495s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgsv__type_support.c
+[1.495s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/sentence__type_support.c
+[1.495s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gprmc__rosidl_typesupport_introspection_c.h
+[1.496s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgst__rosidl_typesupport_introspection_c.h
+[1.496s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgst__type_support.c
+[1.496s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgsv_satellite__rosidl_typesupport_introspection_c.h
+[1.496s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgga__rosidl_typesupport_introspection_c.h
+[1.496s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gprmc__type_support.c
+[1.497s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgsa__type_support.c
+[1.497s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgsa__rosidl_typesupport_introspection_c.h
+[1.497s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgga__type_support.c
+[1.497s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgsv_satellite__type_support.c
+[1.497s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgsv__rosidl_typesupport_introspection_c.h
+[1.497s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[1.497s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/lib/libnmea_msgs__rosidl_typesupport_introspection_c.so
+[1.498s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/lib/libnmea_msgs__rosidl_typesupport_c.so
+[1.498s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs
+[1.498s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg
+[1.498s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/sentence.hpp
+[1.498s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/gpgga.hpp
+[1.498s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/gpgsv.hpp
+[1.499s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/gprmc.hpp
+[1.499s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/gpgsa.hpp
+[1.499s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail
+[1.499s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gprmc__builder.hpp
+[1.499s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgga__type_support.hpp
+[1.499s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgst__type_support.hpp
+[1.499s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgga__traits.hpp
+[1.500s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/sentence__struct.hpp
+[1.500s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gprmc__struct.hpp
+[1.500s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgsv__type_support.hpp
+[1.500s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gprmc__type_support.hpp
+[1.500s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgga__builder.hpp
+[1.500s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgsa__builder.hpp
+[1.500s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgga__struct.hpp
+[1.500s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgsa__traits.hpp
+[1.501s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/sentence__traits.hpp
+[1.501s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgsv_satellite__builder.hpp
+[1.501s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgsv_satellite__struct.hpp
+[1.501s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgsa__type_support.hpp
+[1.501s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgsv_satellite__type_support.hpp
+[1.501s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgsv__traits.hpp
+[1.501s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgst__struct.hpp
+[1.502s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgst__builder.hpp
+[1.502s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gprmc__traits.hpp
+[1.502s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgst__traits.hpp
+[1.502s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/sentence__builder.hpp
+[1.502s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgsv__struct.hpp
+[1.502s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgsa__struct.hpp
+[1.502s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/sentence__type_support.hpp
+[1.503s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgsv_satellite__traits.hpp
+[1.503s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgsv__builder.hpp
+[1.503s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/gpgsv_satellite.hpp
+[1.503s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/gpgst.hpp
+[1.503s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[1.503s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs
+[1.504s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg
+[1.504s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[1.504s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail
+[1.504s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgsa__rosidl_typesupport_fastrtps_cpp.hpp
+[1.504s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgsv__rosidl_typesupport_fastrtps_cpp.hpp
+[1.504s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgga__rosidl_typesupport_fastrtps_cpp.hpp
+[1.505s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgst__rosidl_typesupport_fastrtps_cpp.hpp
+[1.505s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/dds_fastrtps
+[1.505s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgsv_satellite__rosidl_typesupport_fastrtps_cpp.hpp
+[1.505s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/sentence__rosidl_typesupport_fastrtps_cpp.hpp
+[1.505s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gprmc__rosidl_typesupport_fastrtps_cpp.hpp
+[1.505s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/lib/libnmea_msgs__rosidl_typesupport_fastrtps_cpp.so
+[1.505s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs
+[1.505s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg
+[1.506s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail
+[1.506s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gprmc__type_support.cpp
+[1.506s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgga__type_support.cpp
+[1.506s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgsv_satellite__rosidl_typesupport_introspection_cpp.hpp
+[1.506s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/sentence__rosidl_typesupport_introspection_cpp.hpp
+[1.506s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgst__rosidl_typesupport_introspection_cpp.hpp
+[1.506s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gprmc__rosidl_typesupport_introspection_cpp.hpp
+[1.506s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgsv_satellite__type_support.cpp
+[1.506s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/sentence__type_support.cpp
+[1.507s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgga__rosidl_typesupport_introspection_cpp.hpp
+[1.507s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgsa__rosidl_typesupport_introspection_cpp.hpp
+[1.507s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgsv__rosidl_typesupport_introspection_cpp.hpp
+[1.507s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgsv__type_support.cpp
+[1.507s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgsa__type_support.cpp
+[1.507s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/include/nmea_msgs/nmea_msgs/msg/detail/gpgst__type_support.cpp
+[1.507s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/lib/libnmea_msgs__rosidl_typesupport_introspection_cpp.so
+[1.507s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/lib/libnmea_msgs__rosidl_typesupport_cpp.so
+[1.507s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/environment/pythonpath.sh
+[1.508s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/environment/pythonpath.dsv
+[1.508s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/local/lib/python3.10/dist-packages/nmea_msgs-2.0.0-py3.10.egg-info
+[1.508s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/local/lib/python3.10/dist-packages/nmea_msgs-2.0.0-py3.10.egg-info/PKG-INFO
+[1.508s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/local/lib/python3.10/dist-packages/nmea_msgs-2.0.0-py3.10.egg-info/dependency_links.txt
+[1.508s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/local/lib/python3.10/dist-packages/nmea_msgs-2.0.0-py3.10.egg-info/SOURCES.txt
+[1.508s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/local/lib/python3.10/dist-packages/nmea_msgs-2.0.0-py3.10.egg-info/top_level.txt
+[1.508s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/local/lib/python3.10/dist-packages/nmea_msgs
+[1.508s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/local/lib/python3.10/dist-packages/nmea_msgs/nmea_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so
+[1.508s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/local/lib/python3.10/dist-packages/nmea_msgs/_nmea_msgs_s.ep.rosidl_typesupport_c.c
+[1.509s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/local/lib/python3.10/dist-packages/nmea_msgs/msg
+[1.509s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/local/lib/python3.10/dist-packages/nmea_msgs/msg/_gpgsv_satellite.py
+[1.509s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/local/lib/python3.10/dist-packages/nmea_msgs/msg/_gpgsv_satellite_s.c
+[1.509s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/local/lib/python3.10/dist-packages/nmea_msgs/msg/_gprmc_s.c
+[1.509s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/local/lib/python3.10/dist-packages/nmea_msgs/msg/_gpgsv_s.c
+[1.509s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/local/lib/python3.10/dist-packages/nmea_msgs/msg/__init__.py
+[1.509s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/local/lib/python3.10/dist-packages/nmea_msgs/msg/_gpgsv.py
+[1.509s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/local/lib/python3.10/dist-packages/nmea_msgs/msg/_gpgga_s.c
+[1.510s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/local/lib/python3.10/dist-packages/nmea_msgs/msg/_gpgga.py
+[1.510s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/local/lib/python3.10/dist-packages/nmea_msgs/msg/_sentence_s.c
+[1.510s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/local/lib/python3.10/dist-packages/nmea_msgs/msg/_sentence.py
+[1.510s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/local/lib/python3.10/dist-packages/nmea_msgs/msg/_gprmc.py
+[1.510s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/local/lib/python3.10/dist-packages/nmea_msgs/msg/_gpgsa.py
+[1.510s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/local/lib/python3.10/dist-packages/nmea_msgs/msg/_gpgst.py
+[1.510s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/local/lib/python3.10/dist-packages/nmea_msgs/msg/_gpgsa_s.c
+[1.510s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/local/lib/python3.10/dist-packages/nmea_msgs/msg/_gpgst_s.c
+[1.510s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/local/lib/python3.10/dist-packages/nmea_msgs/_nmea_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[1.511s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/local/lib/python3.10/dist-packages/nmea_msgs/nmea_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so
+[1.511s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/local/lib/python3.10/dist-packages/nmea_msgs/__init__.py
+[1.511s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/local/lib/python3.10/dist-packages/nmea_msgs/libnmea_msgs__rosidl_generator_py.so
+[1.511s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/local/lib/python3.10/dist-packages/nmea_msgs/nmea_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so
+[1.511s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/local/lib/python3.10/dist-packages/nmea_msgs/_nmea_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[1.609s] Listing '/home/wheeltec/wheeltec_ros2/install/nmea_msgs/local/lib/python3.10/dist-packages/nmea_msgs'...
+[1.609s] Listing '/home/wheeltec/wheeltec_ros2/install/nmea_msgs/local/lib/python3.10/dist-packages/nmea_msgs/msg'...
+[1.624s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/local/lib/python3.10/dist-packages/nmea_msgs/nmea_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so
+[1.624s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/local/lib/python3.10/dist-packages/nmea_msgs/nmea_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so
+[1.625s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/local/lib/python3.10/dist-packages/nmea_msgs/nmea_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so
+[1.626s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/lib/libnmea_msgs__rosidl_generator_py.so
+[1.627s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/msg/Sentence.idl
+[1.627s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/msg/Gpgga.idl
+[1.627s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/msg/Gpgsa.idl
+[1.627s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/msg/Gpgst.idl
+[1.628s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/msg/Gpgsv.idl
+[1.628s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/msg/GpgsvSatellite.idl
+[1.628s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/msg/Gprmc.idl
+[1.628s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/msg/Sentence.msg
+[1.628s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/msg/Gpgga.msg
+[1.628s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/msg/Gpgsa.msg
+[1.628s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/msg/Gpgst.msg
+[1.629s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/msg/Gpgsv.msg
+[1.629s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/msg/GpgsvSatellite.msg
+[1.629s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/msg/Gprmc.msg
+[1.629s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/ament_index/resource_index/package_run_dependencies/nmea_msgs
+[1.629s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/ament_index/resource_index/parent_prefix_path/nmea_msgs
+[1.629s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/environment/ament_prefix_path.sh
+[1.629s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/environment/ament_prefix_path.dsv
+[1.630s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/environment/path.sh
+[1.630s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/environment/path.dsv
+[1.630s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/local_setup.bash
+[1.630s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/local_setup.sh
+[1.630s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/local_setup.zsh
+[1.630s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/local_setup.dsv
+[1.630s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/package.dsv
+[1.630s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/ament_index/resource_index/packages/nmea_msgs
+[1.632s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/cmake/export_nmea_msgs__rosidl_generator_cExport.cmake
+[1.632s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/cmake/export_nmea_msgs__rosidl_generator_cExport-noconfig.cmake
+[1.632s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/cmake/export_nmea_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[1.632s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/cmake/export_nmea_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[1.633s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/cmake/nmea_msgs__rosidl_typesupport_introspection_cExport.cmake
+[1.633s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/cmake/nmea_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[1.633s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/cmake/nmea_msgs__rosidl_typesupport_cExport.cmake
+[1.634s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/cmake/nmea_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[1.634s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/cmake/export_nmea_msgs__rosidl_generator_cppExport.cmake
+[1.635s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/cmake/export_nmea_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[1.635s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/cmake/export_nmea_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[1.637s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/cmake/nmea_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[1.637s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/cmake/nmea_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[1.637s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/cmake/nmea_msgs__rosidl_typesupport_cppExport.cmake
+[1.637s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/cmake/nmea_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[1.637s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/cmake/export_nmea_msgs__rosidl_generator_pyExport.cmake
+[1.638s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/cmake/export_nmea_msgs__rosidl_generator_pyExport-noconfig.cmake
+[1.638s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/cmake/rosidl_cmake-extras.cmake
+[1.638s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.638s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.638s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[1.638s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[1.638s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[1.638s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[1.639s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/cmake/nmea_msgsConfig.cmake
+[1.639s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/cmake/nmea_msgsConfig-version.cmake
+[1.639s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nmea_msgs/share/nmea_msgs/package.xml
+[1.645s] Invoked command in '/home/wheeltec/wheeltec_ros2/build/nmea_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --install /home/wheeltec/wheeltec_ros2/build/nmea_msgs

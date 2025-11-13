@@ -1,0 +1,47 @@
+[0.069s] Invoking command in '/home/wheeltec/wheeltec_ros2/build/nav2_common': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --build /home/wheeltec/wheeltec_ros2/build/nav2_common -- -j6 -l6
+[0.194s] Built target ament_cmake_python_copy_nav2_common
+[0.835s] running egg_info
+[0.836s] writing nav2_common.egg-info/PKG-INFO
+[0.837s] writing dependency_links to nav2_common.egg-info/dependency_links.txt
+[0.838s] writing top-level names to nav2_common.egg-info/top_level.txt
+[0.856s] reading manifest file 'nav2_common.egg-info/SOURCES.txt'
+[0.857s] writing manifest file 'nav2_common.egg-info/SOURCES.txt'
+[0.938s] Built target ament_cmake_python_build_nav2_common_egg
+[0.966s] Invoked command in '/home/wheeltec/wheeltec_ros2/build/nav2_common' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --build /home/wheeltec/wheeltec_ros2/build/nav2_common -- -j6 -l6
+[0.999s] Invoking command in '/home/wheeltec/wheeltec_ros2/build/nav2_common': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --install /home/wheeltec/wheeltec_ros2/build/nav2_common
+[1.015s] -- Install configuration: ""
+[1.016s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_common/share/nav2_common/environment/pythonpath.sh
+[1.016s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_common/share/nav2_common/environment/pythonpath.dsv
+[1.016s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common-1.1.6-py3.10.egg-info
+[1.017s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common-1.1.6-py3.10.egg-info/PKG-INFO
+[1.017s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common-1.1.6-py3.10.egg-info/dependency_links.txt
+[1.017s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common-1.1.6-py3.10.egg-info/SOURCES.txt
+[1.017s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common-1.1.6-py3.10.egg-info/top_level.txt
+[1.018s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common
+[1.018s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common/__init__.py
+[1.018s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common/launch
+[1.019s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common/launch/__init__.py
+[1.019s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common/launch/replace_string.py
+[1.019s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common/launch/rewritten_yaml.py
+[1.019s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common/launch/has_node_params.py
+[1.110s] Listing '/home/wheeltec/wheeltec_ros2/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common'...
+[1.110s] Listing '/home/wheeltec/wheeltec_ros2/install/nav2_common/local/lib/python3.10/dist-packages/nav2_common/launch'...
+[1.122s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_common/share/ament_index/resource_index/package_run_dependencies/nav2_common
+[1.123s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_common/share/ament_index/resource_index/parent_prefix_path/nav2_common
+[1.123s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_common/share/nav2_common/environment/ament_prefix_path.sh
+[1.124s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_common/share/nav2_common/environment/ament_prefix_path.dsv
+[1.124s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_common/share/nav2_common/environment/path.sh
+[1.124s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_common/share/nav2_common/environment/path.dsv
+[1.124s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_common/share/nav2_common/local_setup.bash
+[1.125s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_common/share/nav2_common/local_setup.sh
+[1.125s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_common/share/nav2_common/local_setup.zsh
+[1.125s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_common/share/nav2_common/local_setup.dsv
+[1.126s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_common/share/nav2_common/package.dsv
+[1.126s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_common/share/ament_index/resource_index/packages/nav2_common
+[1.126s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_common/share/nav2_common/cmake/nav2_common-extras.cmake
+[1.126s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_common/share/nav2_common/cmake/nav2_commonConfig.cmake
+[1.127s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_common/share/nav2_common/cmake/nav2_commonConfig-version.cmake
+[1.127s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_common/share/nav2_common/package.xml
+[1.127s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_common/share/nav2_common/cmake
+[1.127s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/nav2_common/share/nav2_common/cmake/nav2_package.cmake
+[1.135s] Invoked command in '/home/wheeltec/wheeltec_ros2/build/nav2_common' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --install /home/wheeltec/wheeltec_ros2/build/nav2_common

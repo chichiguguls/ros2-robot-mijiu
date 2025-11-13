@@ -1,0 +1,318 @@
+[0.040s] Invoking command in '/home/wheeltec/wheeltec_ros2/build/wheeltec_robot_rrt': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2 -DCMAKE_INSTALL_PREFIX=/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt
+[0.068s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.492s] -- Found rclcpp: 16.0.11 (/opt/ros/humble/share/rclcpp/cmake)
+[0.582s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.587s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.598s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.623s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.653s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.777s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.792s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.073s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.183s] -- Found rclcpp_action: 16.0.11 (/opt/ros/humble/share/rclcpp_action/cmake)
+[1.246s] -- Found filters: 2.1.0 (/opt/ros/humble/share/filters/cmake)
+[1.248s] -- Found geometry_msgs: 4.2.4 (/opt/ros/humble/share/geometry_msgs/cmake)
+[1.272s] -- Found wheeltec_rrt_msg: 0.0.0 (/home/wheeltec/wheeltec_ros2/install/wheeltec_rrt_msg/share/wheeltec_rrt_msg/cmake)
+[1.375s] -- Found tf2_ros: 0.25.11 (/opt/ros/humble/share/tf2_ros/cmake)
+[1.617s] -- Found tf2_geometry_msgs: 0.25.11 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+[1.699s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[1.701s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[1.702s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[1.720s] -- Found visualization_msgs: 4.2.4 (/opt/ros/humble/share/visualization_msgs/cmake)
+[1.823s] -- Found nav2_msgs: 1.1.6 (/home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/cmake)
+[1.884s] -- Found laser_geometry: 2.4.0 (/opt/ros/humble/share/laser_geometry/cmake)
+[1.990s] -- Found CUDA: /usr/local/cuda (found suitable exact version "12.6") 
+[2.010s] -- Found OpenCV: /usr/local (found suitable version "4.10.0", minimum required is "4.2.0") 
+[2.028s] -- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+[2.059s] -- Found nav2_behavior_tree: 1.1.6 (/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/share/nav2_behavior_tree/cmake)
+[3.222s] -- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[3.538s] -- Added test 'copyright' to check source files copyright and LICENSE
+[3.576s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[3.579s] -- Configured cppcheck include dirs: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/rrt_exploration/include
+[3.579s] -- Configured cppcheck exclude dirs and/or files: 
+[3.588s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[3.588s] -- Configured cpplint exclude dirs and/or files: 
+[3.593s] -- Added test 'flake8' to check Python code syntax and style conventions
+[3.598s] -- Added test 'lint_cmake' to check CMake code style
+[3.603s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[3.610s] -- Added test 'uncrustify' to check C / C++ code style
+[3.610s] -- Configured uncrustify additional arguments: 
+[3.616s] -- Added test 'xmllint' to check XML markup files
+[3.623s] -- Configuring done
+[3.996s] -- Generating done
+[4.063s] -- Build files have been written to: /home/wheeltec/wheeltec_ros2/build/wheeltec_robot_rrt
+[4.095s] Invoked command in '/home/wheeltec/wheeltec_ros2/build/wheeltec_robot_rrt' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2 -DCMAKE_INSTALL_PREFIX=/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt
+[4.098s] Invoking command in '/home/wheeltec/wheeltec_ros2/build/wheeltec_robot_rrt': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --build /home/wheeltec/wheeltec_ros2/build/wheeltec_robot_rrt -- -j6 -l6
+[4.205s] [  6%] [32mBuilding CXX object CMakeFiles/find_coloured_box.dir/src/bt_plugins/find_coloured_box.cpp.o[0m
+[4.206s] [  6%] [32mBuilding CXX object CMakeFiles/robot_picker.dir/src/robot_picker.cpp.o[0m
+[4.208s] [  9%] [32mBuilding CXX object CMakeFiles/approach_coloured_box.dir/src/bt_plugins/approach_coloured_box.cpp.o[0m
+[4.210s] [ 12%] [32mBuilding CXX object CMakeFiles/pick_coloured_box.dir/src/bt_plugins/pick_coloured_box.cpp.o[0m
+[4.214s] [ 15%] [32mBuilding CXX object CMakeFiles/find_robot_action_server.dir/src/find_robot_action_server.cpp.o[0m
+[4.226s] [ 18%] [32mBuilding CXX object CMakeFiles/pick_robot_action_server.dir/src/pick_robot_action_server.cpp.o[0m
+[12.762s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[12.763s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[12.763s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[12.763s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[12.763s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[12.763s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[12.763s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[12.763s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[12.764s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[12.764s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[12.764s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[12.764s]                  from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/find_robot_action_server.cpp:6[m[K:
+[12.764s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/find_robot_action_server.cpp:[m[K In member function ‘[01m[Krclcpp_action::GoalResponse FindColouredBoxActionServer::handle_goal(const GoalUUID&, std::shared_ptr<const wheeltec_rrt_msg::action::FindColouredBox_Goal_<std::allocator<void> > >)[m[K’:
+[12.764s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/find_robot_action_server.cpp:70:38:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%s[m[K’ expects argument of type ‘[01m[Kchar*[m[K’, but argument 5 has type ‘[01m[Kconst _box_colour_type[m[K’ {aka ‘[01m[Kconst std::__cxx11::basic_string<char>[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[12.764s]    70 |     RCLCPP_DEBUG(this->get_logger(), [01;35m[K"Received goal request with box colour %s"[m[K, goal->box_colour);
+[12.764s]       |                                      [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[12.765s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/find_robot_action_server.cpp:70:78:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[12.765s]    70 |     RCLCPP_DEBUG(this->get_logger(), "Received goal request with box colour [01;36m[K%s[m[K", goal->box_colour);
+[12.765s]       |                                                                             [01;36m[K~^[m[K
+[12.765s]       |                                                                              [01;36m[K|[m[K
+[12.765s]       |                                                                              [01;36m[Kchar*[m[K
+[12.953s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[12.954s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[12.954s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[12.955s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[12.955s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[12.957s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[12.957s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[12.957s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[12.958s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[12.958s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[12.958s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[12.958s]                  from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/pick_robot_action_server.cpp:6[m[K:
+[12.959s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/pick_robot_action_server.cpp:[m[K In member function ‘[01m[Krclcpp_action::GoalResponse PickColouredBoxActionServer::handle_goal(const GoalUUID&, std::shared_ptr<const wheeltec_rrt_msg::action::PickColouredBox_Goal_<std::allocator<void> > >)[m[K’:
+[12.959s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/pick_robot_action_server.cpp:43:41:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%s[m[K’ expects argument of type ‘[01m[Kchar*[m[K’, but argument 5 has type ‘[01m[Kconst _box_colour_type[m[K’ {aka ‘[01m[Kconst std::__cxx11::basic_string<char>[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[12.959s]    43 |         RCLCPP_INFO(this->get_logger(), [01;35m[K"Received goal request with box colour %s"[m[K, goal->box_colour);
+[12.959s]       |                                         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[12.960s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/pick_robot_action_server.cpp:43:81:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[12.960s]    43 |         RCLCPP_INFO(this->get_logger(), "Received goal request with box colour [01;36m[K%s[m[K", goal->box_colour);
+[12.960s]       |                                                                                [01;36m[K~^[m[K
+[12.961s]       |                                                                                 [01;36m[K|[m[K
+[12.961s]       |                                                                                 [01;36m[Kchar*[m[K
+[13.400s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/robot_picker.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[13.401s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/robot_picker.cpp:74:10:[m[K [01;35m[Kwarning: [m[Kenumeration value ‘[01m[KSUCCEEDED[m[K’ not handled in switch [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wswitch-Wswitch]8;;[m[K]
+[13.401s]    74 |   switch [01;35m[K([m[Krc)
+[13.401s]       |          [01;35m[K^[m[K
+[20.009s] [ 21%] [32m[1mLinking CXX executable robot_picker[0m
+[20.540s] [ 25%] [32m[1mLinking CXX executable pick_robot_action_server[0m
+[21.075s] [ 25%] Built target robot_picker
+[21.131s] [ 28%] [32mBuilding CXX object CMakeFiles/wait_for_fin.dir/src/rrt_exploration/wait_for_fin.cpp.o[0m
+[21.312s] [ 28%] Built target pick_robot_action_server
+[21.440s] [ 31%] [32mBuilding CXX object CMakeFiles/utils.dir/src/rrt_exploration/utils.cpp.o[0m
+[22.727s] [ 34%] [32m[1mLinking CXX shared library libpick_coloured_box.so[0m
+[23.431s] [ 37%] [32m[1mLinking CXX shared library libapproach_coloured_box.so[0m
+[23.572s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/rrt_exploration/utils.cpp:[m[K In function ‘[01m[Kstd::vector<double> Nearest(std::vector<std::vector<double> >, std::vector<double>)[m[K’:
+[23.572s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/rrt_exploration/utils.cpp:33:21:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<std::vector<double> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[23.572s]    33 |   for (int j = 0; [01;35m[Kj < V.size()[m[K; j++)
+[23.572s]       |                   [01;35m[K~~^~~~~~~~~~[m[K
+[23.576s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/rrt_exploration/utils.cpp:[m[K In function ‘[01m[Kint grid_value(nav_msgs::msg::OccupancyGrid&, std::vector<double>)[m[K’:
+[23.576s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/rrt_exploration/utils.cpp:86:16:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<signed char, std::allocator<signed char> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[23.576s]    86 |   if([01;35m[Kint(indx) >= Data.size()[m[K || int(indx) < 0)
+[23.576s]       |      [01;35m[K~~~~~~~~~~^~~~~~~~~~~~~~[m[K
+[23.601s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/rrt_exploration/utils.cpp:[m[K In function ‘[01m[Kdouble information_gain(const OccupancyGrid&, const std::vector<double>&, const double&)[m[K’:
+[23.602s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/rrt_exploration/utils.cpp:176:27:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kunsigned int[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[23.602s]   176 |     for (int i = start; [01;35m[Ki <= end[m[K; i++)
+[23.602s]       |                         [01;35m[K~~^~~~~~[m[K
+[23.602s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/rrt_exploration/utils.cpp:178:26:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kunsigned int[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[23.603s]   178 |       if ((i >= 0) && ([01;35m[Ki < limit[m[K) && (i < mapData.data.size()))
+[23.603s]       |                        [01;35m[K~~^~~~~~~[m[K
+[23.603s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/rrt_exploration/utils.cpp:178:41:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<signed char, std::allocator<signed char> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[23.603s]   178 |       if ((i >= 0) && (i < limit) && ([01;35m[Ki < mapData.data.size()[m[K))
+[23.603s]       |                                       [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~[m[K
+[23.603s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/rrt_exploration/utils.cpp:[m[K In function ‘[01m[Kint discount(const OccupancyGrid&, const std::vector<double>&, const std::vector<double>&, const double&)[m[K’:
+[23.603s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/rrt_exploration/utils.cpp:205:36:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<signed char, std::allocator<signed char> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[23.604s]   205 |       if (i >= 0 && i < limit && [01;35m[Ki < mapData.data.size()[m[K)
+[23.604s]       |                                  [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~[m[K
+[23.604s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/rrt_exploration/utils.cpp:[m[K In function ‘[01m[Kdouble checkAround(const OccupancyGrid&, const std::vector<double>&, const double&)[m[K’:
+[23.604s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/rrt_exploration/utils.cpp:228:27:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kunsigned int[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[23.604s]   228 |     for (int i = start; [01;35m[Ki <= end+1[m[K; i++)
+[23.604s]       |                         [01;35m[K~~^~~~~~~~[m[K
+[23.605s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/rrt_exploration/utils.cpp:230:26:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<signed char, std::allocator<signed char> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[23.605s]   230 |       if ((i >= 0) && ([01;35m[Ki < mapData.data.size()[m[K))
+[23.605s]       |                        [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~[m[K
+[23.651s] [ 37%] Built target pick_coloured_box
+[23.790s] [ 40%] [32mBuilding CXX object CMakeFiles/mtrand.dir/src/rrt_exploration/mtrand.cpp.o[0m
+[23.993s] [ 43%] [32m[1mLinking CXX shared library libmtrand.so[0m
+[24.112s] [ 43%] Built target mtrand
+[24.131s] [ 46%] [32m[1mLinking CXX shared library libfind_coloured_box.so[0m
+[24.214s] [ 50%] [32mBuilding CXX object CMakeFiles/mean_shift.dir/src/rrt_exploration/mean_shift.cpp.o[0m
+[24.401s] [ 53%] [32m[1mLinking CXX shared library libutils.so[0m
+[24.519s] In file included from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/rrt_exploration/mean_shift.cpp:3[m[K:
+[24.519s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/rrt_exploration/include/mean_shift.h:[m[K In constructor ‘[01m[KMeanShift::MeanShift(double (*)(double, double))[m[K’:
+[24.519s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/rrt_exploration/include/mean_shift.h:16:24:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[K_kernel_func[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[24.520s]    16 |     MeanShift([01;35m[Kdouble (*_kernel_func)(double,double)[m[K) { set_kernel(kernel_func); }
+[24.520s]       |               [01;35m[K~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[24.520s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/rrt_exploration/mean_shift.cpp:[m[K In function ‘[01m[Kdouble euclidean_distance(const std::vector<double>&, const std::vector<double>&)[m[K’:
+[24.521s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/rrt_exploration/mean_shift.cpp:11:19:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[24.521s]    11 |     for(int i=0; [01;35m[Ki<point_a.size()[m[K; i++){
+[24.521s]       |                  [01;35m[K~^~~~~~~~~~~~~~~[m[K
+[24.521s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/rrt_exploration/mean_shift.cpp:[m[K In function ‘[01m[Kdouble euclidean_distance_sqr(const std::vector<double>&, const std::vector<double>&)[m[K’:
+[24.521s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/rrt_exploration/mean_shift.cpp:20:19:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[24.521s]    20 |     for(int i=0; [01;35m[Ki<point_a.size()[m[K; i++){
+[24.521s]       |                  [01;35m[K~^~~~~~~~~~~~~~~[m[K
+[24.521s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/rrt_exploration/mean_shift.cpp:[m[K In member function ‘[01m[Kvoid MeanShift::shift_point(const Point&, const std::vector<std::vector<double> >&, double, MeanShift::Point&)[m[K’:
+[24.522s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/rrt_exploration/mean_shift.cpp:45:25:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[24.522s]    45 |     for(int dim = 0; [01;35m[Kdim<shifted_point.size()[m[K; dim++){
+[24.522s]       |                      [01;35m[K~~~^~~~~~~~~~~~~~~~~~~~~[m[K
+[24.522s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/rrt_exploration/mean_shift.cpp:49:19:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<std::vector<double> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[24.522s]    49 |     for(int i=0; [01;35m[Ki<points.size()[m[K; i++){
+[24.522s]       |                  [01;35m[K~^~~~~~~~~~~~~~[m[K
+[24.523s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/rrt_exploration/mean_shift.cpp:53:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[24.523s]    53 |         for(int j=0; [01;35m[Kj<shifted_point.size()[m[K; j++){
+[24.523s]       |                      [01;35m[K~^~~~~~~~~~~~~~~~~~~~~[m[K
+[24.523s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/rrt_exploration/mean_shift.cpp:60:19:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[24.523s]    60 |     for(int i=0; [01;35m[Ki<shifted_point.size()[m[K; i++){
+[24.523s]       |                  [01;35m[K~^~~~~~~~~~~~~~~~~~~~~[m[K
+[24.531s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/rrt_exploration/mean_shift.cpp:[m[K In member function ‘[01m[Kstd::vector<std::vector<double> > MeanShift::meanshift(const std::vector<std::vector<double> >&, double, double)[m[K’:
+[24.531s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/rrt_exploration/mean_shift.cpp:75:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<std::vector<double> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[24.531s]    75 |         for(int i=0; [01;35m[Ki<points.size()[m[K; i++){
+[24.531s]       |                      [01;35m[K~^~~~~~~~~~~~~~[m[K
+[24.537s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/rrt_exploration/mean_shift.cpp:[m[K In member function ‘[01m[Kstd::vector<Cluster> MeanShift::cluster(const std::vector<std::vector<double> >&, const std::vector<std::vector<double> >&)[m[K’:
+[24.538s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/rrt_exploration/mean_shift.cpp:98:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<std::vector<double> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[24.538s]    98 |     for (int i = 0; [01;35m[Ki < shifted_points.size()[m[K; i++) {
+[24.538s]       |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[24.538s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/rrt_exploration/mean_shift.cpp:101:18:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<Cluster>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[24.539s]   101 |         for (; [01;35m[Kc < clusters.size()[m[K; c++) {
+[24.539s]       |                [01;35m[K~~^~~~~~~~~~~~~~~~~[m[K
+[24.539s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/rrt_exploration/mean_shift.cpp:107:15:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<Cluster>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[24.539s]   107 |         if ([01;35m[Kc == clusters.size()[m[K) {
+[24.539s]       |             [01;35m[K~~^~~~~~~~~~~~~~~~~~[m[K
+[24.572s] [ 53%] Built target approach_coloured_box
+[24.716s] [ 56%] [32mBuilding CXX object CMakeFiles/robot.dir/src/rrt_exploration/robot.cpp.o[0m
+[25.004s] [ 56%] Built target utils
+[25.023s] [ 56%] Built target find_coloured_box
+[25.112s] [ 59%] [32mBuilding CXX object CMakeFiles/local_rrt.dir/src/rrt_exploration/local_rrt.cpp.o[0m
+[25.122s] [ 62%] [32mBuilding CXX object CMakeFiles/robot_pose_publisher.dir/src/robot_pose_publisher.cpp.o[0m
+[25.184s] [ 65%] [32m[1mLinking CXX shared library libmean_shift.so[0m
+[25.502s] [ 65%] Built target mean_shift
+[25.580s] [ 68%] [32mBuilding CXX object CMakeFiles/global_rrt.dir/src/rrt_exploration/global_rrt.cpp.o[0m
+[28.956s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/rrt_exploration/wait_for_fin.cpp:[m[K In member function ‘[01m[Kvoid WaitForFin::start_Callback(geometry_msgs::msg::PointStamped_<std::allocator<void> >::SharedPtr)[m[K’:
+[28.956s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/rrt_exploration/wait_for_fin.cpp:56:87:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kmsg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[28.956s]    56 |                 void start_Callback([01;35m[Kconst geometry_msgs::msg::PointStamped::SharedPtr msg[m[K)
+[28.956s]       |                                     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[34.356s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/robot_pose_publisher.cpp:[m[K In constructor ‘[01m[KBoxPickupPosePublisher::BoxPickupPosePublisher()[m[K’:
+[34.356s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/robot_pose_publisher.cpp:215:10:[m[K [01;35m[Kwarning: [m[K‘[01m[KBoxPickupPosePublisher::canTransformBasefootprint[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[34.357s]   215 |     bool [01;35m[KcanTransformBasefootprint[m[K = false;
+[34.357s]       |          [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[34.357s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/robot_pose_publisher.cpp:213:21:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Ktf2_ros::Buffer BoxPickupPosePublisher::tf_buffer_[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[34.357s]   213 |     tf2_ros::Buffer [01;35m[Ktf_buffer_[m[K;
+[34.357s]       |                     [01;35m[K^~~~~~~~~~[m[K
+[34.357s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/robot_pose_publisher.cpp:18:5:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[34.357s]    18 |     [01;35m[KBoxPickupPosePublisher[m[K()
+[34.357s]       |     [01;35m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[34.430s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/robot_pose_publisher.cpp:[m[K In member function ‘[01m[Kvoid BoxPickupPosePublisher::get_base_footprint_transform(geometry_msgs::msg::TransformStamped&)[m[K’:
+[34.430s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/robot_pose_publisher.cpp:109:44:[m[K [01;35m[Kwarning: [m[Kcatching polymorphic type ‘[01m[Kclass tf2::TransformException[m[K’ by value [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wcatch-value=-Wcatch-value=]8;;[m[K]
+[34.430s]   109 |             catch (tf2::TransformException [01;35m[Kex[m[K)
+[34.430s]       |                                            [01;35m[K^~[m[K
+[34.436s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/robot_pose_publisher.cpp:[m[K In member function ‘[01m[Kvoid BoxPickupPosePublisher::get_goal_pose(const float&, const float&, const float&, const float&, geometry_msgs::msg::Pose&)[m[K’:
+[34.436s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/robot_pose_publisher.cpp:132:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kunit_through_vector_z[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[34.436s]   132 |         float [01;35m[Kunit_through_vector_z[m[K = 0.0;
+[34.437s]       |               [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[34.523s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/robot_pose_publisher.cpp:[m[K In member function ‘[01m[Kvoid BoxPickupPosePublisher::lidar_camera_fusion_sub_topic_callback(sensor_msgs::msg::PointCloud2_<std::allocator<void> >::SharedPtr)[m[K’:
+[34.524s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/robot_pose_publisher.cpp:186:33:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<std::vector<float> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[34.524s]   186 |                 for(int i = 0; [01;35m[Ki< red_line.size()[m[K; i++){
+[34.524s]       |                                [01;35m[K~^~~~~~~~~~~~~~~~~[m[K
+[34.654s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/rrt_exploration/local_rrt.cpp:[m[K In member function ‘[01m[Kvoid LocalRRT::timer_callback()[m[K’:
+[34.654s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/rrt_exploration/local_rrt.cpp:173:48:[m[K [01;35m[Kwarning: [m[Kcatching polymorphic type ‘[01m[Kclass tf2::TransformException[m[K’ by value [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wcatch-value=-Wcatch-value=]8;;[m[K]
+[34.654s]   173 |                 catch (tf2::TransformException [01;35m[Kex[m[K)
+[34.655s]       |                                                [01;35m[K^~[m[K
+[42.463s] [ 71%] [32m[1mLinking CXX executable find_robot_action_server[0m
+[44.452s] [ 71%] Built target find_robot_action_server
+[44.565s] [ 75%] [32mBuilding CXX object CMakeFiles/filter.dir/src/rrt_exploration/filter.cpp.o[0m
+[45.028s] [ 78%] [32m[1mLinking CXX shared library librobot.so[0m
+[45.890s] [ 78%] Built target robot
+[45.963s] [ 81%] [32mBuilding CXX object CMakeFiles/assigner.dir/src/rrt_exploration/assigner.cpp.o[0m
+[55.202s] In file included from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/rrt_exploration/filter.cpp:3[m[K:
+[55.203s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/rrt_exploration/include/mean_shift.h:[m[K In constructor ‘[01m[KMeanShift::MeanShift(double (*)(double, double))[m[K’:
+[55.203s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/rrt_exploration/include/mean_shift.h:16:24:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[K_kernel_func[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[55.204s]    16 |     MeanShift([01;35m[Kdouble (*_kernel_func)(double,double)[m[K) { set_kernel(kernel_func); }
+[55.204s]       |               [01;35m[K~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[55.865s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/rrt_exploration/filter.cpp:[m[K In member function ‘[01m[Kvoid Filter::timer_callback()[m[K’:
+[55.866s] [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_rrt2/src/rrt_exploration/filter.cpp:135:18:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Karound[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[55.866s]   135 |             bool [01;35m[Karound[m[K = (checkAround(mapData,{centroid[0], centroid[1]},info_radius*0.5)>1000);
+[55.866s]       |                  [01;35m[K^~~~~~[m[K
+[77.554s] [ 84%] [32m[1mLinking CXX executable robot_pose_publisher[0m
+[79.141s] [ 84%] Built target robot_pose_publisher
+[98.089s] [ 87%] [32m[1mLinking CXX executable wait_for_fin[0m
+[99.801s] [ 87%] Built target wait_for_fin
+[112.329s] [ 90%] [32m[1mLinking CXX executable global_rrt[0m
+[114.164s] [ 90%] Built target global_rrt
+[120.181s] [ 93%] [32m[1mLinking CXX executable assigner[0m
+[120.215s] [ 96%] [32m[1mLinking CXX executable local_rrt[0m
+[121.222s] [100%] [32m[1mLinking CXX executable filter[0m
+[121.849s] [100%] Built target assigner
+[122.006s] [100%] Built target local_rrt
+[122.793s] [100%] Built target filter
+[122.860s] Invoked command in '/home/wheeltec/wheeltec_ros2/build/wheeltec_robot_rrt' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --build /home/wheeltec/wheeltec_ros2/build/wheeltec_robot_rrt -- -j6 -l6
+[122.902s] Invoking command in '/home/wheeltec/wheeltec_ros2/build/wheeltec_robot_rrt': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --install /home/wheeltec/wheeltec_ros2/build/wheeltec_robot_rrt
+[122.918s] -- Install configuration: ""
+[122.918s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/lib/libfind_coloured_box.so
+[122.925s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/lib/libfind_coloured_box.so" to ""
+[122.925s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/lib/libapproach_coloured_box.so
+[122.931s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/lib/libapproach_coloured_box.so" to ""
+[122.931s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/lib/libpick_coloured_box.so
+[122.936s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/lib/libpick_coloured_box.so" to ""
+[122.937s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/lib/wheeltec_robot_rrt/robot_picker
+[122.940s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/lib/wheeltec_robot_rrt/robot_picker" to ""
+[122.940s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/lib/wheeltec_robot_rrt/find_robot_action_server
+[122.952s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/lib/wheeltec_robot_rrt/find_robot_action_server" to ""
+[122.952s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/lib/wheeltec_robot_rrt/pick_robot_action_server
+[122.956s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/lib/wheeltec_robot_rrt/pick_robot_action_server" to ""
+[122.956s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/lib/wheeltec_robot_rrt/wait_for_fin
+[122.981s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/lib/wheeltec_robot_rrt/wait_for_fin" to ""
+[122.981s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/lib/wheeltec_robot_rrt/local_rrt
+[122.993s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/lib/wheeltec_robot_rrt/local_rrt" to ""
+[122.994s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/lib/wheeltec_robot_rrt/global_rrt
+[123.005s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/lib/wheeltec_robot_rrt/global_rrt" to ""
+[123.006s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/lib/wheeltec_robot_rrt/filter
+[123.017s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/lib/wheeltec_robot_rrt/filter" to ""
+[123.018s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/lib/wheeltec_robot_rrt/assigner
+[123.029s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/lib/wheeltec_robot_rrt/assigner" to ""
+[123.029s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/lib/wheeltec_robot_rrt/robot_pose_publisher
+[123.038s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/lib/wheeltec_robot_rrt/robot_pose_publisher" to ""
+[123.039s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/share/wheeltec_robot_rrt//launch
+[123.040s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/share/wheeltec_robot_rrt//launch/rrt_exploration
+[123.040s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/share/wheeltec_robot_rrt//launch/rrt_exploration/visual_slam_start.py
+[123.041s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/share/wheeltec_robot_rrt//launch/rrt_exploration/wheeltec_rrt_slam.launch.py
+[123.041s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/share/wheeltec_robot_rrt//launch/rrt_exploration/action_servers.launch.py
+[123.041s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/share/wheeltec_robot_rrt//launch/rrt_exploration/rrt_assigner.launch.py
+[123.042s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/share/wheeltec_robot_rrt//launch/rrt_exploration/rrt_exploration.launch.py
+[123.042s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/share/wheeltec_robot_rrt//launch/navigation
+[123.042s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/share/wheeltec_robot_rrt//launch/navigation/nav2_bringup_launch.py
+[123.042s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/share/wheeltec_robot_rrt//launch/navigation/nav2_slam_launch.py
+[123.043s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/share/wheeltec_robot_rrt//launch/navigation/nav2_navigation_launch.py
+[123.043s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/share/wheeltec_robot_rrt//launch/navigation/nav2_localization_launch.py
+[123.043s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/share/wheeltec_robot_rrt//config
+[123.044s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/share/wheeltec_robot_rrt//config/nav2_params.yaml
+[123.044s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/share/wheeltec_robot_rrt//config/ekf.yaml
+[123.044s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/share/wheeltec_robot_rrt//config/exploration_params.yaml
+[123.045s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/share/wheeltec_robot_rrt//config/rtabmap.yaml
+[123.045s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/share/wheeltec_robot_rrt//behaviour_trees
+[123.045s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/share/wheeltec_robot_rrt//behaviour_trees/rrt_navigate_w_replanning_time.xml
+[123.046s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/share/wheeltec_robot_rrt//behaviour_trees/navigate_w_replanning_time.xml
+[123.046s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/share/wheeltec_robot_rrt//behaviour_trees/robot_picker_behaviour_tree.xml
+[123.046s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/lib/libutils.so
+[123.047s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/lib/libutils.so" to ""
+[123.047s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/lib/libmtrand.so
+[123.048s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/lib/libmean_shift.so
+[123.048s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/lib/librobot.so
+[123.052s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/lib/librobot.so" to ""
+[123.053s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/lib/wheeltec_robot_rrt/boundary_publisher.py
+[123.054s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/share/ament_index/resource_index/package_run_dependencies/wheeltec_robot_rrt
+[123.054s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/share/ament_index/resource_index/parent_prefix_path/wheeltec_robot_rrt
+[123.057s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/share/wheeltec_robot_rrt/environment/ament_prefix_path.sh
+[123.057s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/share/wheeltec_robot_rrt/environment/ament_prefix_path.dsv
+[123.058s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/share/wheeltec_robot_rrt/environment/path.sh
+[123.058s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/share/wheeltec_robot_rrt/environment/path.dsv
+[123.058s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/share/wheeltec_robot_rrt/local_setup.bash
+[123.059s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/share/wheeltec_robot_rrt/local_setup.sh
+[123.059s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/share/wheeltec_robot_rrt/local_setup.zsh
+[123.060s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/share/wheeltec_robot_rrt/local_setup.dsv
+[123.060s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/share/wheeltec_robot_rrt/package.dsv
+[123.060s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/share/ament_index/resource_index/packages/wheeltec_robot_rrt
+[123.061s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/share/wheeltec_robot_rrt/cmake/wheeltec_robot_rrtConfig.cmake
+[123.061s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/share/wheeltec_robot_rrt/cmake/wheeltec_robot_rrtConfig-version.cmake
+[123.062s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/share/wheeltec_robot_rrt/package.xml
+[123.077s] Invoked command in '/home/wheeltec/wheeltec_ros2/build/wheeltec_robot_rrt' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --install /home/wheeltec/wheeltec_ros2/build/wheeltec_robot_rrt

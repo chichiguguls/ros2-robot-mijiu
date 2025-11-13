@@ -1,0 +1,17 @@
+[Unit]
+Description=Robot Bridge Service
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=wheeltec
+WorkingDirectory=/home/wheeltec/Music/robot-bridge/robot-bridge-master/robot-bridge
+ExecStart=/home/wheeltec/Music/robot-bridge/robot-bridge-master/robot-bridge/startup.sh
+Restart=always
+RestartSec=5
+StandardOutput=append:/var/log/robot-bridge.log
+StandardError=append:/var/log/robot-bridge.err
+
+[Install]
+WantedBy=multi-user.target

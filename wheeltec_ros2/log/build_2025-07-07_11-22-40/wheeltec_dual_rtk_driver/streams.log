@@ -1,0 +1,22 @@
+[2.378s] Invoking command in '/home/wheeltec/wheeltec_ros2/src/wheeltec_gps/wheeltec_dual_rtk_driver': PYTHONPATH=/home/wheeltec/wheeltec_ros2/build/wheeltec_dual_rtk_driver/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/wheeltec/wheeltec_ros2/install/wheeltec_dual_rtk_driver/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/wheeltec_dual_rtk_driver build --build-base /home/wheeltec/wheeltec_ros2/build/wheeltec_dual_rtk_driver/build install --record /home/wheeltec/wheeltec_ros2/build/wheeltec_dual_rtk_driver/install.log --single-version-externally-managed install_data
+[2.954s] running egg_info
+[2.956s] writing ../../../build/wheeltec_dual_rtk_driver/wheeltec_dual_rtk_driver.egg-info/PKG-INFO
+[2.989s] writing dependency_links to ../../../build/wheeltec_dual_rtk_driver/wheeltec_dual_rtk_driver.egg-info/dependency_links.txt
+[2.989s] writing entry points to ../../../build/wheeltec_dual_rtk_driver/wheeltec_dual_rtk_driver.egg-info/entry_points.txt
+[2.989s] writing requirements to ../../../build/wheeltec_dual_rtk_driver/wheeltec_dual_rtk_driver.egg-info/requires.txt
+[2.989s] writing top-level names to ../../../build/wheeltec_dual_rtk_driver/wheeltec_dual_rtk_driver.egg-info/top_level.txt
+[2.997s] reading manifest file '../../../build/wheeltec_dual_rtk_driver/wheeltec_dual_rtk_driver.egg-info/SOURCES.txt'
+[2.999s] writing manifest file '../../../build/wheeltec_dual_rtk_driver/wheeltec_dual_rtk_driver.egg-info/SOURCES.txt'
+[2.999s] running build
+[2.999s] running build_py
+[3.001s] running install
+[3.001s] running install_lib
+[3.012s] running install_data
+[3.012s] running install_egg_info
+[3.017s] removing '/home/wheeltec/wheeltec_ros2/install/wheeltec_dual_rtk_driver/lib/python3.10/site-packages/wheeltec_dual_rtk_driver-0.0.0-py3.10.egg-info' (and everything under it)
+[3.017s] Copying ../../../build/wheeltec_dual_rtk_driver/wheeltec_dual_rtk_driver.egg-info to /home/wheeltec/wheeltec_ros2/install/wheeltec_dual_rtk_driver/lib/python3.10/site-packages/wheeltec_dual_rtk_driver-0.0.0-py3.10.egg-info
+[3.022s] running install_scripts
+[3.071s] Installing dual_rtk_driver_node script to /home/wheeltec/wheeltec_ros2/install/wheeltec_dual_rtk_driver/lib/wheeltec_dual_rtk_driver
+[3.071s] Installing serial_demo_node script to /home/wheeltec/wheeltec_ros2/install/wheeltec_dual_rtk_driver/lib/wheeltec_dual_rtk_driver
+[3.072s] writing list of installed files to '/home/wheeltec/wheeltec_ros2/build/wheeltec_dual_rtk_driver/install.log'
+[3.144s] Invoked command in '/home/wheeltec/wheeltec_ros2/src/wheeltec_gps/wheeltec_dual_rtk_driver' returned '0': PYTHONPATH=/home/wheeltec/wheeltec_ros2/build/wheeltec_dual_rtk_driver/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/wheeltec/wheeltec_ros2/install/wheeltec_dual_rtk_driver/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/wheeltec_dual_rtk_driver build --build-base /home/wheeltec/wheeltec_ros2/build/wheeltec_dual_rtk_driver/build install --record /home/wheeltec/wheeltec_ros2/build/wheeltec_dual_rtk_driver/install.log --single-version-externally-managed install_data

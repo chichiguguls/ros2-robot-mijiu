@@ -1,0 +1,84 @@
+[0.124s] Invoking command in '/home/wheeltec/wheeltec_ros2/build/wheeltec_robot_kcf': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_kcf -DCMAKE_INSTALL_PREFIX=/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_kcf
+[0.313s] -- The C compiler identification is GNU 11.4.0
+[0.437s] -- The CXX compiler identification is GNU 11.4.0
+[0.455s] -- Detecting C compiler ABI info
+[0.588s] -- Detecting C compiler ABI info - done
+[0.601s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.602s] -- Detecting C compile features
+[0.604s] -- Detecting C compile features - done
+[0.610s] -- Detecting CXX compiler ABI info
+[0.756s] -- Detecting CXX compiler ABI info - done
+[0.769s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.769s] -- Detecting CXX compile features
+[0.770s] -- Detecting CXX compile features - done
+[0.811s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.284s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.744s] -- Found geometry_msgs: 4.2.4 (/opt/ros/humble/share/geometry_msgs/cmake)
+[1.983s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[2.020s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.069s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.150s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.234s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.370s] -- Found sensor_msgs: 4.2.4 (/opt/ros/humble/share/sensor_msgs/cmake)
+[2.423s] -- Found rclcpp: 16.0.11 (/opt/ros/humble/share/rclcpp/cmake)
+[2.649s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[2.675s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.966s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[3.051s] -- Found FastRTPS: /opt/ros/humble/include  
+[3.179s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[3.236s] -- Looking for pthread.h
+[3.403s] -- Looking for pthread.h - found
+[3.403s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[3.548s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[3.551s] -- Found Threads: TRUE  
+[3.827s] -- Found CUDA: /usr/local/cuda (found suitable exact version "12.6") 
+[3.854s] -- Found OpenCV: /usr/local (found version "4.10.0") 
+[3.872s] -- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+[3.894s] -- Found image_transport: 3.1.10 (/opt/ros/humble/share/image_transport/cmake)
+[4.072s] -- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[4.479s] -- Added test 'copyright' to check source files copyright and LICENSE
+[4.486s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[4.486s] -- Configured cppcheck include dirs: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_kcf/include/wheeltec_robot_kcf
+[4.486s] -- Configured cppcheck exclude dirs and/or files: 
+[4.491s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[4.491s] -- Configured cpplint exclude dirs and/or files: 
+[4.497s] -- Added test 'flake8' to check Python code syntax and style conventions
+[4.501s] -- Added test 'lint_cmake' to check CMake code style
+[4.505s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[4.511s] -- Added test 'uncrustify' to check C / C++ code style
+[4.511s] -- Configured uncrustify additional arguments: 
+[4.515s] -- Added test 'xmllint' to check XML markup files
+[4.524s] -- Configuring done
+[4.558s] -- Generating done
+[4.568s] -- Build files have been written to: /home/wheeltec/wheeltec_ros2/build/wheeltec_robot_kcf
+[4.598s] Invoked command in '/home/wheeltec/wheeltec_ros2/build/wheeltec_robot_kcf' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_kcf -DCMAKE_INSTALL_PREFIX=/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_kcf
+[4.604s] Invoking command in '/home/wheeltec/wheeltec_ros2/build/wheeltec_robot_kcf': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --build /home/wheeltec/wheeltec_ros2/build/wheeltec_robot_kcf -- -j6 -l6
+[4.709s] [ 60%] [32mBuilding CXX object CMakeFiles/run_tracker_node.dir/src/run_tracker.cpp.o[0m
+[4.709s] [ 60%] [32mBuilding CXX object CMakeFiles/run_tracker_node.dir/src/fhog.cpp.o[0m
+[4.709s] [ 60%] [32mBuilding CXX object CMakeFiles/run_tracker_node.dir/src/kcftracker.cpp.o[0m
+[4.710s] [ 80%] [32mBuilding CXX object CMakeFiles/run_tracker_node.dir/src/PID.cpp.o[0m
+[29.388s] [100%] [32m[1mLinking CXX executable run_tracker_node[0m
+[32.382s] [100%] Built target run_tracker_node
+[32.406s] Invoked command in '/home/wheeltec/wheeltec_ros2/build/wheeltec_robot_kcf' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --build /home/wheeltec/wheeltec_ros2/build/wheeltec_robot_kcf -- -j6 -l6
+[32.412s] Invoking command in '/home/wheeltec/wheeltec_ros2/build/wheeltec_robot_kcf': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --install /home/wheeltec/wheeltec_ros2/build/wheeltec_robot_kcf
+[32.428s] -- Install configuration: ""
+[32.429s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_kcf/lib/wheeltec_robot_kcf/run_tracker_node
+[32.437s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_kcf/lib/wheeltec_robot_kcf/run_tracker_node" to ""
+[32.438s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_kcf/share/wheeltec_robot_kcf/launch
+[32.438s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_kcf/share/wheeltec_robot_kcf/launch/wheeltec_robot_kcf.launch.py
+[32.438s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_kcf/share/ament_index/resource_index/package_run_dependencies/wheeltec_robot_kcf
+[32.439s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_kcf/share/ament_index/resource_index/parent_prefix_path/wheeltec_robot_kcf
+[32.439s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_kcf/share/wheeltec_robot_kcf/environment/ament_prefix_path.sh
+[32.440s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_kcf/share/wheeltec_robot_kcf/environment/ament_prefix_path.dsv
+[32.440s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_kcf/share/wheeltec_robot_kcf/environment/path.sh
+[32.441s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_kcf/share/wheeltec_robot_kcf/environment/path.dsv
+[32.441s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_kcf/share/wheeltec_robot_kcf/local_setup.bash
+[32.441s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_kcf/share/wheeltec_robot_kcf/local_setup.sh
+[32.441s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_kcf/share/wheeltec_robot_kcf/local_setup.zsh
+[32.441s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_kcf/share/wheeltec_robot_kcf/local_setup.dsv
+[32.441s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_kcf/share/wheeltec_robot_kcf/package.dsv
+[32.442s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_kcf/share/ament_index/resource_index/packages/wheeltec_robot_kcf
+[32.442s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_kcf/share/wheeltec_robot_kcf/cmake/wheeltec_robot_kcfConfig.cmake
+[32.442s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_kcf/share/wheeltec_robot_kcf/cmake/wheeltec_robot_kcfConfig-version.cmake
+[32.442s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_robot_kcf/share/wheeltec_robot_kcf/package.xml
+[32.449s] Invoked command in '/home/wheeltec/wheeltec_ros2/build/wheeltec_robot_kcf' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --install /home/wheeltec/wheeltec_ros2/build/wheeltec_robot_kcf

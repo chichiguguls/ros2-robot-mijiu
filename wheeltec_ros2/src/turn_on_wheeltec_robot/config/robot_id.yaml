@@ -1,0 +1,22 @@
+# 机器人ID配置文件
+# 这个文件定义了机器人的唯一标识符
+# 所有需要机器人ID的节点都应该读取这个文件
+
+robot_config:
+  # 机器人ID（格式: 1_robot_8）
+  # 前面的数字(1)表示用户ID或组ID
+  # 后面的数字(8)表示机器人编号
+  robot_id: "1942761151209279488_robot_8"
+  
+  # 机器人名称（可选，用于显示）
+  robot_name: "Wheeltec Robot 8"
+  
+  # 机器人类型（可选）
+  robot_type: "wheeltec"
+  
+  # WebSocket服务器配置
+  websocket_server: "ws://websocket.lovelyrobot.cn:8874"
+  
+  # MQTT服务器配置（备用）
+  mqtt_server: "tcp://mqtt.lovelyrobot.cn:1883"
+

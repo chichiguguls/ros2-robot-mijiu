@@ -1,0 +1,124 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-b1aafa43f4c00123641e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "bodyreader",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "bodydata_process::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-bodydata_process-0ef9a93a3aa3b0346e86.json",
+					"name" : "bodydata_process",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "bodyreader_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-bodyreader_uninstall-eb8ed76a9f6072317f49.json",
+					"name" : "bodyreader_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "feedback::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-feedback-04b8dbbd0ad07413faf7.json",
+					"name" : "feedback",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "follower::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-follower-fc85a42a3db688b56a5f.json",
+					"name" : "follower",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "image_trans::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-image_trans-54dbc29b841a16999103.json",
+					"name" : "image_trans",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "interaction::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-interaction-b5ff4c3de2a1d7a5b5a9.json",
+					"name" : "interaction",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "main::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-main-3ce60fb6c923c5232a8c.json",
+					"name" : "main",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-da9f80effb5b5dbad4cb.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/wheeltec/wheeltec_ros2/build/bodyreader",
+		"source" : "/home/wheeltec/wheeltec_ros2/src/wheeltec_bodyreader/bodyreader"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

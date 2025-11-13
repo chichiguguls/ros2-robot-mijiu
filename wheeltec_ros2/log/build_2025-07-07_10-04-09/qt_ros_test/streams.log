@@ -1,0 +1,253 @@
+[0.040s] Invoking command in '/home/wheeltec/wheeltec_ros2/build/qt_ros_test': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake /home/wheeltec/wheeltec_ros2/src/qt_ros_test -DCMAKE_INSTALL_PREFIX=/home/wheeltec/wheeltec_ros2/install/qt_ros_test
+[2.878s] -- The C compiler identification is GNU 11.4.0
+[2.879s] -- The CXX compiler identification is GNU 11.4.0
+[2.879s] -- Detecting C compiler ABI info
+[2.879s] -- Detecting C compiler ABI info - done
+[2.879s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.880s] -- Detecting C compile features
+[2.880s] -- Detecting C compile features - done
+[2.880s] -- Detecting CXX compiler ABI info
+[2.881s] -- Detecting CXX compiler ABI info - done
+[2.881s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.881s] -- Detecting CXX compile features
+[2.881s] -- Detecting CXX compile features - done
+[2.881s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.881s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[2.881s] -- Found geometry_msgs: 4.2.4 (/opt/ros/humble/share/geometry_msgs/cmake)
+[2.882s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[2.882s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.882s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.882s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.882s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.882s] -- Found nav_msgs: 4.2.4 (/opt/ros/humble/share/nav_msgs/cmake)
+[2.883s] -- Found rclcpp: 16.0.11 (/opt/ros/humble/share/rclcpp/cmake)
+[2.883s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[2.883s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.883s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[2.884s] -- Found FastRTPS: /opt/ros/humble/include  
+[2.884s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.884s] -- Looking for pthread.h
+[2.996s] -- Looking for pthread.h - found
+[2.996s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[3.132s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[3.134s] -- Found Threads: TRUE  
+[3.254s] -- Found rclcpp_action: 16.0.11 (/opt/ros/humble/share/rclcpp_action/cmake)
+[3.360s] -- Found rclcpp_lifecycle: 16.0.11 (/opt/ros/humble/share/rclcpp_lifecycle/cmake)
+[3.427s] -- Found sensor_msgs: 4.2.4 (/opt/ros/humble/share/sensor_msgs/cmake)
+[3.470s] -- Found image_transport: 3.1.10 (/opt/ros/humble/share/image_transport/cmake)
+[3.570s] -- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+[3.649s] -- Found CUDA: /usr/local/cuda (found suitable exact version "12.6") 
+[3.956s] -- Configuring done
+[3.995s] -- Generating done
+[4.008s] -- Build files have been written to: /home/wheeltec/wheeltec_ros2/build/qt_ros_test
+[4.053s] Invoked command in '/home/wheeltec/wheeltec_ros2/build/qt_ros_test' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake /home/wheeltec/wheeltec_ros2/src/qt_ros_test -DCMAKE_INSTALL_PREFIX=/home/wheeltec/wheeltec_ros2/install/qt_ros_test
+[4.055s] Invoking command in '/home/wheeltec/wheeltec_ros2/build/qt_ros_test': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --build /home/wheeltec/wheeltec_ros2/build/qt_ros_test -- -j6 -l6
+[4.164s] [  7%] [34m[1mGenerating ui_main_window.h[0m
+[4.216s] [ 14%] [34m[1mGenerating qrc_images.cpp[0m
+[4.290s] [ 21%] [34m[1mGenerating include/qt_ros_test/moc_qnode.cpp[0m
+[4.315s] [ 28%] [34m[1mGenerating include/qt_ros_test/moc_main_window.cpp[0m
+[4.347s] [ 35%] [34m[1mGenerating include/qt_ros_test/moc_CCtrlDashBoard.cpp[0m
+[4.393s] [ 42%] [32mBuilding CXX object CMakeFiles/qt_ros_test.dir/src/CCtrlDashBoard.cpp.o[0m
+[8.592s] [ 50%] [32mBuilding CXX object CMakeFiles/qt_ros_test.dir/include/qt_ros_test/moc_CCtrlDashBoard.cpp.o[0m
+[11.283s] [ 57%] [32mBuilding CXX object CMakeFiles/qt_ros_test.dir/include/qt_ros_test/moc_main_window.cpp.o[0m
+[30.013s] [ 64%] [32mBuilding CXX object CMakeFiles/qt_ros_test.dir/include/qt_ros_test/moc_qnode.cpp.o[0m
+[44.194s] [ 71%] [32mBuilding CXX object CMakeFiles/qt_ros_test.dir/qrc_images.cpp.o[0m
+[44.515s] [ 78%] [32mBuilding CXX object CMakeFiles/qt_ros_test.dir/src/qnode.cpp.o[0m
+[102.415s] [ 85%] [32mBuilding CXX object CMakeFiles/qt_ros_test.dir/src/main_window.cpp.o[0m
+[120.941s] [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:[m[K In destructor ‘[01m[Kvirtual qt_ros_test::MainWindow::~MainWindow()[m[K’:
+[120.941s] [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:86:22:[m[K [01;35m[Kwarning: [m[K‘[01m[Kstatic int QProcess::execute(const QString&)[m[K’ is deprecated: Use QProcess::execute(const QString &program, const QStringList &arguments) instead [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[120.942s]    86 |     [01;35m[KQProcess::execute("killall -s INT -w ros2\n")[m[K;
+[120.942s]       |     [01;35m[K~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[120.942s] In file included from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtCore/QtCore:170[m[K,
+[120.942s]                  from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtGui/QtGuiDepends:3[m[K,
+[120.942s]                  from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtGui/QtGui:3[m[K,
+[120.942s]                  from [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:12[m[K:
+[120.942s] [01m[K/usr/include/aarch64-linux-gnu/qt5/QtCore/qprocess.h:265:16:[m[K [01;36m[Knote: [m[Kdeclared here
+[120.942s]   265 |     static int [01;36m[Kexecute[m[K(const QString &command);
+[120.943s]       |                [01;36m[K^~~~~~~[m[K
+[120.943s] [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:[m[K In member function ‘[01m[Kvoid qt_ros_test::MainWindow::init_cmd()[m[K’:
+[120.943s] [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:114:16:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid QProcess::start(const QString&, QIODevice::OpenMode)[m[K’ is deprecated: Use QProcess::start(const QString &program, const QStringList &arguments,OpenMode mode = ReadWrite) instead [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[120.944s]   114 |     [01;35m[K_cmd->start("bash")[m[K;
+[120.944s]       |     [01;35m[K~~~~~~~~~~~^~~~~~~~[m[K
+[120.944s] In file included from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtCore/QtCore:170[m[K,
+[120.944s]                  from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtGui/QtGuiDepends:3[m[K,
+[120.945s]                  from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtGui/QtGui:3[m[K,
+[120.945s]                  from [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:12[m[K:
+[120.945s] [01m[K/usr/include/aarch64-linux-gnu/qt5/QtCore/qprocess.h:168:10:[m[K [01;36m[Knote: [m[Kdeclared here
+[120.945s]   168 |     void [01;36m[Kstart[m[K(const QString &command, OpenMode mode = ReadWrite);
+[120.945s]       |          [01;36m[K^~~~~[m[K
+[120.950s] [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:[m[K In member function ‘[01m[Kvoid qt_ros_test::MainWindow::closeroslaunch()[m[K’:
+[120.951s] [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:143:19:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid QProcess::start(const QString&, QIODevice::OpenMode)[m[K’ is deprecated: Use QProcess::start(const QString &program, const QStringList &arguments,OpenMode mode = ReadWrite) instead [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[120.951s]   143 |     [01;35m[Kkillall->start("sh /home/wheeltec/wheeltec_ros2/src/qt_ros_test/script/killall.sh\n")[m[K;
+[120.951s]       |     [01;35m[K~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[120.951s] In file included from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtCore/QtCore:170[m[K,
+[120.952s]                  from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtGui/QtGuiDepends:3[m[K,
+[120.952s]                  from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtGui/QtGui:3[m[K,
+[120.952s]                  from [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:12[m[K:
+[120.952s] [01m[K/usr/include/aarch64-linux-gnu/qt5/QtCore/qprocess.h:168:10:[m[K [01;36m[Knote: [m[Kdeclared here
+[120.953s]   168 |     void [01;36m[Kstart[m[K(const QString &command, OpenMode mode = ReadWrite);
+[120.953s]       |          [01;36m[K^~~~~[m[K
+[120.955s] [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:[m[K In member function ‘[01m[Kvoid qt_ros_test::MainWindow::slot_cmd_read()[m[K’:
+[120.955s] [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:158:10:[m[K [01;35m[Kwarning: [m[KISO C++ forbids variable length array ‘[01m[Kbuffer[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wvla-Wvla]8;;[m[K]
+[120.955s]   158 |     char [01;35m[Kbuffer[m[K[maxSize];
+[120.956s]       |          [01;35m[K^~~~~~[m[K
+[120.968s] [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:[m[K In member function ‘[01m[Kvoid qt_ros_test::MainWindow::ReadSettings()[m[K’:
+[120.968s] [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:214:10:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kremember[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[120.969s]   214 |     bool [01;35m[Kremember[m[K = settings.value("remember_settings", false).toBool();
+[120.969s]       |          [01;35m[K^~~~~~~~[m[K
+[120.970s] [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:215:10:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kchecked[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[120.970s]   215 |     bool [01;35m[Kchecked[m[K = settings.value("use_environment_variables", false).toBool();
+[120.971s]       |          [01;35m[K^~~~~~~[m[K
+[121.028s] [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:[m[K In member function ‘[01m[Kvoid qt_ros_test::MainWindow::on_pushButton_2dmap_clicked(bool)[m[K’:
+[121.029s] [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:498:32:[m[K [01;35m[Kwarning: [m[K‘[01m[Kstatic bool QProcess::startDetached(const QString&)[m[K’ is deprecated: Use QProcess::startDetached(const QString &program, const QStringList &arguments) instead [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[121.029s]   498 |         [01;35m[Krviz_cmd->startDetached("rviz2")[m[K;
+[121.029s]       |         [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~[m[K
+[121.029s] In file included from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtCore/QtCore:170[m[K,
+[121.029s]                  from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtGui/QtGuiDepends:3[m[K,
+[121.030s]                  from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtGui/QtGui:3[m[K,
+[121.030s]                  from [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:12[m[K:
+[121.030s] [01m[K/usr/include/aarch64-linux-gnu/qt5/QtCore/qprocess.h:280:17:[m[K [01;36m[Knote: [m[Kdeclared here
+[121.030s]   280 |     static bool [01;36m[KstartDetached[m[K(const QString &command);
+[121.030s]       |                 [01;36m[K^~~~~~~~~~~~~[m[K
+[121.030s] [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:504:32:[m[K [01;35m[Kwarning: [m[K‘[01m[Kstatic bool QProcess::startDetached(const QString&)[m[K’ is deprecated: Use QProcess::startDetached(const QString &program, const QStringList &arguments) instead [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[121.030s]   504 |         [01;35m[Krviz_cmd->startDetached("killall -2 rviz2")[m[K;
+[121.031s]       |         [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~[m[K
+[121.031s] In file included from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtCore/QtCore:170[m[K,
+[121.031s]                  from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtGui/QtGuiDepends:3[m[K,
+[121.031s]                  from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtGui/QtGui:3[m[K,
+[121.031s]                  from [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:12[m[K:
+[121.031s] [01m[K/usr/include/aarch64-linux-gnu/qt5/QtCore/qprocess.h:280:17:[m[K [01;36m[Knote: [m[Kdeclared here
+[121.031s]   280 |     static bool [01;36m[KstartDetached[m[K(const QString &command);
+[121.031s]       |                 [01;36m[K^~~~~~~~~~~~~[m[K
+[121.032s] [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:[m[K In member function ‘[01m[Kvoid qt_ros_test::MainWindow::on_pushButton_2dmap_2_clicked()[m[K’:
+[121.033s] [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:527:32:[m[K [01;35m[Kwarning: [m[K‘[01m[Kstatic bool QProcess::startDetached(const QString&)[m[K’ is deprecated: Use QProcess::startDetached(const QString &program, const QStringList &arguments) instead [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[121.033s]   527 |         [01;35m[Krviz_cmd->startDetached("rviz2")[m[K;
+[121.033s]       |         [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~[m[K
+[121.033s] In file included from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtCore/QtCore:170[m[K,
+[121.034s]                  from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtGui/QtGuiDepends:3[m[K,
+[121.034s]                  from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtGui/QtGui:3[m[K,
+[121.034s]                  from [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:12[m[K:
+[121.034s] [01m[K/usr/include/aarch64-linux-gnu/qt5/QtCore/qprocess.h:280:17:[m[K [01;36m[Knote: [m[Kdeclared here
+[121.034s]   280 |     static bool [01;36m[KstartDetached[m[K(const QString &command);
+[121.034s]       |                 [01;36m[K^~~~~~~~~~~~~[m[K
+[121.034s] [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:533:32:[m[K [01;35m[Kwarning: [m[K‘[01m[Kstatic bool QProcess::startDetached(const QString&)[m[K’ is deprecated: Use QProcess::startDetached(const QString &program, const QStringList &arguments) instead [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[121.034s]   533 |         [01;35m[Krviz_cmd->startDetached("killall -2 rviz2")[m[K;
+[121.035s]       |         [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~[m[K
+[121.035s] In file included from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtCore/QtCore:170[m[K,
+[121.035s]                  from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtGui/QtGuiDepends:3[m[K,
+[121.035s]                  from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtGui/QtGui:3[m[K,
+[121.035s]                  from [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:12[m[K:
+[121.035s] [01m[K/usr/include/aarch64-linux-gnu/qt5/QtCore/qprocess.h:280:17:[m[K [01;36m[Knote: [m[Kdeclared here
+[121.035s]   280 |     static bool [01;36m[KstartDetached[m[K(const QString &command);
+[121.035s]       |                 [01;36m[K^~~~~~~~~~~~~[m[K
+[121.036s] [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:[m[K In member function ‘[01m[Kvoid qt_ros_test::MainWindow::on_pushButton_2dmap_3_clicked()[m[K’:
+[121.036s] [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:556:32:[m[K [01;35m[Kwarning: [m[K‘[01m[Kstatic bool QProcess::startDetached(const QString&)[m[K’ is deprecated: Use QProcess::startDetached(const QString &program, const QStringList &arguments) instead [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[121.036s]   556 |         [01;35m[Krviz_cmd->startDetached("rviz2")[m[K;
+[121.036s]       |         [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~[m[K
+[121.037s] In file included from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtCore/QtCore:170[m[K,
+[121.037s]                  from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtGui/QtGuiDepends:3[m[K,
+[121.044s]                  from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtGui/QtGui:3[m[K,
+[121.045s]                  from [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:12[m[K:
+[121.045s] [01m[K/usr/include/aarch64-linux-gnu/qt5/QtCore/qprocess.h:280:17:[m[K [01;36m[Knote: [m[Kdeclared here
+[121.045s]   280 |     static bool [01;36m[KstartDetached[m[K(const QString &command);
+[121.045s]       |                 [01;36m[K^~~~~~~~~~~~~[m[K
+[121.045s] [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:562:32:[m[K [01;35m[Kwarning: [m[K‘[01m[Kstatic bool QProcess::startDetached(const QString&)[m[K’ is deprecated: Use QProcess::startDetached(const QString &program, const QStringList &arguments) instead [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[121.046s]   562 |         [01;35m[Krviz_cmd->startDetached("killall -2 rviz2")[m[K;
+[121.046s]       |         [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~[m[K
+[121.046s] In file included from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtCore/QtCore:170[m[K,
+[121.046s]                  from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtGui/QtGuiDepends:3[m[K,
+[121.046s]                  from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtGui/QtGui:3[m[K,
+[121.047s]                  from [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:12[m[K:
+[121.047s] [01m[K/usr/include/aarch64-linux-gnu/qt5/QtCore/qprocess.h:280:17:[m[K [01;36m[Knote: [m[Kdeclared here
+[121.047s]   280 |     static bool [01;36m[KstartDetached[m[K(const QString &command);
+[121.047s]       |                 [01;36m[K^~~~~~~~~~~~~[m[K
+[121.047s] [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:[m[K In member function ‘[01m[Kvoid qt_ros_test::MainWindow::on_pushButton_2dnav_clicked(bool)[m[K’:
+[121.047s] [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:600:32:[m[K [01;35m[Kwarning: [m[K‘[01m[Kstatic bool QProcess::startDetached(const QString&)[m[K’ is deprecated: Use QProcess::startDetached(const QString &program, const QStringList &arguments) instead [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[121.047s]   600 |         [01;35m[Krviz_cmd->startDetached("rviz2")[m[K;
+[121.047s]       |         [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~[m[K
+[121.047s] In file included from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtCore/QtCore:170[m[K,
+[121.048s]                  from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtGui/QtGuiDepends:3[m[K,
+[121.048s]                  from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtGui/QtGui:3[m[K,
+[121.048s]                  from [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:12[m[K:
+[121.048s] [01m[K/usr/include/aarch64-linux-gnu/qt5/QtCore/qprocess.h:280:17:[m[K [01;36m[Knote: [m[Kdeclared here
+[121.048s]   280 |     static bool [01;36m[KstartDetached[m[K(const QString &command);
+[121.048s]       |                 [01;36m[K^~~~~~~~~~~~~[m[K
+[121.049s] [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:606:32:[m[K [01;35m[Kwarning: [m[K‘[01m[Kstatic bool QProcess::startDetached(const QString&)[m[K’ is deprecated: Use QProcess::startDetached(const QString &program, const QStringList &arguments) instead [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[121.049s]   606 |         [01;35m[Krviz_cmd->startDetached("killall -2 rviz2")[m[K;
+[121.049s]       |         [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~[m[K
+[121.049s] In file included from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtCore/QtCore:170[m[K,
+[121.049s]                  from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtGui/QtGuiDepends:3[m[K,
+[121.050s]                  from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtGui/QtGui:3[m[K,
+[121.050s]                  from [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:12[m[K:
+[121.050s] [01m[K/usr/include/aarch64-linux-gnu/qt5/QtCore/qprocess.h:280:17:[m[K [01;36m[Knote: [m[Kdeclared here
+[121.050s]   280 |     static bool [01;36m[KstartDetached[m[K(const QString &command);
+[121.050s]       |                 [01;36m[K^~~~~~~~~~~~~[m[K
+[121.050s] [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:[m[K In member function ‘[01m[Kvoid qt_ros_test::MainWindow::on_pushButton_3dmap_clicked(bool)[m[K’:
+[121.051s] [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:628:32:[m[K [01;35m[Kwarning: [m[K‘[01m[Kstatic bool QProcess::startDetached(const QString&)[m[K’ is deprecated: Use QProcess::startDetached(const QString &program, const QStringList &arguments) instead [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[121.051s]   628 |         [01;35m[Krviz_cmd->startDetached("rviz2")[m[K;
+[121.051s]       |         [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~[m[K
+[121.051s] In file included from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtCore/QtCore:170[m[K,
+[121.051s]                  from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtGui/QtGuiDepends:3[m[K,
+[121.051s]                  from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtGui/QtGui:3[m[K,
+[121.051s]                  from [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:12[m[K:
+[121.051s] [01m[K/usr/include/aarch64-linux-gnu/qt5/QtCore/qprocess.h:280:17:[m[K [01;36m[Knote: [m[Kdeclared here
+[121.051s]   280 |     static bool [01;36m[KstartDetached[m[K(const QString &command);
+[121.052s]       |                 [01;36m[K^~~~~~~~~~~~~[m[K
+[121.052s] [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:634:32:[m[K [01;35m[Kwarning: [m[K‘[01m[Kstatic bool QProcess::startDetached(const QString&)[m[K’ is deprecated: Use QProcess::startDetached(const QString &program, const QStringList &arguments) instead [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[121.052s]   634 |         [01;35m[Krviz_cmd->startDetached("killall -2 rviz2")[m[K;
+[121.052s]       |         [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~[m[K
+[121.052s] In file included from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtCore/QtCore:170[m[K,
+[121.052s]                  from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtGui/QtGuiDepends:3[m[K,
+[121.052s]                  from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtGui/QtGui:3[m[K,
+[121.052s]                  from [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:12[m[K:
+[121.060s] [01m[K/usr/include/aarch64-linux-gnu/qt5/QtCore/qprocess.h:280:17:[m[K [01;36m[Knote: [m[Kdeclared here
+[121.061s]   280 |     static bool [01;36m[KstartDetached[m[K(const QString &command);
+[121.061s]       |                 [01;36m[K^~~~~~~~~~~~~[m[K
+[121.061s] [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:[m[K In member function ‘[01m[Kvoid qt_ros_test::MainWindow::on_pushButton_3dnav_clicked(bool)[m[K’:
+[121.061s] [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:662:32:[m[K [01;35m[Kwarning: [m[K‘[01m[Kstatic bool QProcess::startDetached(const QString&)[m[K’ is deprecated: Use QProcess::startDetached(const QString &program, const QStringList &arguments) instead [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[121.061s]   662 |         [01;35m[Krviz_cmd->startDetached("rviz2")[m[K;
+[121.061s]       |         [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~[m[K
+[121.061s] In file included from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtCore/QtCore:170[m[K,
+[121.062s]                  from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtGui/QtGuiDepends:3[m[K,
+[121.062s]                  from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtGui/QtGui:3[m[K,
+[121.062s]                  from [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:12[m[K:
+[121.062s] [01m[K/usr/include/aarch64-linux-gnu/qt5/QtCore/qprocess.h:280:17:[m[K [01;36m[Knote: [m[Kdeclared here
+[121.062s]   280 |     static bool [01;36m[KstartDetached[m[K(const QString &command);
+[121.062s]       |                 [01;36m[K^~~~~~~~~~~~~[m[K
+[121.062s] [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:668:32:[m[K [01;35m[Kwarning: [m[K‘[01m[Kstatic bool QProcess::startDetached(const QString&)[m[K’ is deprecated: Use QProcess::startDetached(const QString &program, const QStringList &arguments) instead [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[121.062s]   668 |         [01;35m[Krviz_cmd->startDetached("killall -2 rviz2")[m[K;
+[121.062s]       |         [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~[m[K
+[121.063s] In file included from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtCore/QtCore:170[m[K,
+[121.063s]                  from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtGui/QtGuiDepends:3[m[K,
+[121.063s]                  from [01m[K/usr/include/aarch64-linux-gnu/qt5/QtGui/QtGui:3[m[K,
+[121.063s]                  from [01m[K/home/wheeltec/wheeltec_ros2/src/qt_ros_test/src/main_window.cpp:12[m[K:
+[121.063s] [01m[K/usr/include/aarch64-linux-gnu/qt5/QtCore/qprocess.h:280:17:[m[K [01;36m[Knote: [m[Kdeclared here
+[121.063s]   280 |     static bool [01;36m[KstartDetached[m[K(const QString &command);
+[121.063s]       |                 [01;36m[K^~~~~~~~~~~~~[m[K
+[126.998s] [ 92%] [32mBuilding CXX object CMakeFiles/qt_ros_test.dir/src/main.cpp.o[0m
+[146.670s] [100%] [32m[1mLinking CXX executable qt_ros_test[0m
+[156.604s] [100%] Built target qt_ros_test
+[156.646s] Invoked command in '/home/wheeltec/wheeltec_ros2/build/qt_ros_test' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --build /home/wheeltec/wheeltec_ros2/build/qt_ros_test -- -j6 -l6
+[156.660s] Invoking command in '/home/wheeltec/wheeltec_ros2/build/qt_ros_test': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --install /home/wheeltec/wheeltec_ros2/build/qt_ros_test
+[156.677s] -- Install configuration: ""
+[156.678s] -- Installing: /home/wheeltec/wheeltec_ros2/install/qt_ros_test/lib/qt_ros_test/qt_ros_test
+[156.793s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/qt_ros_test/lib/qt_ros_test/qt_ros_test" to ""
+[156.794s] -- Installing: /home/wheeltec/wheeltec_ros2/install/qt_ros_test/share/qt_ros_test/launch
+[156.795s] -- Installing: /home/wheeltec/wheeltec_ros2/install/qt_ros_test/share/qt_ros_test/launch/qt_ros_test.launch.py
+[156.797s] -- Installing: /home/wheeltec/wheeltec_ros2/install/qt_ros_test/share/qt_ros_test/launch/keyboard_camera.launch.py
+[156.799s] -- Installing: /home/wheeltec/wheeltec_ros2/install/qt_ros_test/share/ament_index/resource_index/package_run_dependencies/qt_ros_test
+[156.813s] -- Installing: /home/wheeltec/wheeltec_ros2/install/qt_ros_test/share/ament_index/resource_index/parent_prefix_path/qt_ros_test
+[156.813s] -- Installing: /home/wheeltec/wheeltec_ros2/install/qt_ros_test/share/qt_ros_test/environment/ament_prefix_path.sh
+[156.813s] -- Installing: /home/wheeltec/wheeltec_ros2/install/qt_ros_test/share/qt_ros_test/environment/ament_prefix_path.dsv
+[156.814s] -- Installing: /home/wheeltec/wheeltec_ros2/install/qt_ros_test/share/qt_ros_test/environment/path.sh
+[156.814s] -- Installing: /home/wheeltec/wheeltec_ros2/install/qt_ros_test/share/qt_ros_test/environment/path.dsv
+[156.814s] -- Installing: /home/wheeltec/wheeltec_ros2/install/qt_ros_test/share/qt_ros_test/local_setup.bash
+[156.814s] -- Installing: /home/wheeltec/wheeltec_ros2/install/qt_ros_test/share/qt_ros_test/local_setup.sh
+[156.814s] -- Installing: /home/wheeltec/wheeltec_ros2/install/qt_ros_test/share/qt_ros_test/local_setup.zsh
+[156.814s] -- Installing: /home/wheeltec/wheeltec_ros2/install/qt_ros_test/share/qt_ros_test/local_setup.dsv
+[156.814s] -- Installing: /home/wheeltec/wheeltec_ros2/install/qt_ros_test/share/qt_ros_test/package.dsv
+[156.814s] -- Installing: /home/wheeltec/wheeltec_ros2/install/qt_ros_test/share/ament_index/resource_index/packages/qt_ros_test
+[156.815s] -- Installing: /home/wheeltec/wheeltec_ros2/install/qt_ros_test/share/qt_ros_test/cmake/qt_ros_testConfig.cmake
+[156.815s] -- Installing: /home/wheeltec/wheeltec_ros2/install/qt_ros_test/share/qt_ros_test/cmake/qt_ros_testConfig-version.cmake
+[156.815s] -- Installing: /home/wheeltec/wheeltec_ros2/install/qt_ros_test/share/qt_ros_test/package.xml
+[156.828s] Invoked command in '/home/wheeltec/wheeltec_ros2/build/qt_ros_test' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --install /home/wheeltec/wheeltec_ros2/build/qt_ros_test

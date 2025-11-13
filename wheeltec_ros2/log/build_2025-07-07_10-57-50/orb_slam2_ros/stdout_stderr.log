@@ -1,0 +1,291 @@
+[  1%] Built target orb_slam2_ros__cpp
+[35m[1mConsolidate compiler generated dependencies of target g2o[0m
+[ 31%] Built target g2o
+[35m[1mConsolidate compiler generated dependencies of target orb_slam2_ros__rosidl_typesupport_fastrtps_cpp[0m
+[ 35%] Built target orb_slam2_ros__rosidl_typesupport_fastrtps_cpp
+[35m[1mConsolidate compiler generated dependencies of target orb_slam2_ros__rosidl_typesupport_introspection_cpp[0m
+[ 39%] Built target orb_slam2_ros__rosidl_typesupport_introspection_cpp
+[35m[1mConsolidate compiler generated dependencies of target orb_slam2_ros__rosidl_typesupport_cpp[0m
+[ 43%] Built target orb_slam2_ros__rosidl_typesupport_cpp
+[35m[1mConsolidate compiler generated dependencies of target DBoW2[0m
+[ 51%] Built target DBoW2
+[ 51%] Built target ament_cmake_python_copy_orb_slam2_ros
+[ 52%] [32mBuilding CXX object CMakeFiles/orb_slam2_ros_core.dir/orb_slam2/src/System.cc.o[0m
+[ 53%] [32mBuilding CXX object CMakeFiles/orb_slam2_ros_core.dir/orb_slam2/src/LoopClosing.cc.o[0m
+[ 54%] [32mBuilding CXX object CMakeFiles/orb_slam2_ros_core.dir/orb_slam2/src/LocalMapping.cc.o[0m
+[ 55%] [32mBuilding CXX object CMakeFiles/orb_slam2_ros_core.dir/orb_slam2/src/Tracking.cc.o[0m
+In file included from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/src/System.cc:23[m[K:
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/System.h:[m[K In constructor ‘[01m[KORB_SLAM2::System::System(std::string, ORB_SLAM2::System::eSensor, ORB_SLAM2::ORBParameters&, const string&, bool)[m[K’:
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/System.h:208:10:[m[K [01;35m[Kwarning: [m[K‘[01m[KORB_SLAM2::System::mbDeactivateLocalizationMode[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+  208 |     bool [01;35m[KmbDeactivateLocalizationMode[m[K;
+      |          [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/System.h:168:17:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kstd::string ORB_SLAM2::System::map_file[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+  168 |     std::string [01;35m[Kmap_file[m[K;
+      |                 [01;35m[K^~~~~~~~[m[K
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/src/System.cc:31:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   31 | [01;35m[KSystem[m[K::System(const string strVocFile, const eSensor sensor, ORBParameters& parameters,
+      | [01;35m[K^~~~~~[m[K
+In file included from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/src/System.cc:23[m[K:
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/System.h:168:17:[m[K [01;35m[Kwarning: [m[K‘[01m[KORB_SLAM2::System::map_file[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+  168 |     std::string [01;35m[Kmap_file[m[K;
+      |                 [01;35m[K^~~~~~~~[m[K
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/System.h:166:10:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kbool ORB_SLAM2::System::load_map[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+  166 |     bool [01;35m[Kload_map[m[K;
+      |          [01;35m[K^~~~~~~~[m[K
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/src/System.cc:31:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   31 | [01;35m[KSystem[m[K::System(const string strVocFile, const eSensor sensor, ORBParameters& parameters,
+      | [01;35m[K^~~~~~[m[K
+In file included from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/src/LoopClosing.cc:21[m[K:
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/LoopClosing.h:[m[K In constructor ‘[01m[KORB_SLAM2::LoopClosing::LoopClosing(ORB_SLAM2::Map*, ORB_SLAM2::KeyFrameDatabase*, ORB_SLAM2::ORBVocabulary*, bool, std::shared_ptr<ORB_SLAM2::PointCloudMapping>)[m[K’:
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/LoopClosing.h:107:10:[m[K [01;35m[Kwarning: [m[K‘[01m[KORB_SLAM2::LoopClosing::mpMap[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+  107 |     Map* [01;35m[KmpMap[m[K;
+      |          [01;35m[K^~~~~[m[K
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/LoopClosing.h:69:36:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kstd::shared_ptr<ORB_SLAM2::PointCloudMapping> ORB_SLAM2::LoopClosing::mpPointCloudMapping[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   69 |     shared_ptr<PointCloudMapping>  [01;35m[KmpPointCloudMapping[m[K;
+      |                                    [01;35m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/src/LoopClosing.cc:40:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   40 | [01;35m[KLoopClosing[m[K::LoopClosing(Map *pMap, KeyFrameDatabase *pDB, ORBVocabulary *pVoc, const bool bFixScale,shared_ptr<PointCloudMapping> pPointCloud):
+      | [01;35m[K^~~~~~~~~~~[m[K
+In file included from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/src/Tracking.cc:22[m[K:
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/Tracking.h:[m[K In constructor ‘[01m[KORB_SLAM2::Tracking::Tracking(ORB_SLAM2::System*, ORB_SLAM2::ORBVocabulary*, ORB_SLAM2::FrameDrawer*, ORB_SLAM2::Map*, std::shared_ptr<ORB_SLAM2::PointCloudMapping>, ORB_SLAM2::KeyFrameDatabase*, int, ORB_SLAM2::ORBParameters&)[m[K’:
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/Tracking.h:248:35:[m[K [01;35m[Kwarning: [m[K‘[01m[KORB_SLAM2::Tracking::mpPointCloudMapping[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+  248 |     shared_ptr<PointCloudMapping> [01;35m[KmpPointCloudMapping[m[K;
+      |                                   [01;35m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/Tracking.h:186:23:[m[K [01;35m[Kwarning: [m[K  ‘[01m[KORB_SLAM2::KeyFrameDatabase* ORB_SLAM2::Tracking::mpKeyFrameDB[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+  186 |     KeyFrameDatabase* [01;35m[KmpKeyFrameDB[m[K;
+      |                       [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/src/Tracking.cc:46:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   46 | [01;35m[KTracking[m[K::Tracking(System *pSys, ORBVocabulary* pVoc, FrameDrawer *pFrameDrawer,
+      | [01;35m[K^~~~~~~~[m[K
+In file included from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/src/Tracking.cc:22[m[K:
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/Tracking.h:229:18:[m[K [01;35m[Kwarning: [m[K‘[01m[KORB_SLAM2::Tracking::mnLastRelocFrameId[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+  229 |     unsigned int [01;35m[KmnLastRelocFrameId[m[K;
+      |                  [01;35m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/Tracking.h:174:9:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kint ORB_SLAM2::Tracking::mnMinimumKeyFrames[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+  174 |     int [01;35m[KmnMinimumKeyFrames[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/src/Tracking.cc:46:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   46 | [01;35m[KTracking[m[K::Tracking(System *pSys, ORBVocabulary* pVoc, FrameDrawer *pFrameDrawer,
+      | [01;35m[K^~~~~~~~[m[K
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/src/Tracking.cc:[m[K In member function ‘[01m[Kcv::Mat ORB_SLAM2::Tracking::GrabImageStereo(const cv::Mat&, const cv::Mat&, const double&)[m[K’:
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/src/Tracking.cc:181:137:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[KORB_SLAM2::Frame& ORB_SLAM2::Frame::operator=(const ORB_SLAM2::Frame&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+  181 |     mCurrentFrame = Frame(mImGray,imGrayRight,timestamp,mpORBextractorLeft,mpORBextractorRight,mpORBVocabulary,mK,mDistCoef,mbf,mThDepth[01;35m[K)[m[K;
+      |                                                                                                                                         [01;35m[K^[m[K
+In file included from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/KeyFrame.h:29[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/MapPoint.h:24[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/FrameDrawer.h:25[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/Tracking.h:30[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/src/Tracking.cc:22[m[K:
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/Frame.h:49:5:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KORB_SLAM2::Frame[m[K’ has user-provided ‘[01m[KORB_SLAM2::Frame::Frame(const ORB_SLAM2::Frame&)[m[K’
+   49 |     [01;36m[KFrame[m[K(const Frame &frame);
+      |     [01;36m[K^~~~~[m[K
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/src/Tracking.cc:[m[K In member function ‘[01m[Kcv::Mat ORB_SLAM2::Tracking::GrabImageRGBD(const cv::Mat&, const cv::Mat&, const double&)[m[K’:
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/src/Tracking.cc:213:114:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[KORB_SLAM2::Frame& ORB_SLAM2::Frame::operator=(const ORB_SLAM2::Frame&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+  213 |     mCurrentFrame = Frame(mImGray,mImDepth,timestamp,mpORBextractorLeft,mpORBVocabulary,mK,mDistCoef,mbf,mThDepth[01;35m[K)[m[K;
+      |                                                                                                                  [01;35m[K^[m[K
+In file included from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/KeyFrame.h:29[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/MapPoint.h:24[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/FrameDrawer.h:25[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/Tracking.h:30[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/src/Tracking.cc:22[m[K:
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/Frame.h:49:5:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KORB_SLAM2::Frame[m[K’ has user-provided ‘[01m[KORB_SLAM2::Frame::Frame(const ORB_SLAM2::Frame&)[m[K’
+   49 |     [01;36m[KFrame[m[K(const Frame &frame);
+      |     [01;36m[K^~~~~[m[K
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/src/Tracking.cc:[m[K In member function ‘[01m[Kcv::Mat ORB_SLAM2::Tracking::GrabImageMonocular(const cv::Mat&, const double&)[m[K’:
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/src/Tracking.cc:241:108:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[KORB_SLAM2::Frame& ORB_SLAM2::Frame::operator=(const ORB_SLAM2::Frame&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+  241 |         mCurrentFrame = Frame(mImGray,timestamp,mpIniORBextractor,mpORBVocabulary,mK,mDistCoef,mbf,mThDepth[01;35m[K)[m[K;
+      |                                                                                                            [01;35m[K^[m[K
+In file included from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/KeyFrame.h:29[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/MapPoint.h:24[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/FrameDrawer.h:25[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/Tracking.h:30[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/src/Tracking.cc:22[m[K:
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/Frame.h:49:5:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KORB_SLAM2::Frame[m[K’ has user-provided ‘[01m[KORB_SLAM2::Frame::Frame(const ORB_SLAM2::Frame&)[m[K’
+   49 |     [01;36m[KFrame[m[K(const Frame &frame);
+      |     [01;36m[K^~~~~[m[K
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/src/Tracking.cc:243:109:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[KORB_SLAM2::Frame& ORB_SLAM2::Frame::operator=(const ORB_SLAM2::Frame&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+  243 |         mCurrentFrame = Frame(mImGray,timestamp,mpORBextractorLeft,mpORBVocabulary,mK,mDistCoef,mbf,mThDepth[01;35m[K)[m[K;
+      |                                                                                                             [01;35m[K^[m[K
+In file included from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/KeyFrame.h:29[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/MapPoint.h:24[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/FrameDrawer.h:25[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/Tracking.h:30[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/src/Tracking.cc:22[m[K:
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/Frame.h:49:5:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KORB_SLAM2::Frame[m[K’ has user-provided ‘[01m[KORB_SLAM2::Frame::Frame(const ORB_SLAM2::Frame&)[m[K’
+   49 |     [01;36m[KFrame[m[K(const Frame &frame);
+      |     [01;36m[K^~~~~[m[K
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/src/Tracking.cc:[m[K In member function ‘[01m[Kvoid ORB_SLAM2::Tracking::Track()[m[K’:
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/src/Tracking.cc:457:39:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Klong unsigned int[m[K’ and ‘[01m[Kint[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  457 |             if([01;35m[KmpMap->KeyFramesInMap()<=mnMinimumKeyFrames[m[K)
+      |                [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/src/Tracking.cc:468:41:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[KORB_SLAM2::Frame& ORB_SLAM2::Frame::operator=(const ORB_SLAM2::Frame&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+  468 |         mLastFrame = Frame(mCurrentFrame[01;35m[K)[m[K;
+      |                                         [01;35m[K^[m[K
+In file included from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/KeyFrame.h:29[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/MapPoint.h:24[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/FrameDrawer.h:25[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/Tracking.h:30[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/src/Tracking.cc:22[m[K:
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/Frame.h:49:5:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KORB_SLAM2::Frame[m[K’ has user-provided ‘[01m[KORB_SLAM2::Frame::Frame(const ORB_SLAM2::Frame&)[m[K’
+   49 |     [01;36m[KFrame[m[K(const Frame &frame);
+      |     [01;36m[K^~~~~[m[K
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/src/Tracking.cc:[m[K In member function ‘[01m[Kvoid ORB_SLAM2::Tracking::StereoInitialization()[m[K’:
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/src/Tracking.cc:526:41:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[KORB_SLAM2::Frame& ORB_SLAM2::Frame::operator=(const ORB_SLAM2::Frame&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+  526 |         mLastFrame = Frame(mCurrentFrame[01;35m[K)[m[K;
+      |                                         [01;35m[K^[m[K
+In file included from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/KeyFrame.h:29[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/MapPoint.h:24[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/FrameDrawer.h:25[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/Tracking.h:30[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/src/Tracking.cc:22[m[K:
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/Frame.h:49:5:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KORB_SLAM2::Frame[m[K’ has user-provided ‘[01m[KORB_SLAM2::Frame::Frame(const ORB_SLAM2::Frame&)[m[K’
+   49 |     [01;36m[KFrame[m[K(const Frame &frame);
+      |     [01;36m[K^~~~~[m[K
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/src/Tracking.cc:[m[K In member function ‘[01m[Kvoid ORB_SLAM2::Tracking::MonocularInitialization()[m[K’:
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/src/Tracking.cc:553:48:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[KORB_SLAM2::Frame& ORB_SLAM2::Frame::operator=(const ORB_SLAM2::Frame&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+  553 |             mInitialFrame = Frame(mCurrentFrame[01;35m[K)[m[K;
+      |                                                [01;35m[K^[m[K
+In file included from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/KeyFrame.h:29[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/MapPoint.h:24[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/FrameDrawer.h:25[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/Tracking.h:30[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/src/Tracking.cc:22[m[K:
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/Frame.h:49:5:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KORB_SLAM2::Frame[m[K’ has user-provided ‘[01m[KORB_SLAM2::Frame::Frame(const ORB_SLAM2::Frame&)[m[K’
+   49 |     [01;36m[KFrame[m[K(const Frame &frame);
+      |     [01;36m[K^~~~~[m[K
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/src/Tracking.cc:554:45:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[KORB_SLAM2::Frame& ORB_SLAM2::Frame::operator=(const ORB_SLAM2::Frame&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+  554 |             mLastFrame = Frame(mCurrentFrame[01;35m[K)[m[K;
+      |                                             [01;35m[K^[m[K
+In file included from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/KeyFrame.h:29[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/MapPoint.h:24[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/FrameDrawer.h:25[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/Tracking.h:30[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/src/Tracking.cc:22[m[K:
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/Frame.h:49:5:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KORB_SLAM2::Frame[m[K’ has user-provided ‘[01m[KORB_SLAM2::Frame::Frame(const ORB_SLAM2::Frame&)[m[K’
+   49 |     [01;36m[KFrame[m[K(const Frame &frame);
+      |     [01;36m[K^~~~~[m[K
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/src/Tracking.cc:[m[K In member function ‘[01m[Kvoid ORB_SLAM2::Tracking::CreateInitialMapMonocular()[m[K’:
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/src/Tracking.cc:710:37:[m[K [01;35m[Kwarning: [m[Kimplicitly-declared ‘[01m[KORB_SLAM2::Frame& ORB_SLAM2::Frame::operator=(const ORB_SLAM2::Frame&)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-copy-Wdeprecated-copy]8;;[m[K]
+  710 |     mLastFrame = Frame(mCurrentFrame[01;35m[K)[m[K;
+      |                                     [01;35m[K^[m[K
+In file included from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/KeyFrame.h:29[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/MapPoint.h:24[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/FrameDrawer.h:25[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/Tracking.h:30[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/src/Tracking.cc:22[m[K:
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/include/Frame.h:49:5:[m[K [01;36m[Knote: [m[Kbecause ‘[01m[KORB_SLAM2::Frame[m[K’ has user-provided ‘[01m[KORB_SLAM2::Frame::Frame(const ORB_SLAM2::Frame&)[m[K’
+   49 |     [01;36m[KFrame[m[K(const Frame &frame);
+      |     [01;36m[K^~~~~[m[K
+[ 56%] [32mBuilding CXX object CMakeFiles/orb_slam2_ros_core.dir/orb_slam2/src/FrameDrawer.cc.o[0m
+[ 57%] [32mBuilding CXX object CMakeFiles/orb_slam2_ros_core.dir/orb_slam2/src/Converter.cc.o[0m
+[ 58%] [32mBuilding CXX object CMakeFiles/orb_slam2_ros_core.dir/orb_slam2/src/ORBmatcher.cc.o[0m
+[ 59%] [32mBuilding CXX object CMakeFiles/orb_slam2_ros_core.dir/orb_slam2/src/ORBextractor.cc.o[0m
+[ 60%] [32mBuilding CXX object CMakeFiles/orb_slam2_ros_core.dir/orb_slam2/src/MapPoint.cc.o[0m
+[ 61%] [32mBuilding CXX object CMakeFiles/orb_slam2_ros_core.dir/orb_slam2/src/KeyFrame.cc.o[0m
+[ 62%] [32mBuilding CXX object CMakeFiles/orb_slam2_ros_core.dir/orb_slam2/src/Map.cc.o[0m
+[ 63%] [32mBuilding CXX object CMakeFiles/orb_slam2_ros_core.dir/orb_slam2/src/Optimizer.cc.o[0m
+[ 64%] [32mBuilding CXX object CMakeFiles/orb_slam2_ros_core.dir/orb_slam2/src/PnPsolver.cc.o[0m
+[ 65%] [32mBuilding CXX object CMakeFiles/orb_slam2_ros_core.dir/orb_slam2/src/Frame.cc.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/orb_slam2_ros_core.dir/orb_slam2/src/KeyFrameDatabase.cc.o[0m
+In file included from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/Thirdparty/g2o/g2o/core/sparse_block_matrix.h:229[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/Thirdparty/g2o/g2o/core/solver.h:32[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/Thirdparty/g2o/g2o/core/block_solver.h:30[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/src/Optimizer.cc:23[m[K:
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/Thirdparty/g2o/g2o/core/sparse_block_matrix.hpp:[m[K In member function ‘[01m[Kg2o::SparseBlockMatrix<MatrixType>* g2o::SparseBlockMatrix<MatrixType>::slice(int, int, int, int, bool) const[m[K’:
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/Thirdparty/g2o/g2o/core/sparse_block_matrix.hpp:328:9:[m[K [01;35m[Kwarning: [m[KISO C++ forbids variable length array ‘[01m[KrowIdx[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wvla-Wvla]8;;[m[K]
+  328 |     int [01;35m[KrowIdx[m[K [m];
+      |         [01;35m[K^~~~~~[m[K
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/Thirdparty/g2o/g2o/core/sparse_block_matrix.hpp:334:9:[m[K [01;35m[Kwarning: [m[KISO C++ forbids variable length array ‘[01m[KcolIdx[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wvla-Wvla]8;;[m[K]
+  334 |     int [01;35m[KcolIdx[m[K [n];
+      |         [01;35m[K^~~~~~[m[K
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/Thirdparty/g2o/g2o/core/sparse_block_matrix.hpp:[m[K In member function ‘[01m[Kbool g2o::SparseBlockMatrix<MatrixType>::symmPermutation(g2o::SparseBlockMatrix<MatrixType>*&, const int*, bool) const[m[K’:
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/Thirdparty/g2o/g2o/core/sparse_block_matrix.hpp:404:9:[m[K [01;35m[Kwarning: [m[KISO C++ forbids variable length array ‘[01m[KblockSizes[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wvla-Wvla]8;;[m[K]
+  404 |     int [01;35m[KblockSizes[m[K[_rowBlockIndices.size()];
+      |         [01;35m[K^~~~~~~~~~[m[K
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/Thirdparty/g2o/g2o/core/sparse_block_matrix.hpp:410:9:[m[K [01;35m[Kwarning: [m[KISO C++ forbids variable length array ‘[01m[KpBlockIndices[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wvla-Wvla]8;;[m[K]
+  410 |     int [01;35m[KpBlockIndices[m[K[_rowBlockIndices.size()];
+      |         [01;35m[K^~~~~~~~~~~~~[m[K
+[ 67%] [32mBuilding CXX object CMakeFiles/orb_slam2_ros_core.dir/orb_slam2/src/Sim3Solver.cc.o[0m
+[ 68%] [32mBuilding CXX object CMakeFiles/orb_slam2_ros_core.dir/orb_slam2/src/Initializer.cc.o[0m
+[ 69%] [32mBuilding CXX object CMakeFiles/orb_slam2_ros_core.dir/orb_slam2/src/pointcloudmapping.cc.o[0m
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/src/pointcloudmapping.cc:[m[K In member function ‘[01m[Kvoid ORB_SLAM2::PointCloudMapping::updatecloud()[m[K’:
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/src/pointcloudmapping.cc:202:31:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<ORB_SLAM2::KeyFrame*>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  202 |                 for (int i=0;[01;35m[Ki<currentvpKFs.size()[m[K;i++)
+      |                              [01;35m[K~^~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/src/pointcloudmapping.cc:204:35:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<ORB_SLAM2::CloudPoint>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  204 |                     for (int j=0;[01;35m[Kj<pointcloud.size()[m[K;j++)
+      |                                  [01;35m[K~^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/src/pointcloudmapping.cc:206:54:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kconst long unsigned int[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  206 |                                 if(pointcloud[j].pcID==currentvpKFs[i]->mnFrameId)
+[ 70%] [32m[1mLinking CXX shared library /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/orb_slam2/lib/liborb_slam2_ros_core.so[0m
+[ 70%] Built target orb_slam2_ros_core
+[ 71%] [34m[1mGenerating C code for ROS interfaces[0m
+running egg_info
+creating orb_slam2_ros.egg-info
+writing orb_slam2_ros.egg-info/PKG-INFO
+writing dependency_links to orb_slam2_ros.egg-info/dependency_links.txt
+writing top-level names to orb_slam2_ros.egg-info/top_level.txt
+writing manifest file 'orb_slam2_ros.egg-info/SOURCES.txt'
+reading manifest file 'orb_slam2_ros.egg-info/SOURCES.txt'
+writing manifest file 'orb_slam2_ros.egg-info/SOURCES.txt'
+[ 71%] Built target ament_cmake_python_build_orb_slam2_ros_egg
+[ 73%] [32mBuilding C object CMakeFiles/orb_slam2_ros__rosidl_generator_c.dir/rosidl_generator_c/orb_slam2_ros/srv/detail/save_map__functions.c.o[0m
+[ 73%] [32mBuilding C object CMakeFiles/orb_slam2_ros__rosidl_generator_c.dir/rosidl_generator_c/orb_slam2_ros/srv/detail/save_cloud__functions.c.o[0m
+[ 74%] [32m[1mLinking C shared library liborb_slam2_ros__rosidl_generator_c.so[0m
+[ 74%] Built target orb_slam2_ros__rosidl_generator_c
+[ 76%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[ 76%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[ 77%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[ 78%] [32mBuilding CXX object CMakeFiles/orb_slam2_ros__rosidl_typesupport_c.dir/rosidl_typesupport_c/orb_slam2_ros/srv/save_cloud__type_support.cpp.o[0m
+[ 79%] [32mBuilding CXX object CMakeFiles/orb_slam2_ros__rosidl_typesupport_c.dir/rosidl_typesupport_c/orb_slam2_ros/srv/save_map__type_support.cpp.o[0m
+[ 80%] [32m[1mLinking CXX shared library liborb_slam2_ros__rosidl_typesupport_c.so[0m
+[ 81%] [32mBuilding C object CMakeFiles/orb_slam2_ros__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/orb_slam2_ros/srv/detail/save_cloud__type_support.c.o[0m
+[ 82%] [32mBuilding C object CMakeFiles/orb_slam2_ros__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/orb_slam2_ros/srv/detail/save_map__type_support.c.o[0m
+[ 84%] [32mBuilding CXX object CMakeFiles/orb_slam2_ros__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/orb_slam2_ros/srv/detail/save_map__type_support_c.cpp.o[0m
+[ 84%] [32mBuilding CXX object CMakeFiles/orb_slam2_ros__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/orb_slam2_ros/srv/detail/save_cloud__type_support_c.cpp.o[0m
+[ 84%] Built target orb_slam2_ros__rosidl_typesupport_c
+[ 85%] [32m[1mLinking C shared library liborb_slam2_ros__rosidl_typesupport_introspection_c.so[0m
+[ 85%] Built target orb_slam2_ros__rosidl_typesupport_introspection_c
+[ 86%] [32m[1mLinking CXX shared library liborb_slam2_ros__rosidl_typesupport_fastrtps_c.so[0m
+[ 86%] Built target orb_slam2_ros__rosidl_typesupport_fastrtps_c
+[ 86%] Built target orb_slam2_ros
+[ 88%] [32mBuilding CXX object CMakeFiles/orb_slam2_ros_rgbd.dir/ros/src/RGBDNode.cc.o[0m
+[ 88%] [32mBuilding CXX object CMakeFiles/orb_slam2_ros_rgbd.dir/ros/src/Node.cc.o[0m
+[ 89%] [34m[1mGenerating Python code for ROS interfaces[0m
+[ 89%] Built target orb_slam2_ros__py
+[ 90%] [32mBuilding C object CMakeFiles/orb_slam2_ros__rosidl_generator_py.dir/rosidl_generator_py/orb_slam2_ros/srv/_save_map_s.c.o[0m
+[ 91%] [32mBuilding C object CMakeFiles/orb_slam2_ros__rosidl_generator_py.dir/rosidl_generator_py/orb_slam2_ros/srv/_save_cloud_s.c.o[0m
+[ 92%] [32m[1mLinking C shared library rosidl_generator_py/orb_slam2_ros/liborb_slam2_ros__rosidl_generator_py.so[0m
+[ 92%] Built target orb_slam2_ros__rosidl_generator_py
+[ 93%] [32mBuilding C object CMakeFiles/orb_slam2_ros__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/orb_slam2_ros/_orb_slam2_ros_s.ep.rosidl_typesupport_c.c.o[0m
+[ 94%] [32mBuilding C object CMakeFiles/orb_slam2_ros__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/orb_slam2_ros/_orb_slam2_ros_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[ 95%] [32mBuilding C object CMakeFiles/orb_slam2_ros__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/orb_slam2_ros/_orb_slam2_ros_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[ 96%] [32m[1mLinking C shared library rosidl_generator_py/orb_slam2_ros/orb_slam2_ros_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so[0m
+[ 97%] [32m[1mLinking C shared library rosidl_generator_py/orb_slam2_ros/orb_slam2_ros_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so[0m
+[ 98%] [32m[1mLinking C shared library rosidl_generator_py/orb_slam2_ros/orb_slam2_ros_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so[0m
+[ 98%] Built target orb_slam2_ros__rosidl_typesupport_fastrtps_c__pyext
+[ 98%] Built target orb_slam2_ros__rosidl_typesupport_c__pyext
+[ 98%] Built target orb_slam2_ros__rosidl_typesupport_introspection_c__pyext
+In file included from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/ros/include/Node.hpp:50[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/ros/src/Node.cc:21[m[K:
+[01m[K/opt/ros/humble/include/tf2_geometry_msgs/tf2_geometry_msgs/tf2_geometry_msgs.h:35:2:[m[K [01;35m[Kwarning: [m[K#warning This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wcpp-Wcpp]8;;[m[K]
+   35 | #[01;35m[Kwarning[m[K This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead
+      |  [01;35m[K^~~~~~~[m[K
+In file included from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/ros/include/Node.hpp:50[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/ros/include/RGBDNode.hpp:43[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/ros/src/RGBDNode.cc:21[m[K:
+[01m[K/opt/ros/humble/include/tf2_geometry_msgs/tf2_geometry_msgs/tf2_geometry_msgs.h:35:2:[m[K [01;35m[Kwarning: [m[K#warning This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wcpp-Wcpp]8;;[m[K]
+   35 | #[01;35m[Kwarning[m[K This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead
+      |  [01;35m[K^~~~~~~[m[K
+In file included from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/ros/include/Node.hpp:24[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/ros/src/Node.cc:21[m[K:
+[01m[K/opt/ros/humble/include/image_transport/image_transport/image_transport.h:32:89:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: Warning: This header is deprecated. Use 'image_transport.hpp' instead[m[K’
+   32 | #pragma message ("Warning: This header is deprecated. Use 'image_transport.hpp' instead"[01;36m[K)[m[K
+      |                                                                                         [01;36m[K^[m[K
+In file included from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/ros/include/RGBDNode.hpp:28[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/orb_slam_2_ros-ros2/ros/src/RGBDNode.cc:21[m[K:
+[01m[K/opt/ros/humble/include/image_transport/image_transport/image_transport.h:32:89:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: Warning: This header is deprecated. Use 'image_transport.hpp' instead[m[K’
+   32 | #pragma message ("Warning: This header is deprecated. Use 'image_transport.hpp' instead"[01;36m[K)[m[K
+      |                                                                                         [01;36m[K^[m[K
+[100%] [32m[1mLinking CXX executable orb_slam2_ros_rgbd[0m
+[100%] Built target orb_slam2_ros_rgbd

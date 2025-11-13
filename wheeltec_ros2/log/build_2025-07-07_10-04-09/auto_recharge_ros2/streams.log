@@ -1,0 +1,37 @@
+[1.923s] Invoking command in '/home/wheeltec/wheeltec_ros2/src/auto_recharge_ros2': PYTHONPATH=/home/wheeltec/wheeltec_ros2/build/auto_recharge_ros2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/auto_recharge_ros2 build --build-base /home/wheeltec/wheeltec_ros2/build/auto_recharge_ros2/build install --record /home/wheeltec/wheeltec_ros2/build/auto_recharge_ros2/install.log --single-version-externally-managed install_data
+[4.057s] running egg_info
+[4.057s] creating ../../build/auto_recharge_ros2/auto_recharge_ros2.egg-info
+[4.058s] writing ../../build/auto_recharge_ros2/auto_recharge_ros2.egg-info/PKG-INFO
+[4.058s] writing dependency_links to ../../build/auto_recharge_ros2/auto_recharge_ros2.egg-info/dependency_links.txt
+[4.059s] writing entry points to ../../build/auto_recharge_ros2/auto_recharge_ros2.egg-info/entry_points.txt
+[4.059s] writing requirements to ../../build/auto_recharge_ros2/auto_recharge_ros2.egg-info/requires.txt
+[4.059s] writing top-level names to ../../build/auto_recharge_ros2/auto_recharge_ros2.egg-info/top_level.txt
+[4.059s] writing manifest file '../../build/auto_recharge_ros2/auto_recharge_ros2.egg-info/SOURCES.txt'
+[4.060s] reading manifest file '../../build/auto_recharge_ros2/auto_recharge_ros2.egg-info/SOURCES.txt'
+[4.060s] writing manifest file '../../build/auto_recharge_ros2/auto_recharge_ros2.egg-info/SOURCES.txt'
+[4.060s] running build
+[4.061s] running build_py
+[4.063s] creating /home/wheeltec/wheeltec_ros2/build/auto_recharge_ros2/build
+[4.063s] creating /home/wheeltec/wheeltec_ros2/build/auto_recharge_ros2/build/lib
+[4.064s] creating /home/wheeltec/wheeltec_ros2/build/auto_recharge_ros2/build/lib/auto_recharge_ros2
+[4.064s] copying auto_recharge_ros2/__init__.py -> /home/wheeltec/wheeltec_ros2/build/auto_recharge_ros2/build/lib/auto_recharge_ros2
+[4.064s] copying auto_recharge_ros2/auto_recharger.py -> /home/wheeltec/wheeltec_ros2/build/auto_recharge_ros2/build/lib/auto_recharge_ros2
+[4.065s] running install
+[4.065s] running install_lib
+[4.066s] creating /home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2/lib/python3.10/site-packages/auto_recharge_ros2
+[4.066s] copying /home/wheeltec/wheeltec_ros2/build/auto_recharge_ros2/build/lib/auto_recharge_ros2/__init__.py -> /home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2/lib/python3.10/site-packages/auto_recharge_ros2
+[4.066s] copying /home/wheeltec/wheeltec_ros2/build/auto_recharge_ros2/build/lib/auto_recharge_ros2/auto_recharger.py -> /home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2/lib/python3.10/site-packages/auto_recharge_ros2
+[4.067s] byte-compiling /home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2/lib/python3.10/site-packages/auto_recharge_ros2/__init__.py to __init__.cpython-310.pyc
+[4.067s] byte-compiling /home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2/lib/python3.10/site-packages/auto_recharge_ros2/auto_recharger.py to auto_recharger.cpython-310.pyc
+[4.068s] running install_data
+[4.068s] creating /home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2/share/ament_index
+[4.068s] creating /home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2/share/ament_index/resource_index
+[4.068s] creating /home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2/share/ament_index/resource_index/packages
+[4.069s] copying resource/auto_recharge_ros2 -> /home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2/share/ament_index/resource_index/packages
+[4.069s] copying package.xml -> /home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2/share/auto_recharge_ros2
+[4.070s] running install_egg_info
+[4.070s] Copying ../../build/auto_recharge_ros2/auto_recharge_ros2.egg-info to /home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2/lib/python3.10/site-packages/auto_recharge_ros2-0.0.0-py3.10.egg-info
+[4.070s] running install_scripts
+[4.075s] Installing auto_recharge script to /home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2/lib/auto_recharge_ros2
+[4.076s] writing list of installed files to '/home/wheeltec/wheeltec_ros2/build/auto_recharge_ros2/install.log'
+[4.076s] Invoked command in '/home/wheeltec/wheeltec_ros2/src/auto_recharge_ros2' returned '0': PYTHONPATH=/home/wheeltec/wheeltec_ros2/build/auto_recharge_ros2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/auto_recharge_ros2 build --build-base /home/wheeltec/wheeltec_ros2/build/auto_recharge_ros2/build install --record /home/wheeltec/wheeltec_ros2/build/auto_recharge_ros2/install.log --single-version-externally-managed install_data

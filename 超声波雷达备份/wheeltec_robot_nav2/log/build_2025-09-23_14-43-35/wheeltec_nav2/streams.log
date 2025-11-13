@@ -1,0 +1,102 @@
+[0.037s] Invoking command in '/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/build/wheeltec_nav2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/wheeltec_dual_rtk_driver:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2 -DCMAKE_INSTALL_PREFIX=/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2
+[0.486s] -- The C compiler identification is GNU 11.4.0
+[0.829s] -- The CXX compiler identification is GNU 11.4.0
+[0.864s] -- Detecting C compiler ABI info
+[1.021s] -- Detecting C compiler ABI info - done
+[1.044s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.054s] -- Detecting C compile features
+[1.057s] -- Detecting C compile features - done
+[1.065s] -- Detecting CXX compiler ABI info
+[1.244s] -- Detecting CXX compiler ABI info - done
+[1.267s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.267s] -- Detecting CXX compile features
+[1.269s] -- Detecting CXX compile features - done
+[1.307s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.820s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[2.306s] -- Found nav2_bringup: 1.1.6 (/home/wheeltec/wheeltec_ros2/install/nav2_bringup/share/nav2_bringup/cmake)
+[2.325s] -- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.669s] -- Added test 'copyright' to check source files copyright and LICENSE
+[2.684s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.684s] -- Configured cppcheck include dirs: 
+[2.684s] -- Configured cppcheck exclude dirs and/or files: 
+[2.698s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[2.698s] -- Configured cpplint exclude dirs and/or files: 
+[2.711s] -- Added test 'flake8' to check Python code syntax and style conventions
+[2.718s] -- Added test 'lint_cmake' to check CMake code style
+[2.723s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[2.737s] -- Added test 'uncrustify' to check C / C++ code style
+[2.737s] -- Configured uncrustify additional arguments: 
+[2.742s] -- Added test 'xmllint' to check XML markup files
+[2.751s] -- Configuring done
+[2.757s] -- Generating done
+[2.761s] -- Build files have been written to: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/build/wheeltec_nav2
+[2.774s] Invoked command in '/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/build/wheeltec_nav2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/wheeltec_dual_rtk_driver:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2 -DCMAKE_INSTALL_PREFIX=/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2
+[2.780s] Invoking command in '/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/build/wheeltec_nav2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/wheeltec_dual_rtk_driver:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --build /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/build/wheeltec_nav2 -- -j6 -l6
+[2.859s] Invoked command in '/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/build/wheeltec_nav2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/wheeltec_dual_rtk_driver:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --build /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/build/wheeltec_nav2 -- -j6 -l6
+[2.884s] Invoking command in '/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/build/wheeltec_nav2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/wheeltec_dual_rtk_driver:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --install /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/build/wheeltec_nav2
+[2.899s] -- Install configuration: ""
+[2.899s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/launch
+[2.899s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/launch/save_map.launch.py
+[2.899s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/launch/bringup_launch.py
+[2.900s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/launch/wheeltec_nav2.launch.py
+[2.900s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/map
+[2.900s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/map/WHEELTEC.yaml
+[2.900s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/map/WHEELTEC.pgm
+[2.901s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/param
+[2.901s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_params
+[2.901s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_params/param_senior_4wd_bs.yaml
+[2.912s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_params/param_senior_akm.yaml
+[2.915s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_params/param_top_mec_dl.yaml
+[2.917s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_params/param_senior_mec_bs.yaml
+[2.920s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_params/param_brushless_senior_diff.yaml
+[2.922s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_params/param_mini_akm.yaml
+[2.925s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_params/param_mini_tank.yaml
+[2.928s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_params/param_senior_diff.yaml
+[2.931s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_params/param_four_wheel_diff_bs.yaml
+[2.933s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_params/wheeltec_mec_mppi_demo.yaml
+[2.935s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_params/param_four_wheel_diff_dl.yaml
+[2.937s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_params/param_flagship_four_wheel_diff_bs.yaml
+[2.940s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_params/param_top_omni.yaml
+[2.942s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_params/param_top_mec_bs.yaml
+[2.945s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_params/param_top_4wd_bs.yaml
+[2.948s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_params/param_mini_diff.yaml
+[2.951s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_params/param_top_mec_EightDrive.yaml
+[2.952s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_params/param_flagship_mec_bs.yaml
+[2.955s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_params/param_senior_4wd_dl.yaml
+[2.957s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_params/param_flagship_mec_dl.yaml
+[2.960s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_params/param_senior_omni.yaml
+[2.962s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_params/param_top_akm_bs.yaml
+[2.965s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_params/param_flagship_four_wheel_diff_dl.yaml
+[2.967s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_params/param_mini_mec.yaml
+[2.968s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_params/wheeltec_diff_mppi_demo.yaml
+[2.969s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_params/param_mini_omni.yaml
+[2.972s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_params/param_senior_mec_EightDrive.yaml
+[2.975s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_params/param_top_akm_dl.yaml
+[2.978s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_params/param_top_4wd_dl.yaml
+[2.980s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_params/param_mini_4wd.yaml
+[2.983s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_params/param_senior_mec_dl.yaml
+[2.985s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_params/param_flagship_4wd_dl.yaml
+[2.988s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_params/param_flagship_4wd_bs.yaml
+[2.990s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_demo_params
+[2.991s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_demo_params/param_mini_4wd_DWB.yaml
+[2.992s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_demo_params/param_mini_mec_DWB.yaml
+[2.994s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_demo_params/param_mini_diff_DWB.yaml
+[2.995s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/param/wheeltec_demo_params/param_mini_akm_RPP.yaml
+[2.998s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/rviz
+[2.998s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/rviz/wheeltec.rviz
+[3.001s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/ament_index/resource_index/package_run_dependencies/wheeltec_nav2
+[3.001s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/ament_index/resource_index/parent_prefix_path/wheeltec_nav2
+[3.002s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/environment/ament_prefix_path.sh
+[3.002s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/environment/ament_prefix_path.dsv
+[3.002s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/environment/path.sh
+[3.002s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/environment/path.dsv
+[3.003s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/local_setup.bash
+[3.003s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/local_setup.sh
+[3.004s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/local_setup.zsh
+[3.004s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/local_setup.dsv
+[3.004s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/package.dsv
+[3.005s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/ament_index/resource_index/packages/wheeltec_nav2
+[3.005s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/cmake/wheeltec_nav2Config.cmake
+[3.006s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/cmake/wheeltec_nav2Config-version.cmake
+[3.006s] -- Installing: /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/install/wheeltec_nav2/share/wheeltec_nav2/package.xml
+[3.013s] Invoked command in '/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/build/wheeltec_nav2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/wheeltec_dual_rtk_driver:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --install /home/wheeltec/wheeltec_ros2/src/wheeltec_robot_nav2/build/wheeltec_nav2

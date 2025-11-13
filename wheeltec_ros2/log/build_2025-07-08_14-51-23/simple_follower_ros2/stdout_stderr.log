@@ -1,0 +1,28 @@
+running egg_info
+writing ../../build/simple_follower_ros2/simple_follower_ros2.egg-info/PKG-INFO
+writing dependency_links to ../../build/simple_follower_ros2/simple_follower_ros2.egg-info/dependency_links.txt
+writing entry points to ../../build/simple_follower_ros2/simple_follower_ros2.egg-info/entry_points.txt
+writing requirements to ../../build/simple_follower_ros2/simple_follower_ros2.egg-info/requires.txt
+writing top-level names to ../../build/simple_follower_ros2/simple_follower_ros2.egg-info/top_level.txt
+reading manifest file '../../build/simple_follower_ros2/simple_follower_ros2.egg-info/SOURCES.txt'
+writing manifest file '../../build/simple_follower_ros2/simple_follower_ros2.egg-info/SOURCES.txt'
+running build
+running build_py
+copying simple_follower_ros2/laserfollower.py -> /home/wheeltec/wheeltec_ros2/build/simple_follower_ros2/build/lib/simple_follower_ros2
+running install
+running install_lib
+copying /home/wheeltec/wheeltec_ros2/build/simple_follower_ros2/build/lib/simple_follower_ros2/laserfollower.py -> /home/wheeltec/wheeltec_ros2/install/simple_follower_ros2/lib/python3.10/site-packages/simple_follower_ros2
+byte-compiling /home/wheeltec/wheeltec_ros2/install/simple_follower_ros2/lib/python3.10/site-packages/simple_follower_ros2/laserfollower.py to laserfollower.cpython-310.pyc
+running install_data
+running install_egg_info
+removing '/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2/lib/python3.10/site-packages/simple_follower_ros2-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/simple_follower_ros2/simple_follower_ros2.egg-info to /home/wheeltec/wheeltec_ros2/install/simple_follower_ros2/lib/python3.10/site-packages/simple_follower_ros2-0.0.0-py3.10.egg-info
+running install_scripts
+Installing adjust_hsv script to /home/wheeltec/wheeltec_ros2/install/simple_follower_ros2/lib/simple_follower_ros2
+Installing arfollower script to /home/wheeltec/wheeltec_ros2/install/simple_follower_ros2/lib/simple_follower_ros2
+Installing laserfollower script to /home/wheeltec/wheeltec_ros2/install/simple_follower_ros2/lib/simple_follower_ros2
+Installing lasertracker script to /home/wheeltec/wheeltec_ros2/install/simple_follower_ros2/lib/simple_follower_ros2
+Installing line_follow script to /home/wheeltec/wheeltec_ros2/install/simple_follower_ros2/lib/simple_follower_ros2
+Installing visualfollow script to /home/wheeltec/wheeltec_ros2/install/simple_follower_ros2/lib/simple_follower_ros2
+Installing visualtracker script to /home/wheeltec/wheeltec_ros2/install/simple_follower_ros2/lib/simple_follower_ros2
+writing list of installed files to '/home/wheeltec/wheeltec_ros2/build/simple_follower_ros2/install.log'

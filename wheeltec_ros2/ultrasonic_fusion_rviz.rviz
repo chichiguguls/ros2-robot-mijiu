@@ -1,0 +1,70 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+  - Class: rviz_common/Views
+    Name: Views
+
+Visualization Manager:
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Grid
+      Enabled: true
+      
+    - Class: rviz_default_plugins/TF
+      Name: TF
+      Enabled: true
+      Show Names: true
+      
+    - Class: rviz_default_plugins/RobotModel
+      Name: RobotModel
+      Enabled: true
+      
+    - Class: rviz_default_plugins/LaserScan
+      Name: 激光雷达 (红色)
+      Topic: /scan
+      Enabled: true
+      Size (m): 0.03
+      Style: Flat Squares
+      Color: 255; 0; 0
+      Alpha: 1.0
+      
+    - Class: rviz_default_plugins/LaserScan
+      Name: 超声波虚拟扫描 (绿色) ⭐
+      Topic: /ultrasonic_scan
+      Enabled: true
+      Size (m): 0.05
+      Style: Flat Squares
+      Color: 0; 255; 0
+      Alpha: 1.0
+      
+    - Class: rviz_default_plugins/Map
+      Name: 局部代价地图
+      Topic: /local_costmap/costmap
+      Enabled: true
+      Alpha: 0.7
+      Color Scheme: costmap
+      
+    - Class: rviz_default_plugins/Path
+      Name: 全局路径
+      Topic: /plan
+      Enabled: true
+      Color: 255; 255; 0
+      
+  Global Options:
+    Fixed Frame: map
+    
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Select
+    - Class: nav2_rviz_plugins/GoalTool
+    
+  Views:
+    Current:
+      Class: rviz_default_plugins/TopDownOrtho
+      Name: TopDownView
+      Scale: 10.0
+
+
+
+

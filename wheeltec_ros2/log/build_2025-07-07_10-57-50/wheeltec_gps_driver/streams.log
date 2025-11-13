@@ -1,0 +1,92 @@
+[0.134s] Invoking command in '/home/wheeltec/wheeltec_ros2/build/wheeltec_gps_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake /home/wheeltec/wheeltec_ros2/src/wheeltec_gps/wheeltec_gps_driver -DCMAKE_INSTALL_PREFIX=/home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver
+[0.466s] -- The C compiler identification is GNU 11.4.0
+[0.572s] -- The CXX compiler identification is GNU 11.4.0
+[0.590s] -- Detecting C compiler ABI info
+[0.741s] -- Detecting C compiler ABI info - done
+[0.744s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.746s] -- Detecting C compile features
+[0.749s] -- Detecting C compile features - done
+[0.757s] -- Detecting CXX compiler ABI info
+[0.928s] -- Detecting CXX compiler ABI info - done
+[0.942s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.944s] -- Detecting CXX compile features
+[0.944s] -- Detecting CXX compile features - done
+[0.991s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.560s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[2.039s] -- Found geometry_msgs: 4.2.4 (/opt/ros/humble/share/geometry_msgs/cmake)
+[2.281s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[2.318s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.368s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.452s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.538s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.677s] -- Found nav2_msgs: 1.1.6 (/home/wheeltec/wheeltec_ros2/install/nav2_msgs/share/nav2_msgs/cmake)
+[2.918s] -- Found rclcpp: 16.0.11 (/opt/ros/humble/share/rclcpp/cmake)
+[3.147s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[3.177s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[3.585s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[3.666s] -- Found FastRTPS: /opt/ros/humble/include  
+[3.823s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[3.888s] -- Looking for pthread.h
+[4.107s] -- Looking for pthread.h - found
+[4.107s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[4.270s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[4.272s] -- Found Threads: TRUE  
+[4.416s] -- Found rclpy: 3.3.15 (/opt/ros/humble/share/rclpy/cmake)
+[4.433s] -- Found sensor_msgs: 4.2.4 (/opt/ros/humble/share/sensor_msgs/cmake)
+[4.488s] -- Found tf2_geometry_msgs: 0.25.11 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+[4.577s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[4.582s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[4.582s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[4.937s] -- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[5.301s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[5.302s] -- Configured cppcheck include dirs: /home/wheeltec/wheeltec_ros2/src/wheeltec_gps/wheeltec_gps_driver/include
+[5.302s] -- Configured cppcheck exclude dirs and/or files: 
+[5.307s] -- Added test 'flake8' to check Python code syntax and style conventions
+[5.312s] -- Added test 'lint_cmake' to check CMake code style
+[5.317s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[5.323s] -- Added test 'uncrustify' to check C / C++ code style
+[5.324s] -- Configured uncrustify additional arguments: 
+[5.329s] -- Added test 'xmllint' to check XML markup files
+[5.339s] -- Configuring done
+[5.375s] -- Generating done
+[5.386s] -- Build files have been written to: /home/wheeltec/wheeltec_ros2/build/wheeltec_gps_driver
+[5.419s] Invoked command in '/home/wheeltec/wheeltec_ros2/build/wheeltec_gps_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake /home/wheeltec/wheeltec_ros2/src/wheeltec_gps/wheeltec_gps_driver -DCMAKE_INSTALL_PREFIX=/home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver
+[5.423s] Invoking command in '/home/wheeltec/wheeltec_ros2/build/wheeltec_gps_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --build /home/wheeltec/wheeltec_ros2/build/wheeltec_gps_driver -- -j6 -l6
+[5.522s] [ 50%] [32mBuilding CXX object CMakeFiles/gps_path.dir/src/gps_path.cpp.o[0m
+[31.087s] [100%] [32m[1mLinking CXX executable gps_path[0m
+[32.254s] [100%] Built target gps_path
+[32.342s] Invoked command in '/home/wheeltec/wheeltec_ros2/build/wheeltec_gps_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --build /home/wheeltec/wheeltec_ros2/build/wheeltec_gps_driver -- -j6 -l6
+[32.371s] Invoking command in '/home/wheeltec/wheeltec_ros2/build/wheeltec_gps_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --install /home/wheeltec/wheeltec_ros2/build/wheeltec_gps_driver
+[32.389s] -- Install configuration: ""
+[32.391s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver/lib/wheeltec_gps_driver/gps_path
+[32.403s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver/lib/wheeltec_gps_driver/gps_path" to ""
+[32.404s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver/share/wheeltec_gps_driver/launch
+[32.404s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver/share/wheeltec_gps_driver/launch/unicore_gps_path_dualrtk.launch.py
+[32.405s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver/share/wheeltec_gps_driver/launch/nmea_gps_path.launch.py
+[32.405s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver/share/wheeltec_gps_driver/launch/wheeltec_ublox_driver.launch.py
+[32.405s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver/share/wheeltec_gps_driver/launch/wheeltec_nmea_driver.launch.py
+[32.406s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver/share/wheeltec_gps_driver/launch/ublox_gps_path.launch.py
+[32.406s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver/share/wheeltec_gps_driver/launch/wheeltec_dual_rtk_driver_unicore.launch.py
+[32.406s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver/share/wheeltec_gps_driver/launch/wheeltec_dual_rtk_driver_nmea.launch.py
+[32.407s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver/share/wheeltec_gps_driver/launch/nmea_gps_path_dualrtk.launch.py
+[32.407s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver/share/wheeltec_gps_driver/config
+[32.407s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver/share/wheeltec_gps_driver/config/ublox_serial_driver.yaml
+[32.408s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver/share/wheeltec_gps_driver/config/path.rviz
+[32.408s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver/share/wheeltec_gps_driver/config/wheeltec_dual_rtk_nmea_serial_driver.yaml
+[32.408s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver/share/wheeltec_gps_driver/config/nmea_serial_driver.yaml
+[32.410s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver/share/ament_index/resource_index/package_run_dependencies/wheeltec_gps_driver
+[32.410s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver/share/ament_index/resource_index/parent_prefix_path/wheeltec_gps_driver
+[32.413s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver/share/wheeltec_gps_driver/environment/ament_prefix_path.sh
+[32.413s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver/share/wheeltec_gps_driver/environment/ament_prefix_path.dsv
+[32.414s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver/share/wheeltec_gps_driver/environment/path.sh
+[32.414s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver/share/wheeltec_gps_driver/environment/path.dsv
+[32.414s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver/share/wheeltec_gps_driver/local_setup.bash
+[32.415s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver/share/wheeltec_gps_driver/local_setup.sh
+[32.415s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver/share/wheeltec_gps_driver/local_setup.zsh
+[32.416s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver/share/wheeltec_gps_driver/local_setup.dsv
+[32.416s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver/share/wheeltec_gps_driver/package.dsv
+[32.417s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver/share/ament_index/resource_index/packages/wheeltec_gps_driver
+[32.417s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver/share/wheeltec_gps_driver/cmake/wheeltec_gps_driverConfig.cmake
+[32.417s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver/share/wheeltec_gps_driver/cmake/wheeltec_gps_driverConfig-version.cmake
+[32.418s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver/share/wheeltec_gps_driver/package.xml
+[32.430s] Invoked command in '/home/wheeltec/wheeltec_ros2/build/wheeltec_gps_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --install /home/wheeltec/wheeltec_ros2/build/wheeltec_gps_driver

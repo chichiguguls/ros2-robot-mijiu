@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebSocket导航测试</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+        
+        .content {
+            padding: 30px;
+        }
+        
+        .section {
+            margin-bottom: 30px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+        }
+        
+        .section h3 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+        
+        .form-group {
+            margin-bottom: 15px;
+        }
+        
+        label {
+            display: inline-block;
+            width: 120px;
+            font-weight: 600;
+            color: #333;
+        }
+        
+        input[type="text"],
+        input[type="number"] {
+            padding: 8px 12px;
+            border: 2px solid #e0e0e0;
+            border-radius: 5px;
+            font-size: 14px;
+            width: 200px;
+            transition: border-color 0.3s;
+        }
+        
+        input[type="text"]:focus,
+        input[type="number"]:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+        
+        button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            margin-right: 10px;
+            margin-bottom: 10px;
+        }
+        
+        .btn-primary {
+            background: #667eea;
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            background: #5568d3;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+        
+        .btn-success {
+            background: #28a745;
+            color: white;
+        }
+        
+        .btn-success:hover {
+            background: #218838;
+        }
+        
+        .btn-danger {
+            background: #dc3545;
+            color: white;
+        }
+        
+        .btn-danger:hover {
+            background: #c82333;
+        }
+        
+        .btn-info {
+            background: #17a2b8;
+            color: white;
+        }
+        
+        .btn-info:hover {
+            background: #138496;
+        }
+        
+        .btn-secondary {
+            background: #6c757d;
+            color: white;
+        }
+        
+        .btn-secondary:hover {
+            background: #5a6268;
+        }
+        
+        .status {
+            padding: 10px 15px;
+            border-radius: 5px;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+        
+        .status.connected {
+            background: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+        
+        .status.disconnected {
+            background: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+        
+        #log {
+            width: 100%;
+            height: 300px;
+            padding: 15px;
+            border: 2px solid #e0e0e0;
+            border-radius: 5px;
+            font-family: 'Courier New', monospace;
+            font-size: 13px;
+            background: #1e1e1e;
+            color: #d4d4d4;
+            resize: vertical;
+        }
+        
+        .waypoint-list {
+            margin-top: 10px;
+        }
+        
+        .waypoint-item {
+            background: white;
+            padding: 10px;
+            margin-bottom: 5px;
+            border-radius: 5px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .waypoint-item button {
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🤖 WebSocket导航测试</h1>
+            <p>ROS2机器人远程导航控制台</p>
+        </div>
+        
+        <div class="content">
+            <!-- 连接状态 -->
+            <div id="connectionStatus" class="status disconnected">
+                ❌ 未连接
+            </div>
+            
+            <!-- 连接配置 -->
+            <div class="section">
+                <h3>🔗 连接配置</h3>
+                <div class="form-group">
+                    <label>机器人ID:</label>
+                    <input type="text" id="robotId" value="robot_001">
+                </div>
+                <div class="form-group">
+                    <label>服务器:</label>
+                    <input type="text" id="server" value="ws://websocket.lovelyrobot.cn:8874" style="width: 350px;">
+                </div>
+                <button class="btn-success" onclick="connect()">连接</button>
+                <button class="btn-danger" onclick="disconnect()">断开</button>
+            </div>
+            
+            <!-- 单点导航 -->
+            <div class="section">
+                <h3>📍 单点导航</h3>
+                <div class="form-group">
+                    <label>X 坐标 (m):</label>
+                    <input type="number" id="x" value="1.0" step="0.1">
+                </div>
+                <div class="form-group">
+                    <label>Y 坐标 (m):</label>
+                    <input type="number" id="y" value="2.0" step="0.1">
+                </div>
+                <button class="btn-primary" onclick="sendNavigate()">发送导航命令</button>
+            </div>
+            
+            <!-- 多点导航 -->
+            <div class="section">
+                <h3>🗺️ 多点导航</h3>
+                <div class="form-group">
+                    <label>X 坐标 (m):</label>
+                    <input type="number" id="waypointX" value="1.0" step="0.1">
+                </div>
+                <div class="form-group">
+                    <label>Y 坐标 (m):</label>
+                    <input type="number" id="waypointY" value="2.0" step="0.1">
+                </div>
+                <button class="btn-info" onclick="addWaypoint()">添加到列表</button>
+                <button class="btn-primary" onclick="sendMultiNavigate()">发送多点导航</button>
+                <button class="btn-secondary" onclick="clearWaypoints()">清空列表</button>
+                
+                <div class="waypoint-list" id="waypointList"></div>
+            </div>
+            
+            <!-- 控制命令 -->
+            <div class="section">
+                <h3>🎮 控制命令</h3>
+                <button class="btn-danger" onclick="cancelNav()">取消导航</button>
+                <button class="btn-info" onclick="queryStatus()">查询状态</button>
+            </div>
+            
+            <!-- 日志 -->
+            <div class="section">
+                <h3>📋 通信日志</h3>
+                <textarea id="log" readonly></textarea>
+                <br><br>
+                <button class="btn-secondary" onclick="clearLog()">清空日志</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let ws = null;
+        let waypoints = [];
+        
+        function log(message, type = 'info') {
+            const logArea = document.getElementById('log');
+            const timestamp = new Date().toLocaleTimeString();
+            const prefix = type === 'send' ? '📤' : type === 'receive' ? '📨' : type === 'error' ? '❌' : 'ℹ️';
+            logArea.value += `[${timestamp}] ${prefix} ${message}\n`;
+            logArea.scrollTop = logArea.scrollHeight;
+        }
+        
+        function updateConnectionStatus(connected) {
+            const statusDiv = document.getElementById('connectionStatus');
+            if (connected) {
+                statusDiv.className = 'status connected';
+                statusDiv.textContent = '✅ 已连接';
+            } else {
+                statusDiv.className = 'status disconnected';
+                statusDiv.textContent = '❌ 未连接';
+            }
+        }
+        
+        function connect() {
+            const robotId = document.getElementById('robotId').value;
+            const server = document.getElementById('server').value;
+            const url = `${server}/websocket/${robotId}`;
+            
+            log(`正在连接到 ${url}...`);
+            
+            try {
+                ws = new WebSocket(url);
+                
+                ws.onopen = () => {
+                    log('WebSocket连接成功！', 'info');
+                    updateConnectionStatus(true);
+                };
+                
+                ws.onmessage = (event) => {
+                    log(event.data, 'receive');
+                };
+                
+                ws.onerror = (error) => {
+                    log('WebSocket错误: ' + error, 'error');
+                };
+                
+                ws.onclose = () => {
+                    log('WebSocket连接已关闭', 'info');
+                    updateConnectionStatus(false);
+                };
+            } catch (error) {
+                log('连接失败: ' + error, 'error');
+            }
+        }
+        
+        function disconnect() {
+            if (ws) {
+                ws.close();
+                ws = null;
+                log('已断开连接', 'info');
+            }
+        }
+        
+        function sendNavigate() {
+            if (!ws || ws.readyState !== WebSocket.OPEN) {
+                alert('请先连接WebSocket！');
+                return;
+            }
+            
+            const x = parseFloat(document.getElementById('x').value);
+            const y = parseFloat(document.getElementById('y').value);
+            
+            const cmd = {
+                type: 'navigate',
+                x: x,
+                y: y,
+                qw: 1.0
+            };
+            
+            ws.send(JSON.stringify(cmd));
+            log(JSON.stringify(cmd, null, 2), 'send');
+        }
+        
+        function addWaypoint() {
+            const x = parseFloat(document.getElementById('waypointX').value);
+            const y = parseFloat(document.getElementById('waypointY').value);
+            
+            waypoints.push({x: x, y: y, qw: 1.0});
+            updateWaypointList();
+            log(`添加导航点: (${x}, ${y})`);
+        }
+        
+        function removeWaypoint(index) {
+            waypoints.splice(index, 1);
+            updateWaypointList();
+            log(`删除导航点 #${index + 1}`);
+        }
+        
+        function clearWaypoints() {
+            waypoints = [];
+            updateWaypointList();
+            log('清空导航点列表');
+        }
+        
+        function updateWaypointList() {
+            const listDiv = document.getElementById('waypointList');
+            listDiv.innerHTML = '';
+            
+            waypoints.forEach((wp, index) => {
+                const item = document.createElement('div');
+                item.className = 'waypoint-item';
+                item.innerHTML = `
+                    <span>点 ${index + 1}: (${wp.x}, ${wp.y})</span>
+                    <button class="btn-danger" onclick="removeWaypoint(${index})">删除</button>
+                `;
+                listDiv.appendChild(item);
+            });
+        }
+        
+        function sendMultiNavigate() {
+            if (!ws || ws.readyState !== WebSocket.OPEN) {
+                alert('请先连接WebSocket！');
+                return;
+            }
+            
+            if (waypoints.length === 0) {
+                alert('请先添加导航点！');
+                return;
+            }
+            
+            const cmd = {
+                type: 'navigate',
+                waypoints: waypoints
+            };
+            
+            ws.send(JSON.stringify(cmd));
+            log(JSON.stringify(cmd, null, 2), 'send');
+        }
+        
+        function cancelNav() {
+            if (!ws || ws.readyState !== WebSocket.OPEN) {
+                alert('请先连接WebSocket！');
+                return;
+            }
+            
+            const cmd = {type: 'cancel'};
+            ws.send(JSON.stringify(cmd));
+            log(JSON.stringify(cmd), 'send');
+        }
+        
+        function queryStatus() {
+            if (!ws || ws.readyState !== WebSocket.OPEN) {
+                alert('请先连接WebSocket！');
+                return;
+            }
+            
+            const cmd = {type: 'status'};
+            ws.send(JSON.stringify(cmd));
+            log(JSON.stringify(cmd), 'send');
+        }
+        
+        function clearLog() {
+            document.getElementById('log').value = '';
+        }
+        
+        // 页面加载完成后的初始化
+        window.onload = () => {
+            log('WebSocket导航测试客户端已就绪');
+            log('请先配置机器人ID，然后点击"连接"按钮');
+        };
+        
+        // 页面关闭时断开连接
+        window.onbeforeunload = () => {
+            if (ws) {
+                ws.close();
+            }
+        };
+    </script>
+</body>
+</html>
+

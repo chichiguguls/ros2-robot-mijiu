@@ -1,0 +1,55 @@
+[  6%] [32mBuilding CXX object CMakeFiles/conversions.dir/src/conversions.cpp.o[0m
+[ 12%] [32m[1mLinking CXX shared library libconversions.so[0m
+[ 12%] Built target conversions
+[35m[1mConsolidate compiler generated dependencies of target gtest_main[0m
+[35m[1mConsolidate compiler generated dependencies of target gtest[0m
+[ 25%] Built target gtest_main
+[ 37%] Built target gtest
+[35m[1mConsolidate compiler generated dependencies of target path_ops[0m
+[ 43%] [32mBuilding CXX object CMakeFiles/tf_help.dir/src/tf_help.cpp.o[0m
+[ 56%] Built target path_ops
+[ 62%] [32mBuilding CXX object test/CMakeFiles/2d_utils_tests.dir/2d_utils_test.cpp.o[0m
+[ 68%] [32m[1mLinking CXX shared library libtf_help.so[0m
+[ 68%] Built target tf_help
+[ 81%] [32mBuilding CXX object test/CMakeFiles/tf_help_tests.dir/tf_help_test.cpp.o[0m
+[ 81%] [32mBuilding CXX object test/CMakeFiles/path_ops_tests.dir/path_ops_test.cpp.o[0m
+[ 87%] [32m[1mLinking CXX executable 2d_utils_tests[0m
+[ 87%] Built target 2d_utils_tests
+[ 93%] [32m[1mLinking CXX executable path_ops_tests[0m
+[ 93%] Built target path_ops_tests
+[100%] [32m[1mLinking CXX executable tf_help_tests[0m
+[100%] Built target tf_help_tests
+-- Install configuration: "Release"
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav_2d_utils/lib/libconversions.so
+-- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav_2d_utils/lib/libconversions.so" to ""
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav_2d_utils/lib/libpath_ops.so
+-- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav_2d_utils/lib/libpath_ops.so" to ""
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav_2d_utils/lib/libtf_help.so
+-- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav_2d_utils/lib/libtf_help.so" to ""
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav_2d_utils/include/
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav_2d_utils/include//nav_2d_utils
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav_2d_utils/include//nav_2d_utils/odom_subscriber.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav_2d_utils/include//nav_2d_utils/tf_help.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav_2d_utils/include//nav_2d_utils/conversions.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav_2d_utils/include//nav_2d_utils/parameters.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav_2d_utils/include//nav_2d_utils/path_ops.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav_2d_utils/share/nav_2d_utils/environment/library_path.sh
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav_2d_utils/share/nav_2d_utils/environment/library_path.dsv
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav_2d_utils/share/ament_index/resource_index/package_run_dependencies/nav_2d_utils
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav_2d_utils/share/ament_index/resource_index/parent_prefix_path/nav_2d_utils
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav_2d_utils/share/nav_2d_utils/environment/ament_prefix_path.sh
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav_2d_utils/share/nav_2d_utils/environment/ament_prefix_path.dsv
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav_2d_utils/share/nav_2d_utils/environment/path.sh
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav_2d_utils/share/nav_2d_utils/environment/path.dsv
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav_2d_utils/share/nav_2d_utils/local_setup.bash
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav_2d_utils/share/nav_2d_utils/local_setup.sh
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav_2d_utils/share/nav_2d_utils/local_setup.zsh
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav_2d_utils/share/nav_2d_utils/local_setup.dsv
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav_2d_utils/share/nav_2d_utils/package.dsv
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav_2d_utils/share/ament_index/resource_index/packages/nav_2d_utils
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav_2d_utils/share/nav_2d_utils/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav_2d_utils/share/nav_2d_utils/cmake/ament_cmake_export_libraries-extras.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav_2d_utils/share/nav_2d_utils/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav_2d_utils/share/nav_2d_utils/cmake/nav_2d_utilsConfig.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav_2d_utils/share/nav_2d_utils/cmake/nav_2d_utilsConfig-version.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav_2d_utils/share/nav_2d_utils/package.xml

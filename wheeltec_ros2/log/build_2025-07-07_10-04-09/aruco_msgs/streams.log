@@ -1,0 +1,261 @@
+[0.041s] Invoking command in '/home/wheeltec/wheeltec_ros2/build/aruco_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake /home/wheeltec/wheeltec_ros2/src/aruco_ros-humble-devel/aruco_msgs -DCMAKE_INSTALL_PREFIX=/home/wheeltec/wheeltec_ros2/install/aruco_msgs
+[20.769s] -- The C compiler identification is GNU 11.4.0
+[20.771s] -- The CXX compiler identification is GNU 11.4.0
+[20.771s] -- Detecting C compiler ABI info
+[20.772s] -- Detecting C compiler ABI info - done
+[20.772s] -- Check for working C compiler: /usr/bin/cc - skipped
+[20.772s] -- Detecting C compile features
+[20.772s] -- Detecting C compile features - done
+[20.772s] -- Detecting CXX compiler ABI info
+[20.772s] -- Detecting CXX compiler ABI info - done
+[20.772s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[20.772s] -- Detecting CXX compile features
+[20.773s] -- Detecting CXX compile features - done
+[20.773s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[20.773s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[20.773s] -- Found std_msgs: 4.2.4 (/opt/ros/humble/share/std_msgs/cmake)
+[20.773s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[20.773s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[20.773s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[20.773s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[20.773s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[20.774s] -- Found geometry_msgs: 4.2.4 (/opt/ros/humble/share/geometry_msgs/cmake)
+[20.774s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[20.774s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[20.774s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[20.774s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[20.774s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[20.774s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[20.774s] -- Found PythonLibs: /usr/lib/aarch64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[20.775s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[20.775s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[20.775s] -- Using PYTHON_LIBRARIES: /usr/lib/aarch64-linux-gnu/libpython3.10.so
+[20.775s] -- Found PythonExtra: .so  
+[20.775s] -- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[20.775s] -- Added test 'copyright' to check source files copyright and LICENSE
+[20.775s] -- Added test 'lint_cmake' to check CMake code style
+[20.775s] -- Added test 'xmllint' to check XML markup files
+[20.776s] -- Configuring done
+[20.776s] -- Generating done
+[20.776s] -- Build files have been written to: /home/wheeltec/wheeltec_ros2/build/aruco_msgs
+[20.782s] Invoked command in '/home/wheeltec/wheeltec_ros2/build/aruco_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake /home/wheeltec/wheeltec_ros2/src/aruco_ros-humble-devel/aruco_msgs -DCMAKE_INSTALL_PREFIX=/home/wheeltec/wheeltec_ros2/install/aruco_msgs
+[20.783s] Invoking command in '/home/wheeltec/wheeltec_ros2/build/aruco_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --build /home/wheeltec/wheeltec_ros2/build/aruco_msgs -- -j6 -l6
+[20.906s] [  2%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[21.767s] [  2%] Built target aruco_msgs__cpp
+[21.819s] [  2%] Built target ament_cmake_python_copy_aruco_msgs
+[21.852s] [  5%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[22.611s] [  7%] [32mBuilding CXX object CMakeFiles/aruco_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/aruco_msgs/msg/detail/marker__type_support.cpp.o[0m
+[23.634s] [ 10%] [32mBuilding CXX object CMakeFiles/aruco_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/aruco_msgs/msg/detail/marker_array__type_support.cpp.o[0m
+[24.601s] [ 12%] [32m[1mLinking CXX shared library libaruco_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[24.792s] [ 12%] Built target aruco_msgs__rosidl_typesupport_introspection_cpp
+[25.434s] running egg_info
+[25.437s] creating aruco_msgs.egg-info
+[25.438s] writing aruco_msgs.egg-info/PKG-INFO
+[25.439s] writing dependency_links to aruco_msgs.egg-info/dependency_links.txt
+[25.440s] writing top-level names to aruco_msgs.egg-info/top_level.txt
+[25.445s] writing manifest file 'aruco_msgs.egg-info/SOURCES.txt'
+[25.451s] reading manifest file 'aruco_msgs.egg-info/SOURCES.txt'
+[25.453s] writing manifest file 'aruco_msgs.egg-info/SOURCES.txt'
+[25.544s] [ 12%] Built target ament_cmake_python_build_aruco_msgs_egg
+[25.565s] [ 15%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[26.233s] [ 17%] [32mBuilding CXX object CMakeFiles/aruco_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/aruco_msgs/msg/detail/dds_fastrtps/marker__type_support.cpp.o[0m
+[27.136s] [ 20%] [32mBuilding CXX object CMakeFiles/aruco_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/aruco_msgs/msg/detail/dds_fastrtps/marker_array__type_support.cpp.o[0m
+[28.189s] [ 23%] [32m[1mLinking CXX shared library libaruco_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[28.365s] [ 23%] Built target aruco_msgs__rosidl_typesupport_fastrtps_cpp
+[28.387s] [ 25%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[28.936s] [ 28%] [32mBuilding CXX object CMakeFiles/aruco_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/aruco_msgs/msg/marker__type_support.cpp.o[0m
+[29.560s] [ 30%] [32mBuilding CXX object CMakeFiles/aruco_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/aruco_msgs/msg/marker_array__type_support.cpp.o[0m
+[30.209s] [ 33%] [32m[1mLinking CXX shared library libaruco_msgs__rosidl_typesupport_cpp.so[0m
+[30.302s] [ 33%] Built target aruco_msgs__rosidl_typesupport_cpp
+[30.326s] [ 35%] [34m[1mGenerating C code for ROS interfaces[0m
+[31.106s] [ 38%] [32mBuilding C object CMakeFiles/aruco_msgs__rosidl_generator_c.dir/rosidl_generator_c/aruco_msgs/msg/detail/marker__functions.c.o[0m
+[31.247s] [ 41%] [32mBuilding C object CMakeFiles/aruco_msgs__rosidl_generator_c.dir/rosidl_generator_c/aruco_msgs/msg/detail/marker_array__functions.c.o[0m
+[31.351s] [ 43%] [32m[1mLinking C shared library libaruco_msgs__rosidl_generator_c.so[0m
+[31.427s] [ 43%] Built target aruco_msgs__rosidl_generator_c
+[31.446s] [ 46%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[32.076s] [ 48%] [32mBuilding CXX object CMakeFiles/aruco_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/aruco_msgs/msg/detail/marker__type_support_c.cpp.o[0m
+[32.877s] [ 51%] [32mBuilding CXX object CMakeFiles/aruco_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/aruco_msgs/msg/detail/marker_array__type_support_c.cpp.o[0m
+[33.646s] [ 53%] [32m[1mLinking CXX shared library libaruco_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[33.808s] [ 53%] Built target aruco_msgs__rosidl_typesupport_fastrtps_c
+[33.826s] [ 56%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[34.338s] [ 58%] [32mBuilding CXX object CMakeFiles/aruco_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/aruco_msgs/msg/marker__type_support.cpp.o[0m
+[34.425s] [ 61%] [32mBuilding CXX object CMakeFiles/aruco_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/aruco_msgs/msg/marker_array__type_support.cpp.o[0m
+[34.499s] [ 64%] [32m[1mLinking CXX shared library libaruco_msgs__rosidl_typesupport_c.so[0m
+[34.575s] [ 64%] Built target aruco_msgs__rosidl_typesupport_c
+[34.595s] [ 66%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[35.238s] [ 69%] [32mBuilding C object CMakeFiles/aruco_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/aruco_msgs/msg/detail/marker__type_support.c.o[0m
+[35.323s] [ 71%] [32mBuilding C object CMakeFiles/aruco_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/aruco_msgs/msg/detail/marker_array__type_support.c.o[0m
+[35.405s] [ 74%] [32m[1mLinking C shared library libaruco_msgs__rosidl_typesupport_introspection_c.so[0m
+[35.499s] [ 74%] Built target aruco_msgs__rosidl_typesupport_introspection_c
+[35.535s] [ 74%] Built target aruco_msgs
+[35.573s] [ 76%] [34m[1mGenerating Python code for ROS interfaces[0m
+[36.490s] [ 76%] Built target aruco_msgs__py
+[36.526s] [ 79%] [32mBuilding C object CMakeFiles/aruco_msgs__rosidl_generator_py.dir/rosidl_generator_py/aruco_msgs/msg/_marker_s.c.o[0m
+[36.743s] [ 82%] [32mBuilding C object CMakeFiles/aruco_msgs__rosidl_generator_py.dir/rosidl_generator_py/aruco_msgs/msg/_marker_array_s.c.o[0m
+[37.011s] [ 84%] [32m[1mLinking C shared library rosidl_generator_py/aruco_msgs/libaruco_msgs__rosidl_generator_py.so[0m
+[37.087s] [ 84%] Built target aruco_msgs__rosidl_generator_py
+[37.126s] [ 87%] [32mBuilding C object CMakeFiles/aruco_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/aruco_msgs/_aruco_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[37.342s] [ 89%] [32m[1mLinking C shared library rosidl_generator_py/aruco_msgs/aruco_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so[0m
+[37.421s] [ 89%] Built target aruco_msgs__rosidl_typesupport_fastrtps_c__pyext
+[37.459s] [ 92%] [32mBuilding C object CMakeFiles/aruco_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/aruco_msgs/_aruco_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[37.696s] [ 94%] [32m[1mLinking C shared library rosidl_generator_py/aruco_msgs/aruco_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so[0m
+[37.780s] [ 94%] Built target aruco_msgs__rosidl_typesupport_c__pyext
+[37.817s] [ 97%] [32mBuilding C object CMakeFiles/aruco_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/aruco_msgs/_aruco_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[38.064s] [100%] [32m[1mLinking C shared library rosidl_generator_py/aruco_msgs/aruco_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so[0m
+[38.147s] [100%] Built target aruco_msgs__rosidl_typesupport_introspection_c__pyext
+[38.228s] Invoked command in '/home/wheeltec/wheeltec_ros2/build/aruco_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --build /home/wheeltec/wheeltec_ros2/build/aruco_msgs -- -j6 -l6
+[38.229s] Invoking command in '/home/wheeltec/wheeltec_ros2/build/aruco_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --install /home/wheeltec/wheeltec_ros2/build/aruco_msgs
+[38.243s] -- Install configuration: ""
+[38.244s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/ament_index/resource_index/rosidl_interfaces/aruco_msgs
+[38.246s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs
+[38.246s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg
+[38.246s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/marker.h
+[38.247s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/rosidl_generator_c__visibility_control.h
+[38.247s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail
+[38.248s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker_array__type_support.h
+[38.249s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker_array__functions.c
+[38.249s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker__functions.h
+[38.250s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker_array__struct.h
+[38.251s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker__type_support.h
+[38.251s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker_array__functions.h
+[38.252s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker__struct.h
+[38.253s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker__functions.c
+[38.253s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/marker_array.h
+[38.254s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/environment/library_path.sh
+[38.255s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/environment/library_path.dsv
+[38.256s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/lib/libaruco_msgs__rosidl_generator_c.so
+[38.257s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/aruco_msgs/lib/libaruco_msgs__rosidl_generator_c.so" to ""
+[38.258s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs
+[38.258s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg
+[38.258s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[38.259s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail
+[38.260s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker_array__rosidl_typesupport_fastrtps_c.h
+[38.260s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker__rosidl_typesupport_fastrtps_c.h
+[38.261s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/lib/libaruco_msgs__rosidl_typesupport_fastrtps_c.so
+[38.262s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/aruco_msgs/lib/libaruco_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[38.263s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs
+[38.263s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg
+[38.264s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/marker.hpp
+[38.264s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail
+[38.265s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker_array__type_support.hpp
+[38.266s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker__traits.hpp
+[38.266s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker_array__struct.hpp
+[38.267s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker_array__builder.hpp
+[38.268s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker__type_support.hpp
+[38.268s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker__struct.hpp
+[38.269s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker_array__traits.hpp
+[38.270s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker__builder.hpp
+[38.271s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/marker_array.hpp
+[38.271s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[38.272s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs
+[38.273s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg
+[38.273s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[38.274s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail
+[38.274s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker__rosidl_typesupport_fastrtps_cpp.hpp
+[38.275s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/dds_fastrtps
+[38.275s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker_array__rosidl_typesupport_fastrtps_cpp.hpp
+[38.276s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/lib/libaruco_msgs__rosidl_typesupport_fastrtps_cpp.so
+[38.278s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/aruco_msgs/lib/libaruco_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[38.279s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs
+[38.279s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg
+[38.280s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail
+[38.280s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker__rosidl_typesupport_introspection_c.h
+[38.281s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker_array__rosidl_typesupport_introspection_c.h
+[38.282s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker__type_support.c
+[38.282s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker_array__type_support.c
+[38.283s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[38.284s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/lib/libaruco_msgs__rosidl_typesupport_introspection_c.so
+[38.285s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/aruco_msgs/lib/libaruco_msgs__rosidl_typesupport_introspection_c.so" to ""
+[38.285s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/lib/libaruco_msgs__rosidl_typesupport_c.so
+[38.286s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/aruco_msgs/lib/libaruco_msgs__rosidl_typesupport_c.so" to ""
+[38.287s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs
+[38.287s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg
+[38.288s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail
+[38.288s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker__type_support.cpp
+[38.291s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker__rosidl_typesupport_introspection_cpp.hpp
+[38.291s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker_array__rosidl_typesupport_introspection_cpp.hpp
+[38.292s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/include/aruco_msgs/aruco_msgs/msg/detail/marker_array__type_support.cpp
+[38.293s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/lib/libaruco_msgs__rosidl_typesupport_introspection_cpp.so
+[38.294s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/aruco_msgs/lib/libaruco_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[38.295s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/lib/libaruco_msgs__rosidl_typesupport_cpp.so
+[38.296s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/aruco_msgs/lib/libaruco_msgs__rosidl_typesupport_cpp.so" to ""
+[38.296s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/environment/pythonpath.sh
+[38.297s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/environment/pythonpath.dsv
+[38.298s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs-5.0.5-py3.10.egg-info
+[38.299s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs-5.0.5-py3.10.egg-info/PKG-INFO
+[38.299s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs-5.0.5-py3.10.egg-info/dependency_links.txt
+[38.300s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs-5.0.5-py3.10.egg-info/SOURCES.txt
+[38.301s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs-5.0.5-py3.10.egg-info/top_level.txt
+[38.302s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs
+[38.302s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/msg
+[38.303s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/msg/_marker_array_s.c
+[38.303s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/msg/_marker_array.py
+[38.304s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/msg/_marker_s.c
+[38.305s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/msg/__init__.py
+[38.307s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/msg/_marker.py
+[38.308s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/_aruco_msgs_s.ep.rosidl_typesupport_c.c
+[38.315s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/__init__.py
+[38.318s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/_aruco_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[38.325s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/_aruco_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[38.326s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/libaruco_msgs__rosidl_generator_py.so
+[38.326s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/aruco_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so
+[38.326s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/aruco_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so
+[38.326s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/aruco_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so
+[38.438s] Listing '/home/wheeltec/wheeltec_ros2/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs'...
+[38.438s] Compiling '/home/wheeltec/wheeltec_ros2/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/__init__.py'...
+[38.438s] Listing '/home/wheeltec/wheeltec_ros2/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/msg'...
+[38.438s] Compiling '/home/wheeltec/wheeltec_ros2/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/msg/__init__.py'...
+[38.439s] Compiling '/home/wheeltec/wheeltec_ros2/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/msg/_marker.py'...
+[38.439s] Compiling '/home/wheeltec/wheeltec_ros2/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/msg/_marker_array.py'...
+[38.457s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/aruco_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so
+[38.457s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/aruco_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so" to ""
+[38.457s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/aruco_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so
+[38.458s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/aruco_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so" to ""
+[38.458s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/aruco_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so
+[38.459s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/aruco_msgs/local/lib/python3.10/dist-packages/aruco_msgs/aruco_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so" to ""
+[38.459s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/lib/libaruco_msgs__rosidl_generator_py.so
+[38.460s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/aruco_msgs/lib/libaruco_msgs__rosidl_generator_py.so" to ""
+[38.460s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/msg/Marker.idl
+[38.460s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/msg/MarkerArray.idl
+[38.461s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/msg/Marker.msg
+[38.461s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/msg/MarkerArray.msg
+[38.462s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/ament_index/resource_index/package_run_dependencies/aruco_msgs
+[38.462s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/ament_index/resource_index/parent_prefix_path/aruco_msgs
+[38.462s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/environment/ament_prefix_path.sh
+[38.462s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/environment/ament_prefix_path.dsv
+[38.463s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/environment/path.sh
+[38.463s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/environment/path.dsv
+[38.463s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/local_setup.bash
+[38.464s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/local_setup.sh
+[38.464s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/local_setup.zsh
+[38.464s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/local_setup.dsv
+[38.464s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/package.dsv
+[38.465s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/ament_index/resource_index/packages/aruco_msgs
+[38.465s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/cmake/export_aruco_msgs__rosidl_generator_cExport.cmake
+[38.465s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/cmake/export_aruco_msgs__rosidl_generator_cExport-noconfig.cmake
+[38.466s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/cmake/export_aruco_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[38.466s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/cmake/export_aruco_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[38.466s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/cmake/export_aruco_msgs__rosidl_generator_cppExport.cmake
+[38.467s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/cmake/export_aruco_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[38.467s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/cmake/export_aruco_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[38.467s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/cmake/aruco_msgs__rosidl_typesupport_introspection_cExport.cmake
+[38.468s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/cmake/aruco_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[38.468s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/cmake/aruco_msgs__rosidl_typesupport_cExport.cmake
+[38.468s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/cmake/aruco_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[38.469s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/cmake/aruco_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[38.469s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/cmake/aruco_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[38.469s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/cmake/aruco_msgs__rosidl_typesupport_cppExport.cmake
+[38.469s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/cmake/aruco_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[38.470s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/cmake/export_aruco_msgs__rosidl_generator_pyExport.cmake
+[38.470s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/cmake/export_aruco_msgs__rosidl_generator_pyExport-noconfig.cmake
+[38.470s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/cmake/rosidl_cmake-extras.cmake
+[38.471s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[38.471s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[38.471s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[38.472s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[38.472s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[38.472s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[38.472s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/cmake/aruco_msgsConfig.cmake
+[38.473s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/cmake/aruco_msgsConfig-version.cmake
+[38.473s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco_msgs/share/aruco_msgs/package.xml
+[38.490s] Invoked command in '/home/wheeltec/wheeltec_ros2/build/aruco_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --install /home/wheeltec/wheeltec_ros2/build/aruco_msgs

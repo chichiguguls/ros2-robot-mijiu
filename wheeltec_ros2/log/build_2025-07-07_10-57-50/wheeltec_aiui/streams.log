@@ -1,0 +1,72 @@
+[0.079s] Invoking command in '/home/wheeltec/wheeltec_ros2/build/wheeltec_aiui': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --build /home/wheeltec/wheeltec_ros2/build/wheeltec_aiui -- -j6 -l6
+[0.409s] [35m[1mConsolidate compiler generated dependencies of target wheeltec_aiui[0m
+[0.520s] [100%] Built target wheeltec_aiui
+[0.545s] Invoked command in '/home/wheeltec/wheeltec_ros2/build/wheeltec_aiui' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --build /home/wheeltec/wheeltec_ros2/build/wheeltec_aiui -- -j6 -l6
+[0.550s] Invoking command in '/home/wheeltec/wheeltec_ros2/build/wheeltec_aiui': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --install /home/wheeltec/wheeltec_ros2/build/wheeltec_aiui
+[0.565s] -- Install configuration: ""
+[0.565s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/launch
+[0.567s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/launch/aiui_start.launch.py
+[0.567s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI
+[0.567s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/audio
+[0.568s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/audio/test.pcm
+[0.569s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/msc
+[0.570s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/msc/7b8b82d171b126a5dcdd8e70adb0e4d3
+[0.570s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/msc/7b8b82d171b126a5dcdd8e70adb0e4d3/local.6.6.0001.0047
+[0.571s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/msc/7b8b82d171b126a5dcdd8e70adb0e4d3/local.6.6.0001.0047/local.cache
+[0.571s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/msc/aiui.log
+[0.578s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/msc/msc.cfg
+[0.579s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/esr_10801
+[0.579s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/esr_10801/grammar
+[0.580s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/esr_10801/esr.cfg
+[0.580s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/cfg
+[0.581s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/cfg/aiui.cfg
+[0.595s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/assets
+[0.596s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/assets/esr
+[0.597s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/assets/esr/esr.jet
+[1.171s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/assets/vtn
+[1.171s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/assets/vtn/vtn.ini
+[1.171s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/assets/vtn/res.bin
+[1.179s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/assets/xtts
+[1.179s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/assets/xtts/xiaolin.jet
+[1.227s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/assets/xtts/xiaoqiang.jet
+[1.254s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/assets/xtts/xiaoying.jet
+[1.276s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/assets/xtts/xiaofei.jet
+[1.308s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/assets/xtts/xiaofeng.jet
+[1.345s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/assets/xtts/xiaoyuan.jet
+[1.385s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/assets/xtts/xiaodong.jet
+[1.414s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/assets/xtts/john.jet
+[1.443s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/assets/xtts/xiaobao.jet
+[1.477s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/assets/xtts/xiaomei.jet
+[1.502s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/assets/xtts/common_CnCn.jet
+[1.599s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/assets/xtts/xiaomeng.jet
+[1.621s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/assets/xtts/xiaoshi.jet
+[1.664s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/assets/xtts/yifeng.jet
+[1.696s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/assets/xtts/qianqian.jet
+[1.744s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/assets/xtts/chongchong.jet
+[1.775s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/assets/xtts/xiaoyan.jet
+[1.802s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/assets/xtts/xiaoqian.jet
+[1.824s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/assets/xtts/xiaoxue.jet
+[1.864s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/assets/xtts/xiaokun.jet
+[1.887s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/assets/xtts/catherine.jet
+[1.921s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/assets/xtts/xiaowang.jet
+[1.958s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/assets/xtts/xiaorong.jet
+[2.017s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/assets/xtts/xiaofang.jet
+[2.043s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/AIUI/assets/xtts/nannan.jet
+[2.067s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/lib/wheeltec_aiui/wheeltec_aiui
+[2.107s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/lib/wheeltec_aiui/wheeltec_aiui" to ""
+[2.114s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/ament_index/resource_index/package_run_dependencies/wheeltec_aiui
+[2.115s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/ament_index/resource_index/parent_prefix_path/wheeltec_aiui
+[2.119s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/environment/ament_prefix_path.sh
+[2.120s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/environment/ament_prefix_path.dsv
+[2.120s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/environment/path.sh
+[2.121s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/environment/path.dsv
+[2.121s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/local_setup.bash
+[2.122s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/local_setup.sh
+[2.122s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/local_setup.zsh
+[2.123s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/local_setup.dsv
+[2.123s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/package.dsv
+[2.124s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/ament_index/resource_index/packages/wheeltec_aiui
+[2.124s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/cmake/wheeltec_aiuiConfig.cmake
+[2.124s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/cmake/wheeltec_aiuiConfig-version.cmake
+[2.125s] -- Installing: /home/wheeltec/wheeltec_ros2/install/wheeltec_aiui/share/wheeltec_aiui/package.xml
+[2.172s] Invoked command in '/home/wheeltec/wheeltec_ros2/build/wheeltec_aiui' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --install /home/wheeltec/wheeltec_ros2/build/wheeltec_aiui

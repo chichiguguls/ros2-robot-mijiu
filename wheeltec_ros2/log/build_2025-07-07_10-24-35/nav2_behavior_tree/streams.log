@@ -1,0 +1,473 @@
+[0.086s] Invoking command in '/home/wheeltec/wheeltec_ros2/build/nav2_behavior_tree': CMAKE_PREFIX_PATH=/home/wheeltec/wheeltec_ros2/install/nav2_util:/home/wheeltec/wheeltec_ros2/install/nav2_msgs:/home/wheeltec/wheeltec_ros2/install/nav2_common:/home/wheeltec/wheeltec_ros2/install/yesense_std_ros2:/home/wheeltec/wheeltec_ros2/install/yesense_interface:/home/wheeltec/wheeltec_ros2/install/wheeltec_slam_toolbox:/home/wheeltec/wheeltec_ros2/install/wheeltec_rviz2:/home/wheeltec/wheeltec_ros2/install/wheeltec_rrt_msg:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_urdf:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rtab:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt:/home/wheeltec/wheeltec_ros2/install/turn_on_wheeltec_robot:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_msg:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_kcf:/home/wheeltec/wheeltec_ros2/install/wheeltec_path_follow:/home/wheeltec/wheeltec_ros2/install/wheeltec_nav2:/home/wheeltec/wheeltec_ros2/install/wheeltec_multi:/home/wheeltec/wheeltec_ros2/install/wheeltec_mic_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_mic_msg:/home/wheeltec/wheeltec_ros2/install/wheeltec_joy:/home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver:/home/wheeltec/wheeltec_ros2/install/wheeltec_cartographer:/home/wheeltec/wheeltec_ros2/install/wheeltec_aiui:/home/wheeltec/wheeltec_ros2/install/web_video_server:/home/wheeltec/wheeltec_ros2/install/usb_cam:/home/wheeltec/wheeltec_ros2/install/ublox:/home/wheeltec/wheeltec_ros2/install/ublox_gps:/home/wheeltec/wheeltec_ros2/install/ublox_msgs:/home/wheeltec/wheeltec_ros2/install/ublox_serialization:/home/wheeltec/wheeltec_ros2/install/tts:/home/wheeltec/wheeltec_ros2/install/slam_gmapping:/home/wheeltec/wheeltec_ros2/install/bodyreader:/home/wheeltec/wheeltec_ros2/install/serial:/home/wheeltec/wheeltec_ros2/install/qt_ros_test:/home/wheeltec/wheeltec_ros2/install/orb_slam2_ros:/home/wheeltec/wheeltec_ros2/install/openslam_gmapping:/home/wheeltec/wheeltec_ros2/install/ollama_ros_msgs:/home/wheeltec/wheeltec_ros2/install/nmea_msgs:/home/wheeltec/wheeltec_ros2/install/nav2_bringup:/home/wheeltec/wheeltec_ros2/install/navigation2:/home/wheeltec/wheeltec_ros2/install/nav2_smoother:/home/wheeltec/wheeltec_ros2/install/nav2_dwb_controller:/home/wheeltec/wheeltec_ros2/install/nav2_controller:/home/wheeltec/wheeltec_ros2/install/dwb_plugins:/home/wheeltec/wheeltec_ros2/install/dwb_critics:/home/wheeltec/wheeltec_ros2/install/dwb_core:/home/wheeltec/wheeltec_ros2/install/nav_2d_utils:/home/wheeltec/wheeltec_ros2/install/dwb_msgs:/home/wheeltec/wheeltec_ros2/install/nav_2d_msgs:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_follower:/home/wheeltec/wheeltec_ros2/install/nav2_theta_star_planner:/home/wheeltec/wheeltec_ros2/install/nav2_smac_planner:/home/wheeltec/wheeltec_ros2/install/nav2_rotation_shim_controller:/home/wheeltec/wheeltec_ros2/install/nav2_regulated_pure_pursuit_controller:/home/wheeltec/wheeltec_ros2/install/nav2_planner:/home/wheeltec/wheeltec_ros2/install/nav2_navfn_planner:/home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller:/home/wheeltec/wheeltec_ros2/install/nav2_constrained_smoother:/home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator:/home/wheeltec/wheeltec_ros2/install/nav2_behaviors:/home/wheeltec/wheeltec_ros2/install/nav2_core:/home/wheeltec/wheeltec_ros2/install/nav2_collision_monitor:/home/wheeltec/wheeltec_ros2/install/costmap_queue:/home/wheeltec/wheeltec_ros2/install/nav2_costmap_2d:/home/wheeltec/wheeltec_ros2/install/nav2_voxel_grid:/home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother:/home/wheeltec/wheeltec_ros2/install/nav2_rviz_plugins:/home/wheeltec/wheeltec_ros2/install/nav2_map_server:/home/wheeltec/wheeltec_ros2/install/nav2_lifecycle_manager:/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree:/home/wheeltec/wheeltec_ros2/install/nav2_amcl:/home/wheeltec/wheeltec_ros2/install/lslidar_driver:/home/wheeltec/wheeltec_ros2/install/lslidar_msgs:/home/wheeltec/wheeltec_ros2/install/ldlidar_stl_ros2:/home/wheeltec/wheeltec_ros2/install/ldlidar_sl_ros2:/home/wheeltec/wheeltec_ros2/install/bodyreader_msg:/home/wheeltec/wheeltec_ros2/install/astra_camera:/home/wheeltec/wheeltec_ros2/install/astra_camera_msgs:/home/wheeltec/wheeltec_ros2/install/aruco_ros:/home/wheeltec/wheeltec_ros2/install/aruco_msgs:/home/wheeltec/wheeltec_ros2/install/aruco:/home/wheeltec/wheeltec_ros2/install/ackermann_msgs:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble LD_LIBRARY_PATH=/home/wheeltec/wheeltec_ros2/install/nav2_util/lib:/home/wheeltec/wheeltec_ros2/install/nav2_msgs/lib:/usr/lib/aarch64-linux-gnu:/home/wheeltec/wheeltec_ros2/install/yesense_interface/lib:/home/wheeltec/wheeltec_ros2/install/wheeltec_rrt_msg/lib:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/lib:/home/wheeltec/wheeltec_ros2/install/turn_on_wheeltec_robot/lib:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_msg/lib:/home/wheeltec/wheeltec_ros2/install/wheeltec_mic_msg/lib:/home/wheeltec/wheeltec_ros2/install/usb_cam/lib:/home/wheeltec/wheeltec_ros2/install/ublox_gps/lib:/home/wheeltec/wheeltec_ros2/install/ublox_msgs/lib:/home/wheeltec/wheeltec_ros2/install/serial/lib:/home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/lib:/home/wheeltec/wheeltec_ros2/install/openslam_gmapping/lib:/home/wheeltec/wheeltec_ros2/install/ollama_ros_msgs/lib:/home/wheeltec/wheeltec_ros2/install/nmea_msgs/lib:/home/wheeltec/wheeltec_ros2/install/nav2_smoother/lib:/home/wheeltec/wheeltec_ros2/install/nav2_controller/lib:/home/wheeltec/wheeltec_ros2/install/dwb_plugins/lib:/home/wheeltec/wheeltec_ros2/install/dwb_critics/lib:/home/wheeltec/wheeltec_ros2/install/dwb_core/lib:/home/wheeltec/wheeltec_ros2/install/nav_2d_utils/lib:/home/wheeltec/wheeltec_ros2/install/dwb_msgs/lib:/home/wheeltec/wheeltec_ros2/install/nav_2d_msgs/lib:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_follower/lib:/home/wheeltec/wheeltec_ros2/install/nav2_theta_star_planner/lib:/home/wheeltec/wheeltec_ros2/install/nav2_smac_planner/lib:/home/wheeltec/wheeltec_ros2/install/nav2_rotation_shim_controller/lib:/home/wheeltec/wheeltec_ros2/install/nav2_regulated_pure_pursuit_controller/lib:/home/wheeltec/wheeltec_ros2/install/nav2_planner/lib:/home/wheeltec/wheeltec_ros2/install/nav2_navfn_planner/lib:/home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/lib:/home/wheeltec/wheeltec_ros2/install/nav2_constrained_smoother/lib:/home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/lib:/home/wheeltec/wheeltec_ros2/install/nav2_behaviors/lib:/home/wheeltec/wheeltec_ros2/install/nav2_collision_monitor/lib:/home/wheeltec/wheeltec_ros2/install/costmap_queue/lib:/home/wheeltec/wheeltec_ros2/install/nav2_costmap_2d/lib:/home/wheeltec/wheeltec_ros2/install/nav2_voxel_grid/lib:/home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother/lib:/home/wheeltec/wheeltec_ros2/install/nav2_rviz_plugins/lib:/home/wheeltec/wheeltec_ros2/install/nav2_map_server/lib:/home/wheeltec/wheeltec_ros2/install/nav2_lifecycle_manager/lib:/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib:/home/wheeltec/wheeltec_ros2/install/nav2_amcl/lib:/home/wheeltec/wheeltec_ros2/install/lslidar_msgs/lib:/home/wheeltec/wheeltec_ros2/install/bodyreader_msg/lib:/home/wheeltec/wheeltec_ros2/install/astra_camera/lib:/home/wheeltec/wheeltec_ros2/install/astra_camera_msgs/lib:/home/wheeltec/wheeltec_ros2/install/aruco_ros/lib:/home/wheeltec/wheeltec_ros2/install/aruco_msgs/lib:/home/wheeltec/wheeltec_ros2/install/aruco/lib:/home/wheeltec/wheeltec_ros2/install/ackermann_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/wheeltec/wheeltec_ros2/build/nav2_behavior_tree -- -j6 -l6
+[0.231s] [35m[1mConsolidate compiler generated dependencies of target nav2_behavior_tree[0m
+[0.267s] [35m[1mConsolidate compiler generated dependencies of target nav2_compute_path_through_poses_action_bt_node[0m
+[0.271s] [35m[1mConsolidate compiler generated dependencies of target nav2_compute_path_to_pose_action_bt_node[0m
+[0.291s] [35m[1mConsolidate compiler generated dependencies of target nav2_controller_cancel_bt_node[0m
+[0.303s] [35m[1mConsolidate compiler generated dependencies of target nav2_wait_cancel_bt_node[0m
+[0.326s] [35m[1mConsolidate compiler generated dependencies of target nav2_spin_cancel_bt_node[0m
+[0.338s] [  1%] Built target nav2_behavior_tree
+[0.373s] [  2%] Built target nav2_compute_path_to_pose_action_bt_node
+[0.389s] [  3%] Built target nav2_controller_cancel_bt_node
+[0.410s] [  4%] Built target nav2_compute_path_through_poses_action_bt_node
+[0.418s] [  5%] Built target nav2_spin_cancel_bt_node
+[0.420s] [  6%] Built target nav2_wait_cancel_bt_node
+[0.440s] [35m[1mConsolidate compiler generated dependencies of target nav2_back_up_cancel_bt_node[0m
+[0.463s] [35m[1mConsolidate compiler generated dependencies of target nav2_assisted_teleop_cancel_bt_node[0m
+[0.486s] [  6%] [32mBuilding CXX object CMakeFiles/nav2_drive_on_heading_cancel_bt_node.dir/plugins/action/drive_on_heading_cancel_node.cpp.o[0m
+[0.530s] [  6%] [32mBuilding CXX object CMakeFiles/nav2_follow_path_action_bt_node.dir/plugins/action/follow_path_action.cpp.o[0m
+[0.551s] [  7%] Built target nav2_back_up_cancel_bt_node
+[0.560s] [  7%] [32mBuilding CXX object CMakeFiles/nav2_back_up_action_bt_node.dir/plugins/action/back_up_action.cpp.o[0m
+[0.571s] [  8%] Built target nav2_assisted_teleop_cancel_bt_node
+[0.579s] [  8%] [32mBuilding CXX object CMakeFiles/nav2_smooth_path_action_bt_node.dir/plugins/action/smooth_path_action.cpp.o[0m
+[0.696s] [  8%] [32mBuilding CXX object CMakeFiles/nav2_drive_on_heading_bt_node.dir/plugins/action/drive_on_heading_action.cpp.o[0m
+[0.713s] [  8%] [32mBuilding CXX object CMakeFiles/nav2_spin_action_bt_node.dir/plugins/action/spin_action.cpp.o[0m
+[77.968s] [  9%] [32m[1mLinking CXX shared library libnav2_drive_on_heading_cancel_bt_node.so[0m
+[79.792s] [  9%] Built target nav2_drive_on_heading_cancel_bt_node
+[86.731s] [ 10%] [32m[1mLinking CXX shared library libnav2_spin_action_bt_node.so[0m
+[86.866s] [ 11%] [32m[1mLinking CXX shared library libnav2_drive_on_heading_bt_node.so[0m
+[87.803s] [ 11%] Built target nav2_drive_on_heading_bt_node
+[87.803s] [ 11%] Built target nav2_spin_action_bt_node
+[88.348s] [ 12%] [32m[1mLinking CXX shared library libnav2_back_up_action_bt_node.so[0m
+[88.774s] [ 12%] Built target nav2_back_up_action_bt_node
+[89.630s] [ 13%] [32m[1mLinking CXX shared library libnav2_follow_path_action_bt_node.so[0m
+[90.035s] [ 13%] Built target nav2_follow_path_action_bt_node
+[91.002s] [ 14%] [32m[1mLinking CXX shared library libnav2_smooth_path_action_bt_node.so[0m
+[91.412s] [ 14%] Built target nav2_smooth_path_action_bt_node
+[91.463s] [ 14%] [32mBuilding CXX object CMakeFiles/nav2_transform_available_condition_bt_node.dir/plugins/condition/transform_available_condition.cpp.o[0m
+[101.713s] [ 15%] [32m[1mLinking CXX shared library libnav2_transform_available_condition_bt_node.so[0m
+[102.050s] [ 15%] Built target nav2_transform_available_condition_bt_node
+[102.101s] [ 15%] [32mBuilding CXX object CMakeFiles/nav2_goal_reached_condition_bt_node.dir/plugins/condition/goal_reached_condition.cpp.o[0m
+[114.148s] [ 16%] [32m[1mLinking CXX shared library libnav2_goal_reached_condition_bt_node.so[0m
+[114.531s] [ 16%] Built target nav2_goal_reached_condition_bt_node
+[114.585s] [ 16%] [32mBuilding CXX object CMakeFiles/nav2_globally_updated_goal_condition_bt_node.dir/plugins/condition/globally_updated_goal_condition.cpp.o[0m
+[123.732s] [ 17%] [32m[1mLinking CXX shared library libnav2_globally_updated_goal_condition_bt_node.so[0m
+[124.056s] [ 17%] Built target nav2_globally_updated_goal_condition_bt_node
+[124.136s] [ 17%] [32mBuilding CXX object CMakeFiles/nav2_goal_updated_condition_bt_node.dir/plugins/condition/goal_updated_condition.cpp.o[0m
+[128.204s] [ 18%] [32m[1mLinking CXX shared library libnav2_goal_updated_condition_bt_node.so[0m
+[128.483s] [ 18%] Built target nav2_goal_updated_condition_bt_node
+[128.565s] [ 18%] [32mBuilding CXX object CMakeFiles/nav2_is_path_valid_condition_bt_node.dir/plugins/condition/is_path_valid_condition.cpp.o[0m
+[130.618s] [ 18%] [32mBuilding CXX object CMakeFiles/nav2_time_expired_condition_bt_node.dir/plugins/condition/time_expired_condition.cpp.o[0m
+[131.676s] [ 18%] [32mBuilding CXX object CMakeFiles/nav2_is_stuck_condition_bt_node.dir/plugins/condition/is_stuck_condition.cpp.o[0m
+[132.836s] [ 18%] [32mBuilding CXX object CMakeFiles/nav2_clear_costmap_service_bt_node.dir/plugins/action/clear_costmap_service.cpp.o[0m
+[133.952s] [ 18%] [32mBuilding CXX object CMakeFiles/nav2_assisted_teleop_action_bt_node.dir/plugins/action/assisted_teleop_action.cpp.o[0m
+[163.631s] [ 19%] [32m[1mLinking CXX shared library libnav2_is_path_valid_condition_bt_node.so[0m
+[164.363s] [ 19%] Built target nav2_is_path_valid_condition_bt_node
+[167.641s] [ 20%] [32m[1mLinking CXX shared library libnav2_time_expired_condition_bt_node.so[0m
+[168.704s] [ 20%] Built target nav2_time_expired_condition_bt_node
+[182.595s] [ 21%] [32m[1mLinking CXX shared library libnav2_assisted_teleop_action_bt_node.so[0m
+[183.683s] [ 21%] Built target nav2_assisted_teleop_action_bt_node
+[185.233s] [ 22%] [32m[1mLinking CXX shared library libnav2_clear_costmap_service_bt_node.so[0m
+[185.682s] [ 22%] Built target nav2_clear_costmap_service_bt_node
+[199.469s] [ 23%] [32m[1mLinking CXX shared library libnav2_is_stuck_condition_bt_node.so[0m
+[199.972s] [ 23%] Built target nav2_is_stuck_condition_bt_node
+[200.028s] [ 23%] [32mBuilding CXX object CMakeFiles/nav2_is_battery_low_condition_bt_node.dir/plugins/condition/is_battery_low_condition.cpp.o[0m
+[228.572s] [ 24%] [32m[1mLinking CXX shared library libnav2_is_battery_low_condition_bt_node.so[0m
+[229.152s] [ 24%] Built target nav2_is_battery_low_condition_bt_node
+[229.209s] [ 24%] [32mBuilding CXX object CMakeFiles/nav2_reinitialize_global_localization_service_bt_node.dir/plugins/action/reinitialize_global_localization_service.cpp.o[0m
+[230.234s] [ 24%] [32mBuilding CXX object CMakeFiles/nav2_rate_controller_bt_node.dir/plugins/decorator/rate_controller.cpp.o[0m
+[230.259s] [ 24%] [32mBuilding CXX object CMakeFiles/nav2_initial_pose_received_condition_bt_node.dir/plugins/condition/initial_pose_received_condition.cpp.o[0m
+[231.328s] [ 24%] [32mBuilding CXX object CMakeFiles/nav2_distance_traveled_condition_bt_node.dir/plugins/condition/distance_traveled_condition.cpp.o[0m
+[232.455s] [ 24%] [32mBuilding CXX object CMakeFiles/nav2_path_expiring_timer_condition.dir/plugins/condition/path_expiring_timer_condition.cpp.o[0m
+[233.578s] [ 24%] [32mBuilding CXX object CMakeFiles/nav2_wait_action_bt_node.dir/plugins/action/wait_action.cpp.o[0m
+[235.447s] [ 25%] [32m[1mLinking CXX shared library libnav2_initial_pose_received_condition_bt_node.so[0m
+[236.315s] [ 25%] Built target nav2_initial_pose_received_condition_bt_node
+[237.387s] [ 26%] [32m[1mLinking CXX shared library libnav2_rate_controller_bt_node.so[0m
+[238.091s] [ 26%] Built target nav2_rate_controller_bt_node
+[260.212s] [ 27%] [32m[1mLinking CXX shared library libnav2_reinitialize_global_localization_service_bt_node.so[0m
+[261.363s] [ 27%] Built target nav2_reinitialize_global_localization_service_bt_node
+[272.226s] [ 28%] [32m[1mLinking CXX shared library libnav2_path_expiring_timer_condition.so[0m
+[272.621s] [ 28%] Built target nav2_path_expiring_timer_condition
+[273.051s] [ 29%] [32m[1mLinking CXX shared library libnav2_distance_traveled_condition_bt_node.so[0m
+[273.473s] [ 29%] Built target nav2_distance_traveled_condition_bt_node
+[278.947s] [ 30%] [32m[1mLinking CXX shared library libnav2_wait_action_bt_node.so[0m
+[279.366s] [ 30%] Built target nav2_wait_action_bt_node
+[279.417s] [ 30%] [32mBuilding CXX object CMakeFiles/nav2_goal_updater_node_bt_node.dir/plugins/decorator/goal_updater_node.cpp.o[0m
+[305.496s] [ 30%] [32mBuilding CXX object CMakeFiles/nav2_path_longer_on_approach_bt_node.dir/plugins/decorator/path_longer_on_approach.cpp.o[0m
+[306.534s] [ 30%] [32mBuilding CXX object CMakeFiles/nav2_truncate_path_local_action_bt_node.dir/plugins/action/truncate_path_local_action.cpp.o[0m
+[307.696s] [ 30%] [32mBuilding CXX object CMakeFiles/nav2_truncate_path_action_bt_node.dir/plugins/action/truncate_path_action.cpp.o[0m
+[307.991s] [ 31%] [32m[1mLinking CXX shared library libnav2_goal_updater_node_bt_node.so[0m
+[308.815s] [ 31%] [32mBuilding CXX object CMakeFiles/nav2_speed_controller_bt_node.dir/plugins/decorator/speed_controller.cpp.o[0m
+[309.182s] [ 31%] Built target nav2_goal_updater_node_bt_node
+[309.345s] [ 31%] [32mBuilding CXX object CMakeFiles/nav2_distance_controller_bt_node.dir/plugins/decorator/distance_controller.cpp.o[0m
+[309.449s] [ 31%] [32mBuilding CXX object CMakeFiles/nav2_recovery_node_bt_node.dir/plugins/control/recovery_node.cpp.o[0m
+[322.723s] [ 32%] [32m[1mLinking CXX shared library libnav2_recovery_node_bt_node.so[0m
+[323.554s] [ 32%] Built target nav2_recovery_node_bt_node
+[364.438s] [ 33%] [32m[1mLinking CXX shared library libnav2_distance_controller_bt_node.so[0m
+[365.421s] [ 33%] Built target nav2_distance_controller_bt_node
+[369.296s] [ 34%] [32m[1mLinking CXX shared library libnav2_path_longer_on_approach_bt_node.so[0m
+[369.860s] [ 34%] Built target nav2_path_longer_on_approach_bt_node
+[370.583s] [ 35%] [32m[1mLinking CXX shared library libnav2_truncate_path_action_bt_node.so[0m
+[371.093s] [ 35%] Built target nav2_truncate_path_action_bt_node
+[371.267s] [ 36%] [32m[1mLinking CXX shared library libnav2_speed_controller_bt_node.so[0m
+[371.689s] [ 36%] Built target nav2_speed_controller_bt_node
+[375.047s] [ 37%] [32m[1mLinking CXX shared library libnav2_truncate_path_local_action_bt_node.so[0m
+[375.555s] [ 37%] Built target nav2_truncate_path_local_action_bt_node
+[375.633s] [ 37%] [32mBuilding CXX object CMakeFiles/nav2_round_robin_node_bt_node.dir/plugins/control/round_robin_node.cpp.o[0m
+[379.310s] [ 38%] [32m[1mLinking CXX shared library libnav2_round_robin_node_bt_node.so[0m
+[379.599s] [ 38%] Built target nav2_round_robin_node_bt_node
+[379.645s] [ 38%] [32mBuilding CXX object CMakeFiles/nav2_single_trigger_bt_node.dir/plugins/decorator/single_trigger_node.cpp.o[0m
+[382.868s] [ 39%] [32m[1mLinking CXX shared library libnav2_single_trigger_bt_node.so[0m
+[383.157s] [ 39%] Built target nav2_single_trigger_bt_node
+[383.202s] [ 39%] [32mBuilding CXX object CMakeFiles/nav2_planner_selector_bt_node.dir/plugins/action/planner_selector_node.cpp.o[0m
+[410.190s] [ 40%] [32m[1mLinking CXX shared library libnav2_planner_selector_bt_node.so[0m
+[410.643s] [ 40%] Built target nav2_planner_selector_bt_node
+[410.691s] [ 40%] [32mBuilding CXX object CMakeFiles/nav2_controller_selector_bt_node.dir/plugins/action/controller_selector_node.cpp.o[0m
+[415.725s] [ 40%] [32mBuilding CXX object CMakeFiles/nav2_smoother_selector_bt_node.dir/plugins/action/smoother_selector_node.cpp.o[0m
+[416.811s] [ 40%] [32mBuilding CXX object CMakeFiles/nav2_pipeline_sequence_bt_node.dir/plugins/control/pipeline_sequence.cpp.o[0m
+[417.931s] [ 40%] [32mBuilding CXX object CMakeFiles/nav2_remove_passed_goals_action_bt_node.dir/plugins/action/remove_passed_goals_action.cpp.o[0m
+[419.021s] [ 40%] [32mBuilding CXX object CMakeFiles/nav2_navigate_through_poses_action_bt_node.dir/plugins/action/navigate_through_poses_action.cpp.o[0m
+[420.140s] [ 40%] [32mBuilding CXX object CMakeFiles/nav2_navigate_to_pose_action_bt_node.dir/plugins/action/navigate_to_pose_action.cpp.o[0m
+[424.647s] [ 41%] [32m[1mLinking CXX shared library libnav2_pipeline_sequence_bt_node.so[0m
+[426.067s] [ 41%] Built target nav2_pipeline_sequence_bt_node
+[477.336s] [ 42%] [32m[1mLinking CXX shared library libnav2_remove_passed_goals_action_bt_node.so[0m
+[478.734s] [ 42%] Built target nav2_remove_passed_goals_action_bt_node
+[483.443s] [ 43%] [32m[1mLinking CXX shared library libnav2_navigate_to_pose_action_bt_node.so[0m
+[484.271s] [ 43%] Built target nav2_navigate_to_pose_action_bt_node
+[485.262s] [ 44%] [32m[1mLinking CXX shared library libnav2_navigate_through_poses_action_bt_node.so[0m
+[485.682s] [ 44%] Built target nav2_navigate_through_poses_action_bt_node
+[499.538s] [ 45%] [32m[1mLinking CXX shared library libnav2_controller_selector_bt_node.so[0m
+[500.251s] [ 45%] Built target nav2_controller_selector_bt_node
+[500.753s] [ 46%] [32m[1mLinking CXX shared library libnav2_smoother_selector_bt_node.so[0m
+[501.230s] [ 46%] Built target nav2_smoother_selector_bt_node
+[501.283s] [ 46%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[518.721s] [ 47%] [32m[1mLinking CXX static library libgtest.a[0m
+[518.806s] [ 47%] Built target gtest
+[518.850s] [ 47%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[520.843s] [ 48%] [32m[1mLinking CXX static library libgtest_main.a[0m
+[520.902s] [ 48%] Built target gtest_main
+[520.947s] [ 48%] [32mBuilding CXX object CMakeFiles/nav2_goal_updated_controller_bt_node.dir/plugins/decorator/goal_updated_controller.cpp.o[0m
+[529.796s] [ 49%] [32m[1mLinking CXX shared library libnav2_goal_updated_controller_bt_node.so[0m
+[530.072s] [ 49%] Built target nav2_goal_updated_controller_bt_node
+[530.154s] [ 50%] [32mBuilding CXX object test/plugins/condition/CMakeFiles/test_condition_path_expiring_timer.dir/test_path_expiring_timer.cpp.o[0m
+[531.175s] [ 51%] [32mBuilding CXX object test/plugins/condition/CMakeFiles/test_condition_goal_reached.dir/test_goal_reached.cpp.o[0m
+[532.206s] [ 52%] [32mBuilding CXX object test/plugins/condition/CMakeFiles/test_condition_time_expired.dir/test_time_expired.cpp.o[0m
+[533.274s] [ 53%] [32mBuilding CXX object test/plugins/condition/CMakeFiles/test_condition_distance_traveled.dir/test_distance_traveled.cpp.o[0m
+[533.283s] [ 54%] [32mBuilding CXX object test/CMakeFiles/test_bt_conversions.dir/test_bt_conversions.cpp.o[0m
+[534.420s] [ 54%] [32mBuilding CXX object CMakeFiles/nav2_goal_checker_selector_bt_node.dir/plugins/action/goal_checker_selector_node.cpp.o[0m
+[552.751s] [ 54%] [32m[1mLinking CXX executable test_bt_conversions[0m
+[554.378s] [ 54%] Built target test_bt_conversions
+[562.134s] [ 54%] [32m[1mLinking CXX executable test_condition_path_expiring_timer[0m
+[562.139s] [ 54%] [32m[1mLinking CXX executable test_condition_time_expired[0m
+[563.479s] [ 54%] [32m[1mLinking CXX executable test_condition_goal_reached[0m
+[563.518s] [ 54%] Built target test_condition_path_expiring_timer
+[563.529s] [ 54%] Built target test_condition_time_expired
+[564.101s] [ 54%] Built target test_condition_goal_reached
+[566.956s] [ 54%] [32m[1mLinking CXX executable test_condition_distance_traveled[0m
+[567.533s] [ 54%] Built target test_condition_distance_traveled
+[579.543s] [ 55%] [32m[1mLinking CXX shared library libnav2_goal_checker_selector_bt_node.so[0m
+[580.013s] [ 55%] Built target nav2_goal_checker_selector_bt_node
+[580.097s] [ 56%] [32mBuilding CXX object test/plugins/condition/CMakeFiles/test_condition_is_stuck.dir/test_is_stuck.cpp.o[0m
+[581.123s] [ 57%] [32mBuilding CXX object test/plugins/condition/CMakeFiles/test_condition_is_battery_low.dir/test_is_battery_low.cpp.o[0m
+[582.182s] [ 58%] [32mBuilding CXX object test/plugins/condition/CMakeFiles/test_condition_transform_available.dir/test_transform_available.cpp.o[0m
+[583.246s] [ 59%] [32mBuilding CXX object test/plugins/condition/CMakeFiles/test_condition_initial_pose_received.dir/test_initial_pose_received.cpp.o[0m
+[583.285s] [ 60%] [32mBuilding CXX object test/plugins/condition/CMakeFiles/test_condition_globally_updated_goal.dir/test_globally_updated_goal.cpp.o[0m
+[584.433s] [ 61%] [32mBuilding CXX object test/plugins/condition/CMakeFiles/test_condition_goal_updated.dir/test_goal_updated.cpp.o[0m
+[611.565s] [ 61%] [32m[1mLinking CXX executable test_condition_globally_updated_goal[0m
+[611.568s] [ 61%] [32m[1mLinking CXX executable test_condition_is_battery_low[0m
+[611.755s] [ 61%] [32m[1mLinking CXX executable test_condition_initial_pose_received[0m
+[611.826s] [ 61%] [32m[1mLinking CXX executable test_condition_is_stuck[0m
+[611.871s] [ 61%] [32m[1mLinking CXX executable test_condition_transform_available[0m
+[612.690s] [ 61%] Built target test_condition_is_battery_low
+[612.691s] [ 61%] Built target test_condition_initial_pose_received
+[612.708s] [ 61%] Built target test_condition_globally_updated_goal
+[612.775s] [ 61%] Built target test_condition_is_stuck
+[612.909s] [ 61%] Built target test_condition_transform_available
+[615.105s] [ 61%] [32m[1mLinking CXX executable test_condition_goal_updated[0m
+[615.655s] [ 61%] Built target test_condition_goal_updated
+[615.702s] [ 62%] [32mBuilding CXX object test/plugins/decorator/CMakeFiles/test_goal_updater_node.dir/test_goal_updater_node.cpp.o[0m
+[625.733s] [ 63%] [32mBuilding CXX object test/plugins/decorator/CMakeFiles/test_single_trigger_node.dir/test_single_trigger_node.cpp.o[0m
+[626.777s] [ 64%] [32mBuilding CXX object test/plugins/decorator/CMakeFiles/test_decorator_rate_controller.dir/test_rate_controller.cpp.o[0m
+[627.840s] [ 65%] [32mBuilding CXX object test/plugins/decorator/CMakeFiles/test_decorator_speed_controller.dir/test_speed_controller.cpp.o[0m
+[628.953s] [ 66%] [32mBuilding CXX object test/plugins/decorator/CMakeFiles/test_decorator_distance_controller.dir/test_distance_controller.cpp.o[0m
+[630.073s] [ 67%] [32mBuilding CXX object test/plugins/condition/CMakeFiles/test_condition_is_path_valid.dir/test_is_path_valid.cpp.o[0m
+[638.543s] [ 67%] [32m[1mLinking CXX executable test_goal_updater_node[0m
+[639.678s] [ 67%] Built target test_goal_updater_node
+[652.289s] [ 67%] [32m[1mLinking CXX executable test_decorator_rate_controller[0m
+[652.410s] [ 67%] [32m[1mLinking CXX executable test_single_trigger_node[0m
+[653.233s] [ 67%] Built target test_decorator_rate_controller
+[653.253s] [ 67%] Built target test_single_trigger_node
+[655.604s] [ 67%] [32m[1mLinking CXX executable test_condition_is_path_valid[0m
+[655.863s] [ 67%] [32m[1mLinking CXX executable test_decorator_distance_controller[0m
+[656.221s] [ 67%] Built target test_condition_is_path_valid
+[656.518s] [ 67%] Built target test_decorator_distance_controller
+[658.660s] [ 67%] [32m[1mLinking CXX executable test_decorator_speed_controller[0m
+[659.251s] [ 67%] Built target test_decorator_speed_controller
+[659.305s] [ 68%] [32mBuilding CXX object test/plugins/control/CMakeFiles/test_control_round_robin_node.dir/test_round_robin_node.cpp.o[0m
+[670.378s] [ 69%] [32mBuilding CXX object test/plugins/action/CMakeFiles/test_bt_action_node.dir/test_bt_action_node.cpp.o[0m
+[672.411s] [ 70%] [32mBuilding CXX object test/plugins/control/CMakeFiles/test_control_pipeline_sequence.dir/test_pipeline_sequence.cpp.o[0m
+[674.454s] [ 71%] [32mBuilding CXX object test/plugins/control/CMakeFiles/test_control_recovery_node.dir/test_recovery_node.cpp.o[0m
+[677.672s] [ 71%] [32m[1mLinking CXX executable test_control_round_robin_node[0m
+[678.389s] [ 71%] Built target test_control_round_robin_node
+[680.465s] [ 72%] [32mBuilding CXX object test/plugins/action/CMakeFiles/test_action_spin_action.dir/test_spin_action.cpp.o[0m
+[682.597s] [ 73%] [32mBuilding CXX object test/plugins/decorator/CMakeFiles/test_decorator_path_longer_on_approach.dir/test_path_longer_on_approach.cpp.o[0m
+[684.704s] [ 74%] [32mBuilding CXX object test/plugins/decorator/CMakeFiles/test_goal_updated_controller.dir/test_goal_updated_controller.cpp.o[0m
+[702.304s] [ 74%] [32m[1mLinking CXX executable test_control_pipeline_sequence[0m
+[704.025s] [ 74%] Built target test_control_pipeline_sequence
+[705.028s] [ 74%] [32m[1mLinking CXX executable test_control_recovery_node[0m
+[706.214s] [ 74%] Built target test_control_recovery_node
+[709.396s] [ 74%] [32m[1mLinking CXX executable test_decorator_path_longer_on_approach[0m
+[710.266s] [ 74%] Built target test_decorator_path_longer_on_approach
+[713.524s] [ 74%] [32m[1mLinking CXX executable test_action_spin_action[0m
+[714.247s] [ 74%] Built target test_action_spin_action
+[715.989s] [ 74%] [32m[1mLinking CXX executable test_bt_action_node[0m
+[716.564s] [ 74%] Built target test_bt_action_node
+[717.927s] [ 74%] [32m[1mLinking CXX executable test_goal_updated_controller[0m
+[718.499s] [ 74%] Built target test_goal_updated_controller
+[718.558s] [ 75%] [32mBuilding CXX object test/plugins/action/CMakeFiles/test_action_controller_cancel_action.dir/test_controller_cancel_node.cpp.o[0m
+[739.305s] [ 75%] [32m[1mLinking CXX executable test_action_controller_cancel_action[0m
+[739.832s] [ 75%] Built target test_action_controller_cancel_action
+[739.911s] [ 76%] [32mBuilding CXX object test/plugins/action/CMakeFiles/test_action_wait_cancel_action.dir/test_wait_cancel_node.cpp.o[0m
+[745.985s] [ 77%] [32mBuilding CXX object test/plugins/action/CMakeFiles/test_action_spin_cancel_action.dir/test_spin_cancel_node.cpp.o[0m
+[747.034s] [ 78%] [32mBuilding CXX object test/plugins/action/CMakeFiles/test_action_assisted_teleop_action.dir/test_assisted_teleop_action.cpp.o[0m
+[748.073s] [ 79%] [32mBuilding CXX object test/plugins/action/CMakeFiles/test_action_wait_action.dir/test_wait_action.cpp.o[0m
+[749.196s] [ 80%] [32mBuilding CXX object test/plugins/action/CMakeFiles/test_action_drive_on_heading.dir/test_drive_on_heading_action.cpp.o[0m
+[750.321s] [ 81%] [32mBuilding CXX object test/plugins/action/CMakeFiles/test_action_back_up_action.dir/test_back_up_action.cpp.o[0m
+[767.080s] [ 81%] [32m[1mLinking CXX executable test_action_wait_cancel_action[0m
+[768.407s] [ 81%] Built target test_action_wait_cancel_action
+[777.198s] [ 81%] [32m[1mLinking CXX executable test_action_spin_cancel_action[0m
+[777.720s] [ 81%] [32m[1mLinking CXX executable test_action_assisted_teleop_action[0m
+[778.306s] [ 81%] Built target test_action_spin_cancel_action
+[778.392s] [ 81%] Built target test_action_assisted_teleop_action
+[778.469s] [ 81%] [32m[1mLinking CXX executable test_action_wait_action[0m
+[779.022s] [ 81%] Built target test_action_wait_action
+[781.199s] [ 81%] [32m[1mLinking CXX executable test_action_drive_on_heading[0m
+[781.753s] [ 81%] Built target test_action_drive_on_heading
+[781.899s] [ 81%] [32m[1mLinking CXX executable test_action_back_up_action[0m
+[782.461s] [ 81%] Built target test_action_back_up_action
+[782.515s] [ 82%] [32mBuilding CXX object test/plugins/action/CMakeFiles/test_action_reinitialize_global_localization_service.dir/test_reinitialize_global_localization_service.cpp.o[0m
+[797.432s] [ 82%] [32m[1mLinking CXX executable test_action_reinitialize_global_localization_service[0m
+[797.940s] [ 82%] Built target test_action_reinitialize_global_localization_service
+[798.019s] [ 83%] [32mBuilding CXX object test/plugins/action/CMakeFiles/test_action_compute_path_to_pose_action.dir/test_compute_path_to_pose_action.cpp.o[0m
+[801.078s] [ 84%] [32mBuilding CXX object test/plugins/action/CMakeFiles/test_action_compute_path_through_poses_action.dir/test_compute_path_through_poses_action.cpp.o[0m
+[802.132s] [ 85%] [32mBuilding CXX object test/plugins/action/CMakeFiles/test_action_clear_costmap_service.dir/test_clear_costmap_service.cpp.o[0m
+[803.203s] [ 86%] [32mBuilding CXX object test/plugins/action/CMakeFiles/test_action_drive_on_heading_cancel_action.dir/test_drive_on_heading_cancel_node.cpp.o[0m
+[804.338s] [ 87%] [32mBuilding CXX object test/plugins/action/CMakeFiles/test_action_assisted_teleop_cancel_action.dir/test_assisted_teleop_cancel_node.cpp.o[0m
+[804.379s] [ 88%] [32mBuilding CXX object test/plugins/action/CMakeFiles/test_action_back_up_cancel_action.dir/test_back_up_cancel_node.cpp.o[0m
+[832.005s] [ 88%] [32m[1mLinking CXX executable test_action_compute_path_to_pose_action[0m
+[832.849s] [ 88%] Built target test_action_compute_path_to_pose_action
+[833.887s] [ 88%] [32m[1mLinking CXX executable test_action_compute_path_through_poses_action[0m
+[834.527s] [ 88%] Built target test_action_compute_path_through_poses_action
+[835.371s] [ 88%] [32m[1mLinking CXX executable test_action_clear_costmap_service[0m
+[835.984s] [ 88%] Built target test_action_clear_costmap_service
+[836.241s] [ 88%] [32m[1mLinking CXX executable test_action_drive_on_heading_cancel_action[0m
+[836.822s] [ 88%] Built target test_action_drive_on_heading_cancel_action
+[837.561s] [ 88%] [32m[1mLinking CXX executable test_action_back_up_cancel_action[0m
+[837.983s] [ 88%] [32m[1mLinking CXX executable test_action_assisted_teleop_cancel_action[0m
+[838.242s] [ 88%] Built target test_action_back_up_cancel_action
+[838.553s] [ 88%] Built target test_action_assisted_teleop_cancel_action
+[838.607s] [ 89%] [32mBuilding CXX object test/plugins/action/CMakeFiles/test_truncate_path_action.dir/test_truncate_path_action.cpp.o[0m
+[850.670s] [ 90%] [32mBuilding CXX object test/plugins/action/CMakeFiles/test_truncate_path_local_action.dir/test_truncate_path_local_action.cpp.o[0m
+[851.724s] [ 91%] [32mBuilding CXX object test/plugins/action/CMakeFiles/test_action_navigate_through_poses_action.dir/test_navigate_through_poses_action.cpp.o[0m
+[852.808s] [ 91%] [32m[1mLinking CXX executable test_truncate_path_action[0m
+[852.808s] [ 92%] [32mBuilding CXX object test/plugins/action/CMakeFiles/test_action_navigate_to_pose_action.dir/test_navigate_to_pose_action.cpp.o[0m
+[853.373s] [ 92%] Built target test_truncate_path_action
+[853.440s] [ 93%] [32mBuilding CXX object test/plugins/action/CMakeFiles/test_action_follow_path_action.dir/test_follow_path_action.cpp.o[0m
+[853.503s] [ 94%] [32mBuilding CXX object test/plugins/action/CMakeFiles/test_action_smooth_path_action.dir/test_smooth_path_action.cpp.o[0m
+[854.688s] [ 95%] [32mBuilding CXX object test/plugins/action/CMakeFiles/test_remove_passed_goals_action.dir/test_remove_passed_goals_action.cpp.o[0m
+[890.863s] [ 95%] [32m[1mLinking CXX executable test_action_navigate_to_pose_action[0m
+[891.888s] [ 95%] Built target test_action_navigate_to_pose_action
+[894.216s] [ 95%] [32m[1mLinking CXX executable test_remove_passed_goals_action[0m
+[895.072s] [ 95%] Built target test_remove_passed_goals_action
+[896.006s] [ 96%] [32m[1mLinking CXX executable test_truncate_path_local_action[0m
+[896.816s] [ 96%] Built target test_truncate_path_local_action
+[896.999s] [ 96%] [32m[1mLinking CXX executable test_action_follow_path_action[0m
+[897.557s] [ 96%] Built target test_action_follow_path_action
+[898.117s] [ 96%] [32m[1mLinking CXX executable test_action_smooth_path_action[0m
+[898.615s] [ 96%] [32m[1mLinking CXX executable test_action_navigate_through_poses_action[0m
+[898.657s] [ 96%] Built target test_action_smooth_path_action
+[899.160s] [ 96%] Built target test_action_navigate_through_poses_action
+[899.220s] [ 97%] [32mBuilding CXX object test/plugins/action/CMakeFiles/test_goal_checker_selector_node.dir/test_goal_checker_selector_node.cpp.o[0m
+[917.335s] [ 97%] [32m[1mLinking CXX executable test_goal_checker_selector_node[0m
+[917.887s] [ 97%] Built target test_goal_checker_selector_node
+[917.966s] [ 98%] [32mBuilding CXX object test/plugins/action/CMakeFiles/test_smoother_selector_node.dir/test_smoother_selector_node.cpp.o[0m
+[935.741s] [ 98%] [32m[1mLinking CXX executable test_smoother_selector_node[0m
+[936.283s] [ 98%] Built target test_smoother_selector_node
+[936.351s] [ 99%] [32mBuilding CXX object test/plugins/action/CMakeFiles/test_controller_selector_node.dir/test_controller_selector_node.cpp.o[0m
+[936.358s] [100%] [32mBuilding CXX object test/plugins/action/CMakeFiles/test_planner_selector_node.dir/test_planner_selector_node.cpp.o[0m
+[955.255s] [100%] [32m[1mLinking CXX executable test_controller_selector_node[0m
+[955.701s] [100%] [32m[1mLinking CXX executable test_planner_selector_node[0m
+[955.939s] [100%] Built target test_controller_selector_node
+[956.249s] [100%] Built target test_planner_selector_node
+[956.334s] Invoked command in '/home/wheeltec/wheeltec_ros2/build/nav2_behavior_tree' returned '0': CMAKE_PREFIX_PATH=/home/wheeltec/wheeltec_ros2/install/nav2_util:/home/wheeltec/wheeltec_ros2/install/nav2_msgs:/home/wheeltec/wheeltec_ros2/install/nav2_common:/home/wheeltec/wheeltec_ros2/install/yesense_std_ros2:/home/wheeltec/wheeltec_ros2/install/yesense_interface:/home/wheeltec/wheeltec_ros2/install/wheeltec_slam_toolbox:/home/wheeltec/wheeltec_ros2/install/wheeltec_rviz2:/home/wheeltec/wheeltec_ros2/install/wheeltec_rrt_msg:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_urdf:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rtab:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt:/home/wheeltec/wheeltec_ros2/install/turn_on_wheeltec_robot:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_msg:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_kcf:/home/wheeltec/wheeltec_ros2/install/wheeltec_path_follow:/home/wheeltec/wheeltec_ros2/install/wheeltec_nav2:/home/wheeltec/wheeltec_ros2/install/wheeltec_multi:/home/wheeltec/wheeltec_ros2/install/wheeltec_mic_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_mic_msg:/home/wheeltec/wheeltec_ros2/install/wheeltec_joy:/home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver:/home/wheeltec/wheeltec_ros2/install/wheeltec_cartographer:/home/wheeltec/wheeltec_ros2/install/wheeltec_aiui:/home/wheeltec/wheeltec_ros2/install/web_video_server:/home/wheeltec/wheeltec_ros2/install/usb_cam:/home/wheeltec/wheeltec_ros2/install/ublox:/home/wheeltec/wheeltec_ros2/install/ublox_gps:/home/wheeltec/wheeltec_ros2/install/ublox_msgs:/home/wheeltec/wheeltec_ros2/install/ublox_serialization:/home/wheeltec/wheeltec_ros2/install/tts:/home/wheeltec/wheeltec_ros2/install/slam_gmapping:/home/wheeltec/wheeltec_ros2/install/bodyreader:/home/wheeltec/wheeltec_ros2/install/serial:/home/wheeltec/wheeltec_ros2/install/qt_ros_test:/home/wheeltec/wheeltec_ros2/install/orb_slam2_ros:/home/wheeltec/wheeltec_ros2/install/openslam_gmapping:/home/wheeltec/wheeltec_ros2/install/ollama_ros_msgs:/home/wheeltec/wheeltec_ros2/install/nmea_msgs:/home/wheeltec/wheeltec_ros2/install/nav2_bringup:/home/wheeltec/wheeltec_ros2/install/navigation2:/home/wheeltec/wheeltec_ros2/install/nav2_smoother:/home/wheeltec/wheeltec_ros2/install/nav2_dwb_controller:/home/wheeltec/wheeltec_ros2/install/nav2_controller:/home/wheeltec/wheeltec_ros2/install/dwb_plugins:/home/wheeltec/wheeltec_ros2/install/dwb_critics:/home/wheeltec/wheeltec_ros2/install/dwb_core:/home/wheeltec/wheeltec_ros2/install/nav_2d_utils:/home/wheeltec/wheeltec_ros2/install/dwb_msgs:/home/wheeltec/wheeltec_ros2/install/nav_2d_msgs:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_follower:/home/wheeltec/wheeltec_ros2/install/nav2_theta_star_planner:/home/wheeltec/wheeltec_ros2/install/nav2_smac_planner:/home/wheeltec/wheeltec_ros2/install/nav2_rotation_shim_controller:/home/wheeltec/wheeltec_ros2/install/nav2_regulated_pure_pursuit_controller:/home/wheeltec/wheeltec_ros2/install/nav2_planner:/home/wheeltec/wheeltec_ros2/install/nav2_navfn_planner:/home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller:/home/wheeltec/wheeltec_ros2/install/nav2_constrained_smoother:/home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator:/home/wheeltec/wheeltec_ros2/install/nav2_behaviors:/home/wheeltec/wheeltec_ros2/install/nav2_core:/home/wheeltec/wheeltec_ros2/install/nav2_collision_monitor:/home/wheeltec/wheeltec_ros2/install/costmap_queue:/home/wheeltec/wheeltec_ros2/install/nav2_costmap_2d:/home/wheeltec/wheeltec_ros2/install/nav2_voxel_grid:/home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother:/home/wheeltec/wheeltec_ros2/install/nav2_rviz_plugins:/home/wheeltec/wheeltec_ros2/install/nav2_map_server:/home/wheeltec/wheeltec_ros2/install/nav2_lifecycle_manager:/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree:/home/wheeltec/wheeltec_ros2/install/nav2_amcl:/home/wheeltec/wheeltec_ros2/install/lslidar_driver:/home/wheeltec/wheeltec_ros2/install/lslidar_msgs:/home/wheeltec/wheeltec_ros2/install/ldlidar_stl_ros2:/home/wheeltec/wheeltec_ros2/install/ldlidar_sl_ros2:/home/wheeltec/wheeltec_ros2/install/bodyreader_msg:/home/wheeltec/wheeltec_ros2/install/astra_camera:/home/wheeltec/wheeltec_ros2/install/astra_camera_msgs:/home/wheeltec/wheeltec_ros2/install/aruco_ros:/home/wheeltec/wheeltec_ros2/install/aruco_msgs:/home/wheeltec/wheeltec_ros2/install/aruco:/home/wheeltec/wheeltec_ros2/install/ackermann_msgs:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble LD_LIBRARY_PATH=/home/wheeltec/wheeltec_ros2/install/nav2_util/lib:/home/wheeltec/wheeltec_ros2/install/nav2_msgs/lib:/usr/lib/aarch64-linux-gnu:/home/wheeltec/wheeltec_ros2/install/yesense_interface/lib:/home/wheeltec/wheeltec_ros2/install/wheeltec_rrt_msg/lib:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/lib:/home/wheeltec/wheeltec_ros2/install/turn_on_wheeltec_robot/lib:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_msg/lib:/home/wheeltec/wheeltec_ros2/install/wheeltec_mic_msg/lib:/home/wheeltec/wheeltec_ros2/install/usb_cam/lib:/home/wheeltec/wheeltec_ros2/install/ublox_gps/lib:/home/wheeltec/wheeltec_ros2/install/ublox_msgs/lib:/home/wheeltec/wheeltec_ros2/install/serial/lib:/home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/lib:/home/wheeltec/wheeltec_ros2/install/openslam_gmapping/lib:/home/wheeltec/wheeltec_ros2/install/ollama_ros_msgs/lib:/home/wheeltec/wheeltec_ros2/install/nmea_msgs/lib:/home/wheeltec/wheeltec_ros2/install/nav2_smoother/lib:/home/wheeltec/wheeltec_ros2/install/nav2_controller/lib:/home/wheeltec/wheeltec_ros2/install/dwb_plugins/lib:/home/wheeltec/wheeltec_ros2/install/dwb_critics/lib:/home/wheeltec/wheeltec_ros2/install/dwb_core/lib:/home/wheeltec/wheeltec_ros2/install/nav_2d_utils/lib:/home/wheeltec/wheeltec_ros2/install/dwb_msgs/lib:/home/wheeltec/wheeltec_ros2/install/nav_2d_msgs/lib:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_follower/lib:/home/wheeltec/wheeltec_ros2/install/nav2_theta_star_planner/lib:/home/wheeltec/wheeltec_ros2/install/nav2_smac_planner/lib:/home/wheeltec/wheeltec_ros2/install/nav2_rotation_shim_controller/lib:/home/wheeltec/wheeltec_ros2/install/nav2_regulated_pure_pursuit_controller/lib:/home/wheeltec/wheeltec_ros2/install/nav2_planner/lib:/home/wheeltec/wheeltec_ros2/install/nav2_navfn_planner/lib:/home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/lib:/home/wheeltec/wheeltec_ros2/install/nav2_constrained_smoother/lib:/home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/lib:/home/wheeltec/wheeltec_ros2/install/nav2_behaviors/lib:/home/wheeltec/wheeltec_ros2/install/nav2_collision_monitor/lib:/home/wheeltec/wheeltec_ros2/install/costmap_queue/lib:/home/wheeltec/wheeltec_ros2/install/nav2_costmap_2d/lib:/home/wheeltec/wheeltec_ros2/install/nav2_voxel_grid/lib:/home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother/lib:/home/wheeltec/wheeltec_ros2/install/nav2_rviz_plugins/lib:/home/wheeltec/wheeltec_ros2/install/nav2_map_server/lib:/home/wheeltec/wheeltec_ros2/install/nav2_lifecycle_manager/lib:/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib:/home/wheeltec/wheeltec_ros2/install/nav2_amcl/lib:/home/wheeltec/wheeltec_ros2/install/lslidar_msgs/lib:/home/wheeltec/wheeltec_ros2/install/bodyreader_msg/lib:/home/wheeltec/wheeltec_ros2/install/astra_camera/lib:/home/wheeltec/wheeltec_ros2/install/astra_camera_msgs/lib:/home/wheeltec/wheeltec_ros2/install/aruco_ros/lib:/home/wheeltec/wheeltec_ros2/install/aruco_msgs/lib:/home/wheeltec/wheeltec_ros2/install/aruco/lib:/home/wheeltec/wheeltec_ros2/install/ackermann_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/wheeltec/wheeltec_ros2/build/nav2_behavior_tree -- -j6 -l6
+[956.353s] Invoking command in '/home/wheeltec/wheeltec_ros2/build/nav2_behavior_tree': CMAKE_PREFIX_PATH=/home/wheeltec/wheeltec_ros2/install/nav2_util:/home/wheeltec/wheeltec_ros2/install/nav2_msgs:/home/wheeltec/wheeltec_ros2/install/nav2_common:/home/wheeltec/wheeltec_ros2/install/yesense_std_ros2:/home/wheeltec/wheeltec_ros2/install/yesense_interface:/home/wheeltec/wheeltec_ros2/install/wheeltec_slam_toolbox:/home/wheeltec/wheeltec_ros2/install/wheeltec_rviz2:/home/wheeltec/wheeltec_ros2/install/wheeltec_rrt_msg:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_urdf:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rtab:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt:/home/wheeltec/wheeltec_ros2/install/turn_on_wheeltec_robot:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_msg:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_kcf:/home/wheeltec/wheeltec_ros2/install/wheeltec_path_follow:/home/wheeltec/wheeltec_ros2/install/wheeltec_nav2:/home/wheeltec/wheeltec_ros2/install/wheeltec_multi:/home/wheeltec/wheeltec_ros2/install/wheeltec_mic_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_mic_msg:/home/wheeltec/wheeltec_ros2/install/wheeltec_joy:/home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver:/home/wheeltec/wheeltec_ros2/install/wheeltec_cartographer:/home/wheeltec/wheeltec_ros2/install/wheeltec_aiui:/home/wheeltec/wheeltec_ros2/install/web_video_server:/home/wheeltec/wheeltec_ros2/install/usb_cam:/home/wheeltec/wheeltec_ros2/install/ublox:/home/wheeltec/wheeltec_ros2/install/ublox_gps:/home/wheeltec/wheeltec_ros2/install/ublox_msgs:/home/wheeltec/wheeltec_ros2/install/ublox_serialization:/home/wheeltec/wheeltec_ros2/install/tts:/home/wheeltec/wheeltec_ros2/install/slam_gmapping:/home/wheeltec/wheeltec_ros2/install/bodyreader:/home/wheeltec/wheeltec_ros2/install/serial:/home/wheeltec/wheeltec_ros2/install/qt_ros_test:/home/wheeltec/wheeltec_ros2/install/orb_slam2_ros:/home/wheeltec/wheeltec_ros2/install/openslam_gmapping:/home/wheeltec/wheeltec_ros2/install/ollama_ros_msgs:/home/wheeltec/wheeltec_ros2/install/nmea_msgs:/home/wheeltec/wheeltec_ros2/install/nav2_bringup:/home/wheeltec/wheeltec_ros2/install/navigation2:/home/wheeltec/wheeltec_ros2/install/nav2_smoother:/home/wheeltec/wheeltec_ros2/install/nav2_dwb_controller:/home/wheeltec/wheeltec_ros2/install/nav2_controller:/home/wheeltec/wheeltec_ros2/install/dwb_plugins:/home/wheeltec/wheeltec_ros2/install/dwb_critics:/home/wheeltec/wheeltec_ros2/install/dwb_core:/home/wheeltec/wheeltec_ros2/install/nav_2d_utils:/home/wheeltec/wheeltec_ros2/install/dwb_msgs:/home/wheeltec/wheeltec_ros2/install/nav_2d_msgs:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_follower:/home/wheeltec/wheeltec_ros2/install/nav2_theta_star_planner:/home/wheeltec/wheeltec_ros2/install/nav2_smac_planner:/home/wheeltec/wheeltec_ros2/install/nav2_rotation_shim_controller:/home/wheeltec/wheeltec_ros2/install/nav2_regulated_pure_pursuit_controller:/home/wheeltec/wheeltec_ros2/install/nav2_planner:/home/wheeltec/wheeltec_ros2/install/nav2_navfn_planner:/home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller:/home/wheeltec/wheeltec_ros2/install/nav2_constrained_smoother:/home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator:/home/wheeltec/wheeltec_ros2/install/nav2_behaviors:/home/wheeltec/wheeltec_ros2/install/nav2_core:/home/wheeltec/wheeltec_ros2/install/nav2_collision_monitor:/home/wheeltec/wheeltec_ros2/install/costmap_queue:/home/wheeltec/wheeltec_ros2/install/nav2_costmap_2d:/home/wheeltec/wheeltec_ros2/install/nav2_voxel_grid:/home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother:/home/wheeltec/wheeltec_ros2/install/nav2_rviz_plugins:/home/wheeltec/wheeltec_ros2/install/nav2_map_server:/home/wheeltec/wheeltec_ros2/install/nav2_lifecycle_manager:/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree:/home/wheeltec/wheeltec_ros2/install/nav2_amcl:/home/wheeltec/wheeltec_ros2/install/lslidar_driver:/home/wheeltec/wheeltec_ros2/install/lslidar_msgs:/home/wheeltec/wheeltec_ros2/install/ldlidar_stl_ros2:/home/wheeltec/wheeltec_ros2/install/ldlidar_sl_ros2:/home/wheeltec/wheeltec_ros2/install/bodyreader_msg:/home/wheeltec/wheeltec_ros2/install/astra_camera:/home/wheeltec/wheeltec_ros2/install/astra_camera_msgs:/home/wheeltec/wheeltec_ros2/install/aruco_ros:/home/wheeltec/wheeltec_ros2/install/aruco_msgs:/home/wheeltec/wheeltec_ros2/install/aruco:/home/wheeltec/wheeltec_ros2/install/ackermann_msgs:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble LD_LIBRARY_PATH=/home/wheeltec/wheeltec_ros2/install/nav2_util/lib:/home/wheeltec/wheeltec_ros2/install/nav2_msgs/lib:/usr/lib/aarch64-linux-gnu:/home/wheeltec/wheeltec_ros2/install/yesense_interface/lib:/home/wheeltec/wheeltec_ros2/install/wheeltec_rrt_msg/lib:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/lib:/home/wheeltec/wheeltec_ros2/install/turn_on_wheeltec_robot/lib:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_msg/lib:/home/wheeltec/wheeltec_ros2/install/wheeltec_mic_msg/lib:/home/wheeltec/wheeltec_ros2/install/usb_cam/lib:/home/wheeltec/wheeltec_ros2/install/ublox_gps/lib:/home/wheeltec/wheeltec_ros2/install/ublox_msgs/lib:/home/wheeltec/wheeltec_ros2/install/serial/lib:/home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/lib:/home/wheeltec/wheeltec_ros2/install/openslam_gmapping/lib:/home/wheeltec/wheeltec_ros2/install/ollama_ros_msgs/lib:/home/wheeltec/wheeltec_ros2/install/nmea_msgs/lib:/home/wheeltec/wheeltec_ros2/install/nav2_smoother/lib:/home/wheeltec/wheeltec_ros2/install/nav2_controller/lib:/home/wheeltec/wheeltec_ros2/install/dwb_plugins/lib:/home/wheeltec/wheeltec_ros2/install/dwb_critics/lib:/home/wheeltec/wheeltec_ros2/install/dwb_core/lib:/home/wheeltec/wheeltec_ros2/install/nav_2d_utils/lib:/home/wheeltec/wheeltec_ros2/install/dwb_msgs/lib:/home/wheeltec/wheeltec_ros2/install/nav_2d_msgs/lib:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_follower/lib:/home/wheeltec/wheeltec_ros2/install/nav2_theta_star_planner/lib:/home/wheeltec/wheeltec_ros2/install/nav2_smac_planner/lib:/home/wheeltec/wheeltec_ros2/install/nav2_rotation_shim_controller/lib:/home/wheeltec/wheeltec_ros2/install/nav2_regulated_pure_pursuit_controller/lib:/home/wheeltec/wheeltec_ros2/install/nav2_planner/lib:/home/wheeltec/wheeltec_ros2/install/nav2_navfn_planner/lib:/home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/lib:/home/wheeltec/wheeltec_ros2/install/nav2_constrained_smoother/lib:/home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/lib:/home/wheeltec/wheeltec_ros2/install/nav2_behaviors/lib:/home/wheeltec/wheeltec_ros2/install/nav2_collision_monitor/lib:/home/wheeltec/wheeltec_ros2/install/costmap_queue/lib:/home/wheeltec/wheeltec_ros2/install/nav2_costmap_2d/lib:/home/wheeltec/wheeltec_ros2/install/nav2_voxel_grid/lib:/home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother/lib:/home/wheeltec/wheeltec_ros2/install/nav2_rviz_plugins/lib:/home/wheeltec/wheeltec_ros2/install/nav2_map_server/lib:/home/wheeltec/wheeltec_ros2/install/nav2_lifecycle_manager/lib:/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib:/home/wheeltec/wheeltec_ros2/install/nav2_amcl/lib:/home/wheeltec/wheeltec_ros2/install/lslidar_msgs/lib:/home/wheeltec/wheeltec_ros2/install/bodyreader_msg/lib:/home/wheeltec/wheeltec_ros2/install/astra_camera/lib:/home/wheeltec/wheeltec_ros2/install/astra_camera_msgs/lib:/home/wheeltec/wheeltec_ros2/install/aruco_ros/lib:/home/wheeltec/wheeltec_ros2/install/aruco_msgs/lib:/home/wheeltec/wheeltec_ros2/install/aruco/lib:/home/wheeltec/wheeltec_ros2/install/ackermann_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/wheeltec/wheeltec_ros2/build/nav2_behavior_tree
+[956.371s] -- Install configuration: "Release"
+[956.372s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_behavior_tree.so
+[956.374s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_behavior_tree.so" to ""
+[956.374s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_compute_path_to_pose_action_bt_node.so
+[956.376s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_compute_path_to_pose_action_bt_node.so" to ""
+[956.376s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_compute_path_through_poses_action_bt_node.so
+[956.378s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_compute_path_through_poses_action_bt_node.so" to ""
+[956.378s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_controller_cancel_bt_node.so
+[956.380s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_controller_cancel_bt_node.so" to ""
+[956.380s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_wait_cancel_bt_node.so
+[956.382s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_wait_cancel_bt_node.so" to ""
+[956.382s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_spin_cancel_bt_node.so
+[956.384s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_spin_cancel_bt_node.so" to ""
+[956.384s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_back_up_cancel_bt_node.so
+[956.386s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_back_up_cancel_bt_node.so" to ""
+[956.386s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_assisted_teleop_cancel_bt_node.so
+[956.388s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_assisted_teleop_cancel_bt_node.so" to ""
+[956.388s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_drive_on_heading_cancel_bt_node.so
+[956.390s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_drive_on_heading_cancel_bt_node.so" to ""
+[956.390s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_smooth_path_action_bt_node.so
+[956.392s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_smooth_path_action_bt_node.so" to ""
+[956.392s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_follow_path_action_bt_node.so
+[956.394s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_follow_path_action_bt_node.so" to ""
+[956.394s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_back_up_action_bt_node.so
+[956.396s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_back_up_action_bt_node.so" to ""
+[956.397s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_drive_on_heading_bt_node.so
+[956.399s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_drive_on_heading_bt_node.so" to ""
+[956.399s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_spin_action_bt_node.so
+[956.402s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_spin_action_bt_node.so" to ""
+[956.402s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_wait_action_bt_node.so
+[956.403s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_wait_action_bt_node.so" to ""
+[956.404s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_assisted_teleop_action_bt_node.so
+[956.406s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_assisted_teleop_action_bt_node.so" to ""
+[956.406s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_clear_costmap_service_bt_node.so
+[956.408s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_clear_costmap_service_bt_node.so" to ""
+[956.408s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_is_stuck_condition_bt_node.so
+[956.411s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_is_stuck_condition_bt_node.so" to ""
+[956.412s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_transform_available_condition_bt_node.so
+[956.413s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_transform_available_condition_bt_node.so" to ""
+[956.413s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_goal_reached_condition_bt_node.so
+[956.414s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_goal_reached_condition_bt_node.so" to ""
+[956.415s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_globally_updated_goal_condition_bt_node.so
+[956.416s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_globally_updated_goal_condition_bt_node.so" to ""
+[956.416s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_goal_updated_condition_bt_node.so
+[956.417s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_goal_updated_condition_bt_node.so" to ""
+[956.417s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_is_path_valid_condition_bt_node.so
+[956.419s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_is_path_valid_condition_bt_node.so" to ""
+[956.419s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_time_expired_condition_bt_node.so
+[956.421s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_time_expired_condition_bt_node.so" to ""
+[956.421s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_path_expiring_timer_condition.so
+[956.422s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_path_expiring_timer_condition.so" to ""
+[956.422s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_distance_traveled_condition_bt_node.so
+[956.423s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_distance_traveled_condition_bt_node.so" to ""
+[956.423s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_initial_pose_received_condition_bt_node.so
+[956.424s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_initial_pose_received_condition_bt_node.so" to ""
+[956.425s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_is_battery_low_condition_bt_node.so
+[956.428s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_is_battery_low_condition_bt_node.so" to ""
+[956.428s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_reinitialize_global_localization_service_bt_node.so
+[956.430s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_reinitialize_global_localization_service_bt_node.so" to ""
+[956.430s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_rate_controller_bt_node.so
+[956.431s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_rate_controller_bt_node.so" to ""
+[956.431s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_distance_controller_bt_node.so
+[956.433s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_distance_controller_bt_node.so" to ""
+[956.433s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_speed_controller_bt_node.so
+[956.434s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_speed_controller_bt_node.so" to ""
+[956.434s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_truncate_path_action_bt_node.so
+[956.436s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_truncate_path_action_bt_node.so" to ""
+[956.436s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_truncate_path_local_action_bt_node.so
+[956.437s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_truncate_path_local_action_bt_node.so" to ""
+[956.438s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_goal_updater_node_bt_node.so
+[956.441s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_goal_updater_node_bt_node.so" to ""
+[956.441s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_path_longer_on_approach_bt_node.so
+[956.442s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_path_longer_on_approach_bt_node.so" to ""
+[956.442s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_recovery_node_bt_node.so
+[956.444s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_recovery_node_bt_node.so" to ""
+[956.444s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_navigate_to_pose_action_bt_node.so
+[956.446s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_navigate_to_pose_action_bt_node.so" to ""
+[956.446s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_navigate_through_poses_action_bt_node.so
+[956.448s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_navigate_through_poses_action_bt_node.so" to ""
+[956.448s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_remove_passed_goals_action_bt_node.so
+[956.450s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_remove_passed_goals_action_bt_node.so" to ""
+[956.450s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_pipeline_sequence_bt_node.so
+[956.451s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_pipeline_sequence_bt_node.so" to ""
+[956.451s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_round_robin_node_bt_node.so
+[956.452s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_round_robin_node_bt_node.so" to ""
+[956.452s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_single_trigger_bt_node.so
+[956.453s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_single_trigger_bt_node.so" to ""
+[956.453s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_planner_selector_bt_node.so
+[956.456s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_planner_selector_bt_node.so" to ""
+[956.457s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_controller_selector_bt_node.so
+[956.461s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_controller_selector_bt_node.so" to ""
+[956.461s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_smoother_selector_bt_node.so
+[956.464s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_smoother_selector_bt_node.so" to ""
+[956.464s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_goal_checker_selector_bt_node.so
+[956.467s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_goal_checker_selector_bt_node.so" to ""
+[956.467s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_goal_updated_controller_bt_node.so
+[956.468s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib/libnav2_goal_updated_controller_bt_node.so" to ""
+[956.469s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include/
+[956.469s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree
+[956.469s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/bt_action_node.hpp
+[956.470s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/bt_action_server_impl.hpp
+[956.470s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins
+[956.471s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/condition
+[956.471s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/condition/is_stuck_condition.hpp
+[956.471s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/condition/path_expiring_timer_condition.hpp
+[956.471s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/condition/distance_traveled_condition.hpp
+[956.472s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/condition/time_expired_condition.hpp
+[956.472s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/condition/transform_available_condition.hpp
+[956.473s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/condition/is_battery_low_condition.hpp
+[956.473s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/condition/globally_updated_goal_condition.hpp
+[956.473s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/condition/initial_pose_received_condition.hpp
+[956.474s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/condition/goal_reached_condition.hpp
+[956.474s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/condition/goal_updated_condition.hpp
+[956.474s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/condition/is_path_valid_condition.hpp
+[956.475s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/decorator
+[956.475s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/decorator/path_longer_on_approach.hpp
+[956.475s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/decorator/goal_updater_node.hpp
+[956.476s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/decorator/single_trigger_node.hpp
+[956.476s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/decorator/rate_controller.hpp
+[956.476s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/decorator/goal_updated_controller.hpp
+[956.477s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/decorator/distance_controller.hpp
+[956.477s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/decorator/speed_controller.hpp
+[956.477s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action
+[956.478s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/back_up_cancel_node.hpp
+[956.478s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/reinitialize_global_localization_service.hpp
+[956.478s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/back_up_action.hpp
+[956.479s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/clear_costmap_service.hpp
+[956.479s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/navigate_through_poses_action.hpp
+[956.479s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/smoother_selector_node.hpp
+[956.480s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/assisted_teleop_action.hpp
+[956.480s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/drive_on_heading_cancel_node.hpp
+[956.480s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/goal_checker_selector_node.hpp
+[956.481s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/controller_selector_node.hpp
+[956.481s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/drive_on_heading_action.hpp
+[956.481s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/spin_action.hpp
+[956.481s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/follow_path_action.hpp
+[956.482s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/compute_path_to_pose_action.hpp
+[956.482s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/smooth_path_action.hpp
+[956.482s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/spin_cancel_node.hpp
+[956.483s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/truncate_path_action.hpp
+[956.483s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/wait_action.hpp
+[956.483s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/navigate_to_pose_action.hpp
+[956.484s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/controller_cancel_node.hpp
+[956.484s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/assisted_teleop_cancel_node.hpp
+[956.484s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/remove_passed_goals_action.hpp
+[956.485s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/truncate_path_local_action.hpp
+[956.485s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/compute_path_through_poses_action.hpp
+[956.485s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/wait_cancel_node.hpp
+[956.486s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/planner_selector_node.hpp
+[956.486s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/control
+[956.486s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/control/pipeline_sequence.hpp
+[956.487s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/control/round_robin_node.hpp
+[956.487s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/control/recovery_node.hpp
+[956.487s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/bt_service_node.hpp
+[956.488s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/bt_action_server.hpp
+[956.488s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/bt_cancel_action_node.hpp
+[956.489s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/behavior_tree_engine.hpp
+[956.489s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/bt_conversions.hpp
+[956.489s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/include//nav2_behavior_tree/ros_topic_logger.hpp
+[956.490s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/share/nav2_behavior_tree/nav2_tree_nodes.xml
+[956.491s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/share/nav2_behavior_tree/environment/library_path.sh
+[956.492s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/share/nav2_behavior_tree/environment/library_path.dsv
+[956.494s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/share/ament_index/resource_index/package_run_dependencies/nav2_behavior_tree
+[956.494s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/share/ament_index/resource_index/parent_prefix_path/nav2_behavior_tree
+[956.497s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/share/nav2_behavior_tree/environment/ament_prefix_path.sh
+[956.497s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/share/nav2_behavior_tree/environment/ament_prefix_path.dsv
+[956.497s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/share/nav2_behavior_tree/environment/path.sh
+[956.498s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/share/nav2_behavior_tree/environment/path.dsv
+[956.498s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/share/nav2_behavior_tree/local_setup.bash
+[956.499s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/share/nav2_behavior_tree/local_setup.sh
+[956.499s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/share/nav2_behavior_tree/local_setup.zsh
+[956.499s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/share/nav2_behavior_tree/local_setup.dsv
+[956.500s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/share/nav2_behavior_tree/package.dsv
+[956.501s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/share/ament_index/resource_index/packages/nav2_behavior_tree
+[956.501s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/share/nav2_behavior_tree/cmake/ament_cmake_export_include_directories-extras.cmake
+[956.502s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/share/nav2_behavior_tree/cmake/ament_cmake_export_libraries-extras.cmake
+[956.502s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/share/nav2_behavior_tree/cmake/ament_cmake_export_dependencies-extras.cmake
+[956.503s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/share/nav2_behavior_tree/cmake/nav2_behavior_treeConfig.cmake
+[956.503s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/share/nav2_behavior_tree/cmake/nav2_behavior_treeConfig-version.cmake
+[956.503s] -- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/share/nav2_behavior_tree/package.xml
+[956.517s] Invoked command in '/home/wheeltec/wheeltec_ros2/build/nav2_behavior_tree' returned '0': CMAKE_PREFIX_PATH=/home/wheeltec/wheeltec_ros2/install/nav2_util:/home/wheeltec/wheeltec_ros2/install/nav2_msgs:/home/wheeltec/wheeltec_ros2/install/nav2_common:/home/wheeltec/wheeltec_ros2/install/yesense_std_ros2:/home/wheeltec/wheeltec_ros2/install/yesense_interface:/home/wheeltec/wheeltec_ros2/install/wheeltec_slam_toolbox:/home/wheeltec/wheeltec_ros2/install/wheeltec_rviz2:/home/wheeltec/wheeltec_ros2/install/wheeltec_rrt_msg:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_urdf:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rtab:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt:/home/wheeltec/wheeltec_ros2/install/turn_on_wheeltec_robot:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_msg:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_kcf:/home/wheeltec/wheeltec_ros2/install/wheeltec_path_follow:/home/wheeltec/wheeltec_ros2/install/wheeltec_nav2:/home/wheeltec/wheeltec_ros2/install/wheeltec_multi:/home/wheeltec/wheeltec_ros2/install/wheeltec_mic_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_mic_msg:/home/wheeltec/wheeltec_ros2/install/wheeltec_joy:/home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver:/home/wheeltec/wheeltec_ros2/install/wheeltec_cartographer:/home/wheeltec/wheeltec_ros2/install/wheeltec_aiui:/home/wheeltec/wheeltec_ros2/install/web_video_server:/home/wheeltec/wheeltec_ros2/install/usb_cam:/home/wheeltec/wheeltec_ros2/install/ublox:/home/wheeltec/wheeltec_ros2/install/ublox_gps:/home/wheeltec/wheeltec_ros2/install/ublox_msgs:/home/wheeltec/wheeltec_ros2/install/ublox_serialization:/home/wheeltec/wheeltec_ros2/install/tts:/home/wheeltec/wheeltec_ros2/install/slam_gmapping:/home/wheeltec/wheeltec_ros2/install/bodyreader:/home/wheeltec/wheeltec_ros2/install/serial:/home/wheeltec/wheeltec_ros2/install/qt_ros_test:/home/wheeltec/wheeltec_ros2/install/orb_slam2_ros:/home/wheeltec/wheeltec_ros2/install/openslam_gmapping:/home/wheeltec/wheeltec_ros2/install/ollama_ros_msgs:/home/wheeltec/wheeltec_ros2/install/nmea_msgs:/home/wheeltec/wheeltec_ros2/install/nav2_bringup:/home/wheeltec/wheeltec_ros2/install/navigation2:/home/wheeltec/wheeltec_ros2/install/nav2_smoother:/home/wheeltec/wheeltec_ros2/install/nav2_dwb_controller:/home/wheeltec/wheeltec_ros2/install/nav2_controller:/home/wheeltec/wheeltec_ros2/install/dwb_plugins:/home/wheeltec/wheeltec_ros2/install/dwb_critics:/home/wheeltec/wheeltec_ros2/install/dwb_core:/home/wheeltec/wheeltec_ros2/install/nav_2d_utils:/home/wheeltec/wheeltec_ros2/install/dwb_msgs:/home/wheeltec/wheeltec_ros2/install/nav_2d_msgs:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_follower:/home/wheeltec/wheeltec_ros2/install/nav2_theta_star_planner:/home/wheeltec/wheeltec_ros2/install/nav2_smac_planner:/home/wheeltec/wheeltec_ros2/install/nav2_rotation_shim_controller:/home/wheeltec/wheeltec_ros2/install/nav2_regulated_pure_pursuit_controller:/home/wheeltec/wheeltec_ros2/install/nav2_planner:/home/wheeltec/wheeltec_ros2/install/nav2_navfn_planner:/home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller:/home/wheeltec/wheeltec_ros2/install/nav2_constrained_smoother:/home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator:/home/wheeltec/wheeltec_ros2/install/nav2_behaviors:/home/wheeltec/wheeltec_ros2/install/nav2_core:/home/wheeltec/wheeltec_ros2/install/nav2_collision_monitor:/home/wheeltec/wheeltec_ros2/install/costmap_queue:/home/wheeltec/wheeltec_ros2/install/nav2_costmap_2d:/home/wheeltec/wheeltec_ros2/install/nav2_voxel_grid:/home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother:/home/wheeltec/wheeltec_ros2/install/nav2_rviz_plugins:/home/wheeltec/wheeltec_ros2/install/nav2_map_server:/home/wheeltec/wheeltec_ros2/install/nav2_lifecycle_manager:/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree:/home/wheeltec/wheeltec_ros2/install/nav2_amcl:/home/wheeltec/wheeltec_ros2/install/lslidar_driver:/home/wheeltec/wheeltec_ros2/install/lslidar_msgs:/home/wheeltec/wheeltec_ros2/install/ldlidar_stl_ros2:/home/wheeltec/wheeltec_ros2/install/ldlidar_sl_ros2:/home/wheeltec/wheeltec_ros2/install/bodyreader_msg:/home/wheeltec/wheeltec_ros2/install/astra_camera:/home/wheeltec/wheeltec_ros2/install/astra_camera_msgs:/home/wheeltec/wheeltec_ros2/install/aruco_ros:/home/wheeltec/wheeltec_ros2/install/aruco_msgs:/home/wheeltec/wheeltec_ros2/install/aruco:/home/wheeltec/wheeltec_ros2/install/ackermann_msgs:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble LD_LIBRARY_PATH=/home/wheeltec/wheeltec_ros2/install/nav2_util/lib:/home/wheeltec/wheeltec_ros2/install/nav2_msgs/lib:/usr/lib/aarch64-linux-gnu:/home/wheeltec/wheeltec_ros2/install/yesense_interface/lib:/home/wheeltec/wheeltec_ros2/install/wheeltec_rrt_msg/lib:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/lib:/home/wheeltec/wheeltec_ros2/install/turn_on_wheeltec_robot/lib:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_msg/lib:/home/wheeltec/wheeltec_ros2/install/wheeltec_mic_msg/lib:/home/wheeltec/wheeltec_ros2/install/usb_cam/lib:/home/wheeltec/wheeltec_ros2/install/ublox_gps/lib:/home/wheeltec/wheeltec_ros2/install/ublox_msgs/lib:/home/wheeltec/wheeltec_ros2/install/serial/lib:/home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/lib:/home/wheeltec/wheeltec_ros2/install/openslam_gmapping/lib:/home/wheeltec/wheeltec_ros2/install/ollama_ros_msgs/lib:/home/wheeltec/wheeltec_ros2/install/nmea_msgs/lib:/home/wheeltec/wheeltec_ros2/install/nav2_smoother/lib:/home/wheeltec/wheeltec_ros2/install/nav2_controller/lib:/home/wheeltec/wheeltec_ros2/install/dwb_plugins/lib:/home/wheeltec/wheeltec_ros2/install/dwb_critics/lib:/home/wheeltec/wheeltec_ros2/install/dwb_core/lib:/home/wheeltec/wheeltec_ros2/install/nav_2d_utils/lib:/home/wheeltec/wheeltec_ros2/install/dwb_msgs/lib:/home/wheeltec/wheeltec_ros2/install/nav_2d_msgs/lib:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_follower/lib:/home/wheeltec/wheeltec_ros2/install/nav2_theta_star_planner/lib:/home/wheeltec/wheeltec_ros2/install/nav2_smac_planner/lib:/home/wheeltec/wheeltec_ros2/install/nav2_rotation_shim_controller/lib:/home/wheeltec/wheeltec_ros2/install/nav2_regulated_pure_pursuit_controller/lib:/home/wheeltec/wheeltec_ros2/install/nav2_planner/lib:/home/wheeltec/wheeltec_ros2/install/nav2_navfn_planner/lib:/home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/lib:/home/wheeltec/wheeltec_ros2/install/nav2_constrained_smoother/lib:/home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/lib:/home/wheeltec/wheeltec_ros2/install/nav2_behaviors/lib:/home/wheeltec/wheeltec_ros2/install/nav2_collision_monitor/lib:/home/wheeltec/wheeltec_ros2/install/costmap_queue/lib:/home/wheeltec/wheeltec_ros2/install/nav2_costmap_2d/lib:/home/wheeltec/wheeltec_ros2/install/nav2_voxel_grid/lib:/home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother/lib:/home/wheeltec/wheeltec_ros2/install/nav2_rviz_plugins/lib:/home/wheeltec/wheeltec_ros2/install/nav2_map_server/lib:/home/wheeltec/wheeltec_ros2/install/nav2_lifecycle_manager/lib:/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib:/home/wheeltec/wheeltec_ros2/install/nav2_amcl/lib:/home/wheeltec/wheeltec_ros2/install/lslidar_msgs/lib:/home/wheeltec/wheeltec_ros2/install/bodyreader_msg/lib:/home/wheeltec/wheeltec_ros2/install/astra_camera/lib:/home/wheeltec/wheeltec_ros2/install/astra_camera_msgs/lib:/home/wheeltec/wheeltec_ros2/install/aruco_ros/lib:/home/wheeltec/wheeltec_ros2/install/aruco_msgs/lib:/home/wheeltec/wheeltec_ros2/install/aruco/lib:/home/wheeltec/wheeltec_ros2/install/ackermann_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/wheeltec/wheeltec_ros2/build/nav2_behavior_tree

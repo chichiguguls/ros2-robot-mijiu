@@ -1,0 +1,266 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Release-7cfa87d342b7fcf2e699.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						2,
+						3,
+						4,
+						5,
+						17
+					]
+				},
+				{
+					"build" : "test",
+					"childIndexes" : 
+					[
+						2
+					],
+					"jsonFile" : "directory-test-Release-451c0598f41488bb20b9.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "test",
+					"targetIndexes" : 
+					[
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16
+					]
+				},
+				{
+					"build" : "gtest",
+					"jsonFile" : "directory-gtest-Release-a2408fe1a73b92c5e636.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "/opt/ros/humble/src/gtest_vendor",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "nav2_smac_planner",
+					"targetIndexes" : 
+					[
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						2
+					],
+					"name" : "gtest",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 2,
+					"id" : "gtest::@0af4add9fe94340e763e",
+					"jsonFile" : "target-gtest-Release-95ce75ec7cd28f2862b0.json",
+					"name" : "gtest",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "gtest_main::@0af4add9fe94340e763e",
+					"jsonFile" : "target-gtest_main-Release-6c19b11fcd547336d213.json",
+					"name" : "gtest_main",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "nav2_smac_planner::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-nav2_smac_planner-Release-970d635ad1a99065bd04.json",
+					"name" : "nav2_smac_planner",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "nav2_smac_planner_2d::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-nav2_smac_planner_2d-Release-c5b0b687db12e0bbba36.json",
+					"name" : "nav2_smac_planner_2d",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "nav2_smac_planner_lattice::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-nav2_smac_planner_lattice-Release-19eb394e648bede0589c.json",
+					"name" : "nav2_smac_planner_lattice",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "nav2_smac_planner_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-nav2_smac_planner_uninstall-Release-d43eb8b9d484f8d3a175.json",
+					"name" : "nav2_smac_planner_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_a_star::@36f028580bb02cc8272a",
+					"jsonFile" : "target-test_a_star-Release-cd2d0196c0a8ccb26449.json",
+					"name" : "test_a_star",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_collision_checker::@36f028580bb02cc8272a",
+					"jsonFile" : "target-test_collision_checker-Release-a801faf6fe33b80e44ef.json",
+					"name" : "test_collision_checker",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_costmap_downsampler::@36f028580bb02cc8272a",
+					"jsonFile" : "target-test_costmap_downsampler-Release-6deb8561dff2d6cbcb47.json",
+					"name" : "test_costmap_downsampler",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_lattice_node::@36f028580bb02cc8272a",
+					"jsonFile" : "target-test_lattice_node-Release-c3f96a5f174ed9b87223.json",
+					"name" : "test_lattice_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_node2d::@36f028580bb02cc8272a",
+					"jsonFile" : "target-test_node2d-Release-d478b9b17a63ab4e4681.json",
+					"name" : "test_node2d",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_nodebasic::@36f028580bb02cc8272a",
+					"jsonFile" : "target-test_nodebasic-Release-94b89156eda02a81e565.json",
+					"name" : "test_nodebasic",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_nodehybrid::@36f028580bb02cc8272a",
+					"jsonFile" : "target-test_nodehybrid-Release-76285620c2945d1f8e8b.json",
+					"name" : "test_nodehybrid",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_smac_2d::@36f028580bb02cc8272a",
+					"jsonFile" : "target-test_smac_2d-Release-78d42d4df7cd9eaae6ac.json",
+					"name" : "test_smac_2d",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_smac_hybrid::@36f028580bb02cc8272a",
+					"jsonFile" : "target-test_smac_hybrid-Release-d6f5f123969bce922a76.json",
+					"name" : "test_smac_hybrid",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_smac_lattice::@36f028580bb02cc8272a",
+					"jsonFile" : "target-test_smac_lattice-Release-bdc3645f7b5677f321a6.json",
+					"name" : "test_smac_lattice",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_smoother::@36f028580bb02cc8272a",
+					"jsonFile" : "target-test_smoother-Release-f072bbbc32f0955d8f09.json",
+					"name" : "test_smoother",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-Release-def51c52b8d60bbc4b06.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/wheeltec/wheeltec_ros2/build/nav2_smac_planner",
+		"source" : "/home/wheeltec/wheeltec_ros2/src/navigation2-humble/nav2_smac_planner"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

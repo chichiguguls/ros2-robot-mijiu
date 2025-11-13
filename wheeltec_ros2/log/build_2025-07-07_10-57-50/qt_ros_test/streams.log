@@ -1,0 +1,26 @@
+[0.254s] Invoking command in '/home/wheeltec/wheeltec_ros2/build/qt_ros_test': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --build /home/wheeltec/wheeltec_ros2/build/qt_ros_test -- -j6 -l6
+[0.411s] [35m[1mConsolidate compiler generated dependencies of target qt_ros_test[0m
+[0.509s] [100%] Built target qt_ros_test
+[0.536s] Invoked command in '/home/wheeltec/wheeltec_ros2/build/qt_ros_test' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --build /home/wheeltec/wheeltec_ros2/build/qt_ros_test -- -j6 -l6
+[0.540s] Invoking command in '/home/wheeltec/wheeltec_ros2/build/qt_ros_test': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --install /home/wheeltec/wheeltec_ros2/build/qt_ros_test
+[0.564s] -- Install configuration: ""
+[0.565s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/qt_ros_test/lib/qt_ros_test/qt_ros_test
+[0.566s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/qt_ros_test/share/qt_ros_test/launch
+[0.566s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/qt_ros_test/share/qt_ros_test/launch/qt_ros_test.launch.py
+[0.566s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/qt_ros_test/share/qt_ros_test/launch/keyboard_camera.launch.py
+[0.567s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/qt_ros_test/share/ament_index/resource_index/package_run_dependencies/qt_ros_test
+[0.567s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/qt_ros_test/share/ament_index/resource_index/parent_prefix_path/qt_ros_test
+[0.567s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/qt_ros_test/share/qt_ros_test/environment/ament_prefix_path.sh
+[0.567s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/qt_ros_test/share/qt_ros_test/environment/ament_prefix_path.dsv
+[0.567s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/qt_ros_test/share/qt_ros_test/environment/path.sh
+[0.568s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/qt_ros_test/share/qt_ros_test/environment/path.dsv
+[0.568s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/qt_ros_test/share/qt_ros_test/local_setup.bash
+[0.568s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/qt_ros_test/share/qt_ros_test/local_setup.sh
+[0.568s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/qt_ros_test/share/qt_ros_test/local_setup.zsh
+[0.568s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/qt_ros_test/share/qt_ros_test/local_setup.dsv
+[0.568s] -- Installing: /home/wheeltec/wheeltec_ros2/install/qt_ros_test/share/qt_ros_test/package.dsv
+[0.569s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/qt_ros_test/share/ament_index/resource_index/packages/qt_ros_test
+[0.569s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/qt_ros_test/share/qt_ros_test/cmake/qt_ros_testConfig.cmake
+[0.570s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/qt_ros_test/share/qt_ros_test/cmake/qt_ros_testConfig-version.cmake
+[0.570s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/qt_ros_test/share/qt_ros_test/package.xml
+[0.576s] Invoked command in '/home/wheeltec/wheeltec_ros2/build/qt_ros_test' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --install /home/wheeltec/wheeltec_ros2/build/qt_ros_test

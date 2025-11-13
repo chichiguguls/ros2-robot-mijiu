@@ -1,0 +1,11 @@
+gmake[2]: *** [CMakeFiles/nav2_costmap_2d_core.dir/build.make:216: CMakeFiles/nav2_costmap_2d_core.dir/src/clear_costmap_service.cpp.o] Interrupt
+gmake[2]: *** [CMakeFiles/nav2_costmap_2d_core.dir/build.make:146: CMakeFiles/nav2_costmap_2d_core.dir/src/costmap_2d_publisher.cpp.o] Interrupt
+gmake[2]: *** [CMakeFiles/nav2_costmap_2d_core.dir/build.make:230: CMakeFiles/nav2_costmap_2d_core.dir/src/footprint_collision_checker.cpp.o] Interrupt
+gmake[2]: *** [CMakeFiles/nav2_costmap_2d_core.dir/build.make:244: CMakeFiles/nav2_costmap_2d_core.dir/plugins/costmap_filters/costmap_filter.cpp.o] Interrupt
+gmake[2]: *** wait: No child processes.  Stop.
+gmake[2]: *** Waiting for unfinished jobs....
+gmake[2]: *** wait: No child processes.  Stop.
+gmake[1]: *** wait: No child processes.  Stop.
+gmake[1]: *** Waiting for unfinished jobs....
+gmake[1]: *** wait: No child processes.  Stop.
+gmake: *** [Makefile:146: all] Error 2

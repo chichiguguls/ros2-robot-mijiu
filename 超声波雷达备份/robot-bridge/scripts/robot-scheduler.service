@@ -1,0 +1,15 @@
+[Unit]
+Description=Robot Bridge
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=robot
+WorkingDirectory=/opt/robot-bridge
+ExecStart=/usr/bin/python3 -m app.main
+Restart=always
+RestartSec=3
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,5 @@
+# WebSocket导航桥接节点 - Python依赖
+
+# WebSocket客户端库
+websockets>=10.0
+

@@ -1,0 +1,53 @@
+[0.026s] Invoking command in '/home/wheeltec/wheeltec_ros2/build/aruco': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --build /home/wheeltec/wheeltec_ros2/build/aruco -- -j6 -l6
+[0.368s] [35m[1mConsolidate compiler generated dependencies of target aruco[0m
+[0.458s] [100%] Built target aruco
+[0.478s] Invoked command in '/home/wheeltec/wheeltec_ros2/build/aruco' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --build /home/wheeltec/wheeltec_ros2/build/aruco -- -j6 -l6
+[0.480s] Invoking command in '/home/wheeltec/wheeltec_ros2/build/aruco': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --install /home/wheeltec/wheeltec_ros2/build/aruco
+[0.551s] -- Install configuration: ""
+[0.552s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/lib/libaruco.so
+[0.552s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/include
+[0.552s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/include/aruco
+[0.552s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/include/aruco/aruco.h
+[0.553s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/include/aruco/dictionary.h
+[0.553s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/include/aruco/picoflann.h
+[0.553s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/include/aruco/cvdrawingutils.h
+[0.554s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/include/aruco/fractaldetector.h
+[0.555s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/include/aruco/timers.h
+[0.556s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/include/aruco/markermap.h
+[0.556s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/include/aruco/markerlabeler.h
+[0.557s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/include/aruco/aruco_export.h
+[0.557s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/include/aruco/markerdetector.h
+[0.557s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/include/aruco/levmarq.h
+[0.558s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/include/aruco/marker.h
+[0.558s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/include/aruco/fractallabelers
+[0.559s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/include/aruco/fractallabelers/fractalmarker.h
+[0.559s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/include/aruco/fractallabelers/fractalposetracker.h
+[0.560s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/include/aruco/fractallabelers/fractallabeler.h
+[0.560s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/include/aruco/fractallabelers/fractalmarkerset.h
+[0.560s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/include/aruco/cameraparameters.h
+[0.560s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/include/aruco/markerdetector_impl.h
+[0.561s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/include/aruco/aruco_cvversioning.h
+[0.561s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/include/aruco/ippe.h
+[0.562s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/include/aruco/debug.h
+[0.563s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/include/aruco/dictionary_based.h
+[0.563s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/include/aruco/posetracker.h
+[0.563s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/share/aruco/environment/library_path.sh
+[0.566s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/share/aruco/environment/library_path.dsv
+[0.566s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/share/ament_index/resource_index/package_run_dependencies/aruco
+[0.567s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/share/ament_index/resource_index/parent_prefix_path/aruco
+[0.567s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/share/aruco/environment/ament_prefix_path.sh
+[0.567s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/share/aruco/environment/ament_prefix_path.dsv
+[0.567s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/share/aruco/environment/path.sh
+[0.567s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/share/aruco/environment/path.dsv
+[0.568s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/share/aruco/local_setup.bash
+[0.568s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/share/aruco/local_setup.sh
+[0.568s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/share/aruco/local_setup.zsh
+[0.569s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/share/aruco/local_setup.dsv
+[0.569s] -- Installing: /home/wheeltec/wheeltec_ros2/install/aruco/share/aruco/package.dsv
+[0.569s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/share/ament_index/resource_index/packages/aruco
+[0.569s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/share/aruco/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.577s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/share/aruco/cmake/ament_cmake_export_libraries-extras.cmake
+[0.587s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/share/aruco/cmake/arucoConfig.cmake
+[0.587s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/share/aruco/cmake/arucoConfig-version.cmake
+[0.588s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/aruco/share/aruco/package.xml
+[0.611s] Invoked command in '/home/wheeltec/wheeltec_ros2/build/aruco' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --install /home/wheeltec/wheeltec_ros2/build/aruco

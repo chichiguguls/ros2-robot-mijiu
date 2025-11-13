@@ -1,0 +1,43 @@
+running egg_info
+creating ../../../build/wheeltec_dual_rtk_driver/wheeltec_dual_rtk_driver.egg-info
+writing ../../../build/wheeltec_dual_rtk_driver/wheeltec_dual_rtk_driver.egg-info/PKG-INFO
+writing dependency_links to ../../../build/wheeltec_dual_rtk_driver/wheeltec_dual_rtk_driver.egg-info/dependency_links.txt
+writing entry points to ../../../build/wheeltec_dual_rtk_driver/wheeltec_dual_rtk_driver.egg-info/entry_points.txt
+writing requirements to ../../../build/wheeltec_dual_rtk_driver/wheeltec_dual_rtk_driver.egg-info/requires.txt
+writing top-level names to ../../../build/wheeltec_dual_rtk_driver/wheeltec_dual_rtk_driver.egg-info/top_level.txt
+writing manifest file '../../../build/wheeltec_dual_rtk_driver/wheeltec_dual_rtk_driver.egg-info/SOURCES.txt'
+reading manifest file '../../../build/wheeltec_dual_rtk_driver/wheeltec_dual_rtk_driver.egg-info/SOURCES.txt'
+writing manifest file '../../../build/wheeltec_dual_rtk_driver/wheeltec_dual_rtk_driver.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/wheeltec/wheeltec_ros2/build/wheeltec_dual_rtk_driver/build
+creating /home/wheeltec/wheeltec_ros2/build/wheeltec_dual_rtk_driver/build/lib
+creating /home/wheeltec/wheeltec_ros2/build/wheeltec_dual_rtk_driver/build/lib/wheeltec_dual_rtk_driver
+copying wheeltec_dual_rtk_driver/__init__.py -> /home/wheeltec/wheeltec_ros2/build/wheeltec_dual_rtk_driver/build/lib/wheeltec_dual_rtk_driver
+copying wheeltec_dual_rtk_driver/wheeltec_dual_rtk_driver.py -> /home/wheeltec/wheeltec_ros2/build/wheeltec_dual_rtk_driver/build/lib/wheeltec_dual_rtk_driver
+copying wheeltec_dual_rtk_driver/serial_demo.py -> /home/wheeltec/wheeltec_ros2/build/wheeltec_dual_rtk_driver/build/lib/wheeltec_dual_rtk_driver
+copying wheeltec_dual_rtk_driver/um982_serial.py -> /home/wheeltec/wheeltec_ros2/build/wheeltec_dual_rtk_driver/build/lib/wheeltec_dual_rtk_driver
+running install
+running install_lib
+creating /home/wheeltec/wheeltec_ros2/install/wheeltec_dual_rtk_driver/lib/python3.10/site-packages/wheeltec_dual_rtk_driver
+copying /home/wheeltec/wheeltec_ros2/build/wheeltec_dual_rtk_driver/build/lib/wheeltec_dual_rtk_driver/__init__.py -> /home/wheeltec/wheeltec_ros2/install/wheeltec_dual_rtk_driver/lib/python3.10/site-packages/wheeltec_dual_rtk_driver
+copying /home/wheeltec/wheeltec_ros2/build/wheeltec_dual_rtk_driver/build/lib/wheeltec_dual_rtk_driver/wheeltec_dual_rtk_driver.py -> /home/wheeltec/wheeltec_ros2/install/wheeltec_dual_rtk_driver/lib/python3.10/site-packages/wheeltec_dual_rtk_driver
+copying /home/wheeltec/wheeltec_ros2/build/wheeltec_dual_rtk_driver/build/lib/wheeltec_dual_rtk_driver/serial_demo.py -> /home/wheeltec/wheeltec_ros2/install/wheeltec_dual_rtk_driver/lib/python3.10/site-packages/wheeltec_dual_rtk_driver
+copying /home/wheeltec/wheeltec_ros2/build/wheeltec_dual_rtk_driver/build/lib/wheeltec_dual_rtk_driver/um982_serial.py -> /home/wheeltec/wheeltec_ros2/install/wheeltec_dual_rtk_driver/lib/python3.10/site-packages/wheeltec_dual_rtk_driver
+byte-compiling /home/wheeltec/wheeltec_ros2/install/wheeltec_dual_rtk_driver/lib/python3.10/site-packages/wheeltec_dual_rtk_driver/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/wheeltec/wheeltec_ros2/install/wheeltec_dual_rtk_driver/lib/python3.10/site-packages/wheeltec_dual_rtk_driver/wheeltec_dual_rtk_driver.py to wheeltec_dual_rtk_driver.cpython-310.pyc
+byte-compiling /home/wheeltec/wheeltec_ros2/install/wheeltec_dual_rtk_driver/lib/python3.10/site-packages/wheeltec_dual_rtk_driver/serial_demo.py to serial_demo.cpython-310.pyc
+byte-compiling /home/wheeltec/wheeltec_ros2/install/wheeltec_dual_rtk_driver/lib/python3.10/site-packages/wheeltec_dual_rtk_driver/um982_serial.py to um982_serial.cpython-310.pyc
+running install_data
+creating /home/wheeltec/wheeltec_ros2/install/wheeltec_dual_rtk_driver/share/ament_index
+creating /home/wheeltec/wheeltec_ros2/install/wheeltec_dual_rtk_driver/share/ament_index/resource_index
+creating /home/wheeltec/wheeltec_ros2/install/wheeltec_dual_rtk_driver/share/ament_index/resource_index/packages
+copying resource/wheeltec_dual_rtk_driver -> /home/wheeltec/wheeltec_ros2/install/wheeltec_dual_rtk_driver/share/ament_index/resource_index/packages
+copying launch/wheeltec_dual_rtk_driver_unicore.launch.py -> /home/wheeltec/wheeltec_ros2/install/wheeltec_dual_rtk_driver/share/wheeltec_dual_rtk_driver
+copying package.xml -> /home/wheeltec/wheeltec_ros2/install/wheeltec_dual_rtk_driver/share/wheeltec_dual_rtk_driver
+running install_egg_info
+Copying ../../../build/wheeltec_dual_rtk_driver/wheeltec_dual_rtk_driver.egg-info to /home/wheeltec/wheeltec_ros2/install/wheeltec_dual_rtk_driver/lib/python3.10/site-packages/wheeltec_dual_rtk_driver-0.0.0-py3.10.egg-info
+running install_scripts
+Installing dual_rtk_driver_node script to /home/wheeltec/wheeltec_ros2/install/wheeltec_dual_rtk_driver/lib/wheeltec_dual_rtk_driver
+Installing serial_demo_node script to /home/wheeltec/wheeltec_ros2/install/wheeltec_dual_rtk_driver/lib/wheeltec_dual_rtk_driver
+writing list of installed files to '/home/wheeltec/wheeltec_ros2/build/wheeltec_dual_rtk_driver/install.log'

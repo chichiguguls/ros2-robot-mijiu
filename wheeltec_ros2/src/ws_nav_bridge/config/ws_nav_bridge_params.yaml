@@ -1,0 +1,26 @@
+ws_nav_bridge_node:
+  ros__parameters:
+    # 机器人ID（留空则从robot_id.yaml文件读取）
+    # 格式: "1_robot_8" (用户ID_robot_编号)
+    robot_id: ""
+    
+    # 机器人ID配置文件路径
+    robot_id_config_file: "/home/wheeltec/wheeltec_ros2/src/turn_on_wheeltec_robot/config/robot_id.yaml"
+    
+    # WebSocket服务器地址
+    websocket_server: "ws://websocket.lovelyrobot.cn:8874"
+    
+    # 重连间隔（秒）
+    reconnect_interval: 5.0
+    
+    # 坐标系
+    frame_id: "map"
+    
+    # 方向控制速度
+    linear_speed: 0.3   # 前进/后退速度 (m/s)
+    angular_speed: 0.5  # 左转/右转速度 (rad/s)
+    
+    # robot_13 跟随控制配置
+    # 跟随脚本路径（用于启动UWB跟随功能）
+    follow_script_path: "/home/wheeltec/wheeltec_ros2/src/start_uwb_and_usart.sh"
+

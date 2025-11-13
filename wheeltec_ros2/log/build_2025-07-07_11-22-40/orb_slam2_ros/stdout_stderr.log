@@ -1,0 +1,222 @@
+[35m[1mConsolidate compiler generated dependencies of target orb_slam2_ros__rosidl_generator_c[0m
+[  1%] Built target orb_slam2_ros__cpp
+[  5%] Built target orb_slam2_ros__rosidl_generator_c
+[  6%] Built target ament_cmake_python_copy_orb_slam2_ros
+[ 12%] Built target DBoW2
+[35m[1mConsolidate compiler generated dependencies of target orb_slam2_ros__rosidl_typesupport_fastrtps_c[0m
+[35m[1mConsolidate compiler generated dependencies of target orb_slam2_ros__rosidl_typesupport_introspection_c[0m
+[ 39%] Built target orb_slam2_ros__rosidl_typesupport_fastrtps_cpp
+[ 46%] Built target g2o
+[ 51%] Built target orb_slam2_ros__rosidl_typesupport_fastrtps_c
+[ 55%] Built target orb_slam2_ros__rosidl_typesupport_cpp
+[ 59%] Built target orb_slam2_ros__rosidl_typesupport_introspection_cpp
+[ 63%] Built target orb_slam2_ros__rosidl_typesupport_introspection_c
+[35m[1mConsolidate compiler generated dependencies of target orb_slam2_ros__rosidl_typesupport_c[0m
+[ 67%] Built target orb_slam2_ros__rosidl_typesupport_c
+[35m[1mConsolidate compiler generated dependencies of target orb_slam2_ros_core[0m
+[ 67%] Built target orb_slam2_ros
+[ 68%] Built target orb_slam2_ros__py
+[35m[1mConsolidate compiler generated dependencies of target orb_slam2_ros__rosidl_generator_py[0m
+[ 71%] Built target orb_slam2_ros__rosidl_generator_py
+[35m[1mConsolidate compiler generated dependencies of target orb_slam2_ros__rosidl_typesupport_fastrtps_c__pyext[0m
+[35m[1mConsolidate compiler generated dependencies of target orb_slam2_ros__rosidl_typesupport_c__pyext[0m
+[35m[1mConsolidate compiler generated dependencies of target orb_slam2_ros__rosidl_typesupport_introspection_c__pyext[0m
+[ 75%] Built target orb_slam2_ros__rosidl_typesupport_fastrtps_c__pyext
+[ 75%] Built target orb_slam2_ros__rosidl_typesupport_c__pyext
+[ 77%] Built target orb_slam2_ros__rosidl_typesupport_introspection_c__pyext
+[ 96%] Built target orb_slam2_ros_core
+[35m[1mConsolidate compiler generated dependencies of target orb_slam2_ros_rgbd[0m
+[100%] Built target orb_slam2_ros_rgbd
+running egg_info
+writing orb_slam2_ros.egg-info/PKG-INFO
+writing dependency_links to orb_slam2_ros.egg-info/dependency_links.txt
+writing top-level names to orb_slam2_ros.egg-info/top_level.txt
+reading manifest file 'orb_slam2_ros.egg-info/SOURCES.txt'
+writing manifest file 'orb_slam2_ros.egg-info/SOURCES.txt'
+[100%] Built target ament_cmake_python_build_orb_slam2_ros_egg
+-- Install configuration: "Release"
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/ament_index/resource_index/rosidl_interfaces/orb_slam2_ros
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/msg
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/msg/rosidl_generator_c__visibility_control.h
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv/save_cloud.h
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv/save_map.h
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv/detail
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv/detail/save_map__struct.h
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv/detail/save_cloud__struct.h
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv/detail/save_map__type_support.h
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv/detail/save_cloud__functions.h
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv/detail/save_map__functions.h
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv/detail/save_cloud__type_support.h
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv/detail/save_map__functions.c
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv/detail/save_cloud__functions.c
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/environment/library_path.sh
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/environment/library_path.dsv
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/lib/liborb_slam2_ros__rosidl_generator_c.so
+-- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/lib/liborb_slam2_ros__rosidl_generator_c.so" to ""
+-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros
+-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/msg
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv
+-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv/detail
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv/detail/save_cloud__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv/detail/save_map__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/lib/liborb_slam2_ros__rosidl_typesupport_fastrtps_c.so
+-- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/lib/liborb_slam2_ros__rosidl_typesupport_fastrtps_c.so" to ""
+-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros
+-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/msg
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/msg/rosidl_generator_cpp__visibility_control.hpp
+-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv/save_map.hpp
+-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv/detail
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv/detail/save_map__builder.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv/detail/save_cloud__builder.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv/detail/save_cloud__type_support.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv/detail/save_cloud__traits.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv/detail/save_map__struct.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv/detail/save_map__type_support.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv/detail/save_map__traits.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv/detail/save_cloud__struct.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv/save_cloud.hpp
+-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros
+-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/msg
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv
+-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv/detail
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv/detail/save_map__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv/detail/dds_fastrtps
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv/detail/save_cloud__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/lib/liborb_slam2_ros__rosidl_typesupport_fastrtps_cpp.so
+-- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/lib/liborb_slam2_ros__rosidl_typesupport_fastrtps_cpp.so" to ""
+-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros
+-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/msg
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/msg/rosidl_typesupport_introspection_c__visibility_control.h
+-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv
+-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv/detail
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv/detail/save_map__type_support.c
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv/detail/save_cloud__type_support.c
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv/detail/save_map__rosidl_typesupport_introspection_c.h
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv/detail/save_cloud__rosidl_typesupport_introspection_c.h
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/lib/liborb_slam2_ros__rosidl_typesupport_introspection_c.so
+-- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/lib/liborb_slam2_ros__rosidl_typesupport_introspection_c.so" to ""
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/lib/liborb_slam2_ros__rosidl_typesupport_c.so
+-- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/lib/liborb_slam2_ros__rosidl_typesupport_c.so" to ""
+-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros
+-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv
+-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv/detail
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv/detail/save_cloud__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv/detail/save_map__type_support.cpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv/detail/save_map__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/include/orb_slam2_ros/orb_slam2_ros/srv/detail/save_cloud__type_support.cpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/lib/liborb_slam2_ros__rosidl_typesupport_introspection_cpp.so
+-- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/lib/liborb_slam2_ros__rosidl_typesupport_introspection_cpp.so" to ""
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/lib/liborb_slam2_ros__rosidl_typesupport_cpp.so
+-- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/lib/liborb_slam2_ros__rosidl_typesupport_cpp.so" to ""
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/environment/pythonpath.sh
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/environment/pythonpath.dsv
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/local/lib/python3.10/dist-packages/orb_slam2_ros-1.1.0-py3.10.egg-info
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/local/lib/python3.10/dist-packages/orb_slam2_ros-1.1.0-py3.10.egg-info/PKG-INFO
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/local/lib/python3.10/dist-packages/orb_slam2_ros-1.1.0-py3.10.egg-info/dependency_links.txt
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/local/lib/python3.10/dist-packages/orb_slam2_ros-1.1.0-py3.10.egg-info/SOURCES.txt
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/local/lib/python3.10/dist-packages/orb_slam2_ros-1.1.0-py3.10.egg-info/top_level.txt
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/local/lib/python3.10/dist-packages/orb_slam2_ros
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/local/lib/python3.10/dist-packages/orb_slam2_ros/liborb_slam2_ros__rosidl_generator_py.so
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/local/lib/python3.10/dist-packages/orb_slam2_ros/orb_slam2_ros_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/local/lib/python3.10/dist-packages/orb_slam2_ros/__init__.py
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/local/lib/python3.10/dist-packages/orb_slam2_ros/_orb_slam2_ros_s.ep.rosidl_typesupport_c.c
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/local/lib/python3.10/dist-packages/orb_slam2_ros/_orb_slam2_ros_s.ep.rosidl_typesupport_fastrtps_c.c
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/local/lib/python3.10/dist-packages/orb_slam2_ros/orb_slam2_ros_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/local/lib/python3.10/dist-packages/orb_slam2_ros/_orb_slam2_ros_s.ep.rosidl_typesupport_introspection_c.c
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/local/lib/python3.10/dist-packages/orb_slam2_ros/orb_slam2_ros_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/local/lib/python3.10/dist-packages/orb_slam2_ros/srv
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/local/lib/python3.10/dist-packages/orb_slam2_ros/srv/_save_map.py
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/local/lib/python3.10/dist-packages/orb_slam2_ros/srv/__init__.py
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/local/lib/python3.10/dist-packages/orb_slam2_ros/srv/_save_map_s.c
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/local/lib/python3.10/dist-packages/orb_slam2_ros/srv/_save_cloud.py
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/local/lib/python3.10/dist-packages/orb_slam2_ros/srv/_save_cloud_s.c
+Listing '/home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/local/lib/python3.10/dist-packages/orb_slam2_ros'...
+Compiling '/home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/local/lib/python3.10/dist-packages/orb_slam2_ros/__init__.py'...
+Listing '/home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/local/lib/python3.10/dist-packages/orb_slam2_ros/srv'...
+Compiling '/home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/local/lib/python3.10/dist-packages/orb_slam2_ros/srv/__init__.py'...
+Compiling '/home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/local/lib/python3.10/dist-packages/orb_slam2_ros/srv/_save_cloud.py'...
+Compiling '/home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/local/lib/python3.10/dist-packages/orb_slam2_ros/srv/_save_map.py'...
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/local/lib/python3.10/dist-packages/orb_slam2_ros/orb_slam2_ros_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so
+-- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/local/lib/python3.10/dist-packages/orb_slam2_ros/orb_slam2_ros_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so" to ""
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/local/lib/python3.10/dist-packages/orb_slam2_ros/orb_slam2_ros_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so
+-- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/local/lib/python3.10/dist-packages/orb_slam2_ros/orb_slam2_ros_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so" to ""
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/local/lib/python3.10/dist-packages/orb_slam2_ros/orb_slam2_ros_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so
+-- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/local/lib/python3.10/dist-packages/orb_slam2_ros/orb_slam2_ros_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so" to ""
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/lib/liborb_slam2_ros__rosidl_generator_py.so
+-- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/lib/liborb_slam2_ros__rosidl_generator_py.so" to ""
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/srv/SaveMap.idl
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/srv/SaveCloud.idl
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/srv/SaveMap.srv
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/srv/SaveMap_Request.msg
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/srv/SaveMap_Response.msg
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/srv/SaveCloud.srv
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/srv/SaveCloud_Request.msg
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/srv/SaveCloud_Response.msg
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/lib/orb_slam2_ros/orb_slam2_ros_rgbd
+-- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/lib/orb_slam2_ros/orb_slam2_ros_rgbd" to ""
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/lib/liborb_slam2_ros_core.so
+-- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/lib/liborb_slam2_ros_core.so" to ""
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/lib/libDBoW2.so
+-- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/lib/libDBoW2.so" to ""
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/lib/libg2o.so
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/ros/launch
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/ros/launch/orb_slam2_Astra_rgbd_launch.py
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/ros/launch/orb_slam2_t265_mono_launch.py
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/ros/launch/orb_slam2_d435_mono_launch.py
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/ros/launch/orb_slam2_t265_stereo_launch.py
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/ros/launch/orb_slam2_d435_rgbd_launch.py
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/ros/config
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/ros/config/params_d435_mono.yaml
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/ros/config/params_Astra_rgbd.yaml
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/ros/config/params_t265_mono.yaml
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/ros/config/params_t265_stereo.yaml
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/ros/config/params_d435_rgbd.yaml
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/ros/config/rviz_config.rviz
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/ros/config/octomap_server.yaml
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/orb_slam2/Vocabulary
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/orb_slam2/Vocabulary/ORBvoc.txt.tar.gz
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/orb_slam2/Vocabulary/ORBvoc.txt.bin
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/ament_index/resource_index/package_run_dependencies/orb_slam2_ros
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/ament_index/resource_index/parent_prefix_path/orb_slam2_ros
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/environment/ament_prefix_path.sh
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/environment/ament_prefix_path.dsv
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/environment/path.sh
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/environment/path.dsv
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/local_setup.bash
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/local_setup.sh
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/local_setup.zsh
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/local_setup.dsv
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/package.dsv
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/ament_index/resource_index/packages/orb_slam2_ros
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/cmake/export_orb_slam2_ros__rosidl_generator_cExport.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/cmake/export_orb_slam2_ros__rosidl_generator_cExport-release.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/cmake/export_orb_slam2_ros__rosidl_typesupport_fastrtps_cExport.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/cmake/export_orb_slam2_ros__rosidl_typesupport_fastrtps_cExport-release.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/cmake/export_orb_slam2_ros__rosidl_generator_cppExport.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/cmake/export_orb_slam2_ros__rosidl_typesupport_fastrtps_cppExport.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/cmake/export_orb_slam2_ros__rosidl_typesupport_fastrtps_cppExport-release.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/cmake/orb_slam2_ros__rosidl_typesupport_introspection_cExport.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/cmake/orb_slam2_ros__rosidl_typesupport_introspection_cExport-release.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/cmake/orb_slam2_ros__rosidl_typesupport_cExport.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/cmake/orb_slam2_ros__rosidl_typesupport_cExport-release.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/cmake/orb_slam2_ros__rosidl_typesupport_introspection_cppExport.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/cmake/orb_slam2_ros__rosidl_typesupport_introspection_cppExport-release.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/cmake/orb_slam2_ros__rosidl_typesupport_cppExport.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/cmake/orb_slam2_ros__rosidl_typesupport_cppExport-release.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/cmake/export_orb_slam2_ros__rosidl_generator_pyExport.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/cmake/export_orb_slam2_ros__rosidl_generator_pyExport-release.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/cmake/rosidl_cmake-extras.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/cmake/ament_cmake_export_libraries-extras.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/cmake/ament_cmake_export_targets-extras.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/cmake/orb_slam2_rosConfig.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/cmake/orb_slam2_rosConfig-version.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/share/orb_slam2_ros/package.xml

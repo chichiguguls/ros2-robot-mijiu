@@ -1,0 +1,70 @@
+# E08四合一转接模组 + DYP-A21超声波雷达配置
+# E08工作模式：受控输出模式（需要发送触发指令0xFF）
+
+e08_ultrasonic_node:
+  ros__parameters:
+    # E08一拖四超声波雷达串口配置
+    serial_port: "/dev/ultrasonic"  # E08连接的串口（udev别名）
+    serial_baudrate: 9600            # E08波特率：9600bps
+    
+    # 数据格式参数（根据文档）
+    data_bits: 8
+    stop_bits: 1
+    parity: "none"
+    
+    # 发布频率（根据E08触发周期500ms，设置为2Hz）
+    publish_rate: 2.0  # Hz (E08触发周期500ms)
+    
+    # 坐标系
+    base_frame: "base_link"
+    
+    # 传感器基本参数（硬编码3个传感器：前、中、后）
+    # 传感器配置在代码中定义（见 e08_ultrasonic_node.cpp）
+    min_range: 0.02       # 最小量程 2cm
+    max_range: 4.0        # 最大量程 4m
+    field_of_view: 0.3    # 视场角 约±15度
+    
+    # 超时设置
+    sensor_timeout: 2.0  # 传感器数据超时时间(秒)
+
+# CSB避障节点配置
+csb_avoidance_node:
+  ros__parameters:
+    enable_avoidance: true
+    
+    # 避障距离阈值
+    safety_distance: 0.40      # 安全距离(m) - 立即停止
+    warning_distance: 0.80     # 警告距离(m) - 开始减速
+    emergency_distance: 0.25   # 紧急距离(m) - 紧急停止
+    
+    # 速度限制
+    max_linear_vel: 0.5        # 最大线速度(m/s)
+    max_angular_vel: 1.5       # 最大角速度(rad/s)
+    min_linear_vel: 0.1        # 最小线速度(m/s)
+    
+    # 避障行为
+    avoidance_angular_vel: 0.8  # 避障转向速度(rad/s)
+    turn_angle: 45.0            # 转向角度(度)
+    
+    # 前进避障策略
+    forward_mode:
+      use_front: true         # 使用前方雷达
+      use_middle: true        # 使用中部雷达
+      use_back: false         # 不使用后方雷达
+    
+    # 后退避障策略  
+    backward_mode:
+      use_front: false        # 不使用前方雷达
+      use_middle: false       # 不使用中部雷达
+      use_back: true          # 使用后方雷达
+    
+    # 传感器权重（融合策略）
+    sensor_weights:
+      front: 1.0
+      middle: 0.8
+      back: 1.0
+    
+    # 超时设置
+    sensor_timeout: 2.0
+
+

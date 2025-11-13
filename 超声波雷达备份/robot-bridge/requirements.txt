@@ -1,0 +1,36 @@
+# ===== runtime dependencies =====
+pydantic>=2.0,<3.0           # 数据模型（v2 API，model_dump() 支持）
+aiomqtt>=1.0.0               # 异步 MQTT 客户端（推荐）——用于和云端通信
+paho-mqtt>=1.6.1,<2.0        # 可选：阻塞式/同步 MQTT 客户端（备用，兼容 aiomqtt）
+aiohttp>=3.8,<4.0            # 异步 HTTP 客户端/服务（上报、回调、健康检查备用）
+prometheus-client>=0.16.0    # 导出指标给 Prometheus（可选）
+aiosqlite>=0.18.0            # 可选：异步 SQLite（如果你想用 SQLite 持久化）
+python-dotenv>=1.0.0         # 从 .env 读配置
+structlog>=22.3.0            # 结构化日志辅助（配合 json logger）
+python-json-logger>=2.0.4    # JSON 格式化日志输出
+tenacity>=8.0.1              # 重连/退避/重试策略
+fastapi>=0.95.0,<1.0         # 轻量 HTTP 服务（/healthz, 控制接口）
+uvicorn>=0.22.0,<1.0         # 运行 FastAPI（如果使用）
+websockets>=11.0,<12.0       # 可选：如果你还想同时保留 WebSocket 支持
+pyttsx3==2.99
+edge_tts==7.2.3
+sounddevice==0.5.2
+websocket-client==1.8.0
+pyaudio==0.2.14
+webrtcvad==2.0.10
+
+#onnxruntime
+
+# ===== dev / optional tools =====
+# black
+# isort
+# pytest
+
+# ===== ROS2 / rclpy =====
+# NOTE: ROS 2 packages (rclpy, launch, nav2 等) NOT installed via pip.
+# Install ROS2 Humble and required ROS packages via apt (官方安装方式) on the robot:
+#   sudo apt update
+#   # 安装 rclpy/launch 等（示例）
+#   sudo apt install ros-humble-rclpy ros-humble-launch ros-humble-launch-ros
+# 或直接安装相应的 ros-humble-* 包 / nav2 包 / sensor 驱动等。
+# 如果你在 virtualenv 中运行，需要确保 ROS 环境可见（source /opt/ros/humble/setup.bash）。

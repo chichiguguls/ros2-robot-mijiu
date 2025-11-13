@@ -1,0 +1,50 @@
+[35m[1mConsolidate compiler generated dependencies of target bt_navigator_core[0m
+[ 66%] Built target bt_navigator_core
+[35m[1mConsolidate compiler generated dependencies of target bt_navigator[0m
+[100%] Built target bt_navigator
+-- Install configuration: "Release"
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/lib/libbt_navigator_core.so
+-- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/lib/libbt_navigator_core.so" to ""
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/lib/nav2_bt_navigator/bt_navigator
+-- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/lib/nav2_bt_navigator/bt_navigator" to ""
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/include/
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/include//nav2_bt_navigator
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/include//nav2_bt_navigator/navigator.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/include//nav2_bt_navigator/bt_navigator.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/include//nav2_bt_navigator/navigators
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/include//nav2_bt_navigator/navigators/navigate_through_poses.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/include//nav2_bt_navigator/navigators/navigate_to_pose.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/share/nav2_bt_navigator/behavior_trees
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/share/nav2_bt_navigator/behavior_trees/odometry_calibration.xml
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/share/nav2_bt_navigator/behavior_trees/navigate_w_recovery_and_replanning_only_if_path_becomes_invalid.xml
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/share/nav2_bt_navigator/behavior_trees/navigate_to_pose_w_replanning_goal_patience_and_recovery.xml
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/share/nav2_bt_navigator/behavior_trees/navigate_w_replanning_only_if_goal_is_updated.xml
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/share/nav2_bt_navigator/behavior_trees/navigate_through_poses_w_replanning_and_recovery.xml
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/share/nav2_bt_navigator/behavior_trees/nav_to_pose_with_consistent_replanning_and_if_path_becomes_invalid.xml
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/share/nav2_bt_navigator/behavior_trees/navigate_w_replanning_only_if_path_becomes_invalid.xml
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/share/nav2_bt_navigator/behavior_trees/navigate_w_replanning_time.xml
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/share/nav2_bt_navigator/behavior_trees/navigate_to_pose_w_replanning_and_recovery.xml
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/share/nav2_bt_navigator/behavior_trees/follow_point.xml
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/share/nav2_bt_navigator/behavior_trees/navigate_w_replanning_speed.xml
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/share/nav2_bt_navigator/behavior_trees/navigate_w_replanning_distance.xml
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/share/nav2_bt_navigator/environment/library_path.sh
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/share/nav2_bt_navigator/environment/library_path.dsv
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/share/ament_index/resource_index/package_run_dependencies/nav2_bt_navigator
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/share/ament_index/resource_index/parent_prefix_path/nav2_bt_navigator
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/share/nav2_bt_navigator/environment/ament_prefix_path.sh
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/share/nav2_bt_navigator/environment/ament_prefix_path.dsv
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/share/nav2_bt_navigator/environment/path.sh
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/share/nav2_bt_navigator/environment/path.dsv
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/share/nav2_bt_navigator/local_setup.bash
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/share/nav2_bt_navigator/local_setup.sh
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/share/nav2_bt_navigator/local_setup.zsh
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/share/nav2_bt_navigator/local_setup.dsv
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/share/nav2_bt_navigator/package.dsv
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/share/ament_index/resource_index/packages/nav2_bt_navigator
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/share/ament_index/resource_index/rclcpp_components/nav2_bt_navigator
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/share/nav2_bt_navigator/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/share/nav2_bt_navigator/cmake/ament_cmake_export_libraries-extras.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/share/nav2_bt_navigator/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/share/nav2_bt_navigator/cmake/nav2_bt_navigatorConfig.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/share/nav2_bt_navigator/cmake/nav2_bt_navigatorConfig-version.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/share/nav2_bt_navigator/package.xml

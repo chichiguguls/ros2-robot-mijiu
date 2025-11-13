@@ -1,0 +1,6 @@
+[01m[Kc++:[m[K [01;31m[Kfatal error: [m[KKilled signal terminated program cc1plus
+compilation terminated.
+gmake[2]: *** [CMakeFiles/nav2_costmap_2d_core.dir/build.make:146: CMakeFiles/nav2_costmap_2d_core.dir/src/costmap_2d_publisher.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+gmake[1]: *** [CMakeFiles/Makefile2:265: CMakeFiles/nav2_costmap_2d_core.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

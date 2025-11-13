@@ -1,0 +1,109 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Found async_web_server_cpp: 2.0.0 (/opt/ros/humble/share/async_web_server_cpp/cmake)
+-- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.74.0") found components: filesystem regex thread 
+-- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+-- Found Threads: TRUE  
+-- Found CUDA: /usr/local/cuda (found suitable exact version "12.6") 
+-- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found image_transport: 3.1.10 (/opt/ros/humble/share/image_transport/cmake)
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  
+-- Found FastRTPS: /opt/ros/humble/include  
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found OpenCV: /usr/local (found version "4.10.0") 
+-- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: thread 
+-- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") 
+-- Checking for module 'libavcodec'
+--   Found libavcodec, version 58.134.100
+-- Checking for module 'libavformat'
+--   Found libavformat, version 58.76.100
+-- Checking for module 'libavutil'
+--   Found libavutil, version 56.70.100
+-- Checking for module 'libswscale'
+--   Found libswscale, version 5.9.100
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/wheeltec/wheeltec_ros2/build/web_video_server
+[  9%] [32mBuilding CXX object CMakeFiles/web_video_server.dir/src/web_video_server.cpp.o[0m
+[ 18%] [32mBuilding CXX object CMakeFiles/web_video_server.dir/src/vp9_streamer.cpp.o[0m
+[ 27%] [32mBuilding CXX object CMakeFiles/web_video_server.dir/src/multipart_stream.cpp.o[0m
+[ 36%] [32mBuilding CXX object CMakeFiles/web_video_server.dir/src/ros_compressed_streamer.cpp.o[0m
+[ 45%] [32mBuilding CXX object CMakeFiles/web_video_server.dir/src/jpeg_streamers.cpp.o[0m
+[ 54%] [32mBuilding CXX object CMakeFiles/web_video_server.dir/src/png_streamers.cpp.o[0m
+[ 72%] [32mBuilding CXX object CMakeFiles/web_video_server.dir/src/vp8_streamer.cpp.o[0m
+[ 72%] [32mBuilding CXX object CMakeFiles/web_video_server.dir/src/h264_streamer.cpp.o[0m
+[ 81%] [32mBuilding CXX object CMakeFiles/web_video_server.dir/src/libav_streamer.cpp.o[0m
+[01m[K/home/wheeltec/wheeltec_ros2/src/web_video_server-ros2/web_video_server-ros2/src/libav_streamer.cpp:[m[K In constructor ‘[01m[Kweb_video_server::LibavStreamer::LibavStreamer(const async_web_server_cpp::HttpRequest&, async_web_server_cpp::HttpConnectionPtr, rclcpp::Node::SharedPtr, const string&, const string&, const string&)[m[K’:
+[01m[K/home/wheeltec/wheeltec_ros2/src/web_video_server-ros2/web_video_server-ros2/src/libav_streamer.cpp:65:22:[m[K [01;35m[Kwarning: [m[K‘[01m[Kint av_lockmgr_register(int (*)(void**, AVLockOp))[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+   65 |   [01;35m[Kav_lockmgr_register(&ffmpeg_boost_mutex_lock_manager)[m[K;
+      |   [01;35m[K~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/wheeltec/wheeltec_ros2/src/web_video_server-ros2/web_video_server-ros2/include/web_video_server/libav_streamer.h:11[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/web_video_server-ros2/web_video_server-ros2/src/libav_streamer.cpp:1[m[K:
+[01m[K/usr/include/aarch64-linux-gnu/libavcodec/avcodec.h:4160:5:[m[K [01;36m[Knote: [m[Kdeclared here
+ 4160 | int [01;36m[Kav_lockmgr_register[m[K(int (*cb)(void **mutex, enum AVLockOp op));
+      |     [01;36m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/wheeltec/wheeltec_ros2/src/web_video_server-ros2/web_video_server-ros2/src/libav_streamer.cpp:66:18:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid av_register_all()[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+   66 |   [01;35m[Kav_register_all()[m[K;
+      |   [01;35m[K~~~~~~~~~~~~~~~^~[m[K
+In file included from [01m[K/home/wheeltec/wheeltec_ros2/src/web_video_server-ros2/web_video_server-ros2/include/web_video_server/libav_streamer.h:12[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/web_video_server-ros2/web_video_server-ros2/src/libav_streamer.cpp:1[m[K:
+[01m[K/usr/include/aarch64-linux-gnu/libavformat/avformat.h:1955:6:[m[K [01;36m[Knote: [m[Kdeclared here
+ 1955 | void [01;36m[Kav_register_all[m[K(void);
+      |      [01;36m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/home/wheeltec/wheeltec_ros2/src/web_video_server-ros2/web_video_server-ros2/src/libav_streamer.cpp:[m[K In member function ‘[01m[Kvirtual void web_video_server::LibavStreamer::initialize(const cv::Mat&)[m[K’:
+[01m[K/home/wheeltec/wheeltec_ros2/src/web_video_server-ros2/web_video_server-ros2/src/libav_streamer.cpp:160:35:[m[K [01;35m[Kwarning: [m[K‘[01m[KAVStream::codec[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+  160 |   codec_context_ = video_stream_->[01;35m[Kcodec[m[K;
+      |                                   [01;35m[K^~~~~[m[K
+In file included from [01m[K/home/wheeltec/wheeltec_ros2/src/web_video_server-ros2/web_video_server-ros2/include/web_video_server/libav_streamer.h:12[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/web_video_server-ros2/web_video_server-ros2/src/libav_streamer.cpp:1[m[K:
+[01m[K/usr/include/aarch64-linux-gnu/libavformat/avformat.h:888:21:[m[K [01;36m[Knote: [m[Kdeclared here
+  888 |     AVCodecContext *[01;36m[Kcodec[m[K;
+      |                     [01;36m[K^~~~~[m[K
+[01m[K/home/wheeltec/wheeltec_ros2/src/web_video_server-ros2/web_video_server-ros2/src/libav_streamer.cpp:160:35:[m[K [01;35m[Kwarning: [m[K‘[01m[KAVStream::codec[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+  160 |   codec_context_ = video_stream_->[01;35m[Kcodec[m[K;
+      |                                   [01;35m[K^~~~~[m[K
+In file included from [01m[K/home/wheeltec/wheeltec_ros2/src/web_video_server-ros2/web_video_server-ros2/include/web_video_server/libav_streamer.h:12[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/web_video_server-ros2/web_video_server-ros2/src/libav_streamer.cpp:1[m[K:
+[01m[K/usr/include/aarch64-linux-gnu/libavformat/avformat.h:888:21:[m[K [01;36m[Knote: [m[Kdeclared here
+  888 |     AVCodecContext *[01;36m[Kcodec[m[K;
+      |                     [01;36m[K^~~~~[m[K
+[01m[K/home/wheeltec/wheeltec_ros2/src/web_video_server-ros2/web_video_server-ros2/src/libav_streamer.cpp:160:35:[m[K [01;35m[Kwarning: [m[K‘[01m[KAVStream::codec[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+  160 |   codec_context_ = video_stream_->[01;35m[Kcodec[m[K;
+      |                                   [01;35m[K^~~~~[m[K
+In file included from [01m[K/home/wheeltec/wheeltec_ros2/src/web_video_server-ros2/web_video_server-ros2/include/web_video_server/libav_streamer.h:12[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/web_video_server-ros2/web_video_server-ros2/src/libav_streamer.cpp:1[m[K:
+[01m[K/usr/include/aarch64-linux-gnu/libavformat/avformat.h:888:21:[m[K [01;36m[Knote: [m[Kdeclared here
+  888 |     AVCodecContext *[01;36m[Kcodec[m[K;
+      |                     [01;36m[K^~~~~[m[K
+[01m[K/home/wheeltec/wheeltec_ros2/src/web_video_server-ros2/web_video_server-ros2/src/libav_streamer.cpp:[m[K In member function ‘[01m[Kvirtual void web_video_server::LibavStreamer::sendImage(const cv::Mat&, const rclcpp::Time&)[m[K’:
+[01m[K/home/wheeltec/wheeltec_ros2/src/web_video_server-ros2/web_video_server-ros2/src/libav_streamer.cpp:294:17:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid av_init_packet(AVPacket*)[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+  294 |   [01;35m[Kav_init_packet(&pkt)[m[K;
+      |   [01;35m[K~~~~~~~~~~~~~~^~~~~~[m[K
+In file included from [01m[K/usr/include/aarch64-linux-gnu/libavcodec/bsf.h:30[m[K,
+                 from [01m[K/usr/include/aarch64-linux-gnu/libavcodec/avcodec.h:44[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/web_video_server-ros2/web_video_server-ros2/include/web_video_server/libav_streamer.h:11[m[K,
+                 from [01m[K/home/wheeltec/wheeltec_ros2/src/web_video_server-ros2/web_video_server-ros2/src/libav_streamer.cpp:1[m[K:
+[01m[K/usr/include/aarch64-linux-gnu/libavcodec/packet.h:488:6:[m[K [01;36m[Knote: [m[Kdeclared here
+  488 | void [01;36m[Kav_init_packet[m[K(AVPacket *pkt);
+      |      [01;36m[K^~~~~~~~~~~~~~[m[K
+[ 90%] [32mBuilding CXX object CMakeFiles/web_video_server.dir/src/image_streamer.cpp.o[0m
+[100%] [32m[1mLinking CXX executable web_video_server[0m
+[100%] Built target web_video_server

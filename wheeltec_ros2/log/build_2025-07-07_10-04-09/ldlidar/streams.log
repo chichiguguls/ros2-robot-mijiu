@@ -1,0 +1,95 @@
+[0.775s] Invoking command in '/home/wheeltec/wheeltec_ros2/build/ldlidar': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake /home/wheeltec/wheeltec_ros2/src/wheeltec_lidar_ros2/LDlidar/ldlidar_stl06n_ros2/ldlidar -DCMAKE_INSTALL_PREFIX=/home/wheeltec/wheeltec_ros2/install/ldlidar
+[0.912s] -- The C compiler identification is GNU 11.4.0
+[1.038s] -- The CXX compiler identification is GNU 11.4.0
+[1.052s] -- Detecting C compiler ABI info
+[1.195s] -- Detecting C compiler ABI info - done
+[1.212s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.214s] -- Detecting C compile features
+[1.215s] -- Detecting C compile features - done
+[1.222s] -- Detecting CXX compiler ABI info
+[1.404s] -- Detecting CXX compiler ABI info - done
+[1.413s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.414s] -- Detecting CXX compile features
+[1.416s] -- Detecting CXX compile features - done
+[1.426s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.902s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[2.204s] -- Found rclcpp: 16.0.11 (/opt/ros/humble/share/rclcpp/cmake)
+[2.342s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[2.367s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.418s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.457s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.510s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.641s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[2.656s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.931s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[3.002s] -- Found FastRTPS: /opt/ros/humble/include  
+[3.110s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[3.142s] -- Looking for pthread.h
+[3.283s] -- Looking for pthread.h - found
+[3.283s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[3.425s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[3.427s] -- Found Threads: TRUE  
+[3.565s] -- Found sensor_msgs: 4.2.4 (/opt/ros/humble/share/sensor_msgs/cmake)
+[3.639s] -- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[3.912s] -- Added test 'copyright' to check source files copyright and LICENSE
+[3.921s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[3.922s] -- Configured cppcheck include dirs: /home/wheeltec/wheeltec_ros2/src/wheeltec_lidar_ros2/LDlidar/ldlidar_stl06n_ros2/ldlidar/include;/home/wheeltec/wheeltec_ros2/src/wheeltec_lidar_ros2/LDlidar/ldlidar_stl06n_ros2/ldlidar/../ldlidar_driver/include/core;/home/wheeltec/wheeltec_ros2/src/wheeltec_lidar_ros2/LDlidar/ldlidar_stl06n_ros2/ldlidar/../ldlidar_driver/include/dataprocess;/home/wheeltec/wheeltec_ros2/src/wheeltec_lidar_ros2/LDlidar/ldlidar_stl06n_ros2/ldlidar/../ldlidar_driver/include/filter;/home/wheeltec/wheeltec_ros2/src/wheeltec_lidar_ros2/LDlidar/ldlidar_stl06n_ros2/ldlidar/../ldlidar_driver/include/logger;/home/wheeltec/wheeltec_ros2/src/wheeltec_lidar_ros2/LDlidar/ldlidar_stl06n_ros2/ldlidar/../ldlidar_driver/include/networkcom;/home/wheeltec/wheeltec_ros2/src/wheeltec_lidar_ros2/LDlidar/ldlidar_stl06n_ros2/ldlidar/../ldlidar_driver/include/serialcom
+[3.922s] -- Configured cppcheck exclude dirs and/or files: 
+[3.929s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[3.929s] -- Configured cpplint exclude dirs and/or files: 
+[3.933s] -- Added test 'flake8' to check Python code syntax and style conventions
+[3.937s] -- Added test 'lint_cmake' to check CMake code style
+[3.942s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[3.950s] -- Added test 'uncrustify' to check C / C++ code style
+[3.950s] -- Configured uncrustify additional arguments: 
+[3.952s] -- Added test 'xmllint' to check XML markup files
+[3.960s] -- Configuring done
+[3.986s] -- Generating done
+[3.995s] -- Build files have been written to: /home/wheeltec/wheeltec_ros2/build/ldlidar
+[4.069s] Invoked command in '/home/wheeltec/wheeltec_ros2/build/ldlidar' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake /home/wheeltec/wheeltec_ros2/src/wheeltec_lidar_ros2/LDlidar/ldlidar_stl06n_ros2/ldlidar -DCMAKE_INSTALL_PREFIX=/home/wheeltec/wheeltec_ros2/install/ldlidar
+[4.072s] Invoking command in '/home/wheeltec/wheeltec_ros2/build/ldlidar': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --build /home/wheeltec/wheeltec_ros2/build/ldlidar -- -j6 -l6
+[4.201s] [ 12%] [32mBuilding CXX object CMakeFiles/ldlidar.dir/src/ros2_node/main.cpp.o[0m
+[15.556s] [ 25%] [32mBuilding CXX object CMakeFiles/ldlidar.dir/home/wheeltec/wheeltec_ros2/src/wheeltec_lidar_ros2/LDlidar/ldlidar_stl06n_ros2/ldlidar_driver/src/networkcom/network_socket_interface_linux.cpp.o[0m
+[17.184s] [ 37%] [32mBuilding CXX object CMakeFiles/ldlidar.dir/home/wheeltec/wheeltec_ros2/src/wheeltec_lidar_ros2/LDlidar/ldlidar_stl06n_ros2/ldlidar_driver/src/serialcom/serial_interface_linux.cpp.o[0m
+[18.625s] [ 50%] [32mBuilding CXX object CMakeFiles/ldlidar.dir/home/wheeltec/wheeltec_ros2/src/wheeltec_lidar_ros2/LDlidar/ldlidar_stl06n_ros2/ldlidar_driver/src/logger/log_module.cpp.o[0m
+[19.284s] [ 62%] [32mBuilding CXX object CMakeFiles/ldlidar.dir/home/wheeltec/wheeltec_ros2/src/wheeltec_lidar_ros2/LDlidar/ldlidar_stl06n_ros2/ldlidar_driver/src/filter/tofbf.cpp.o[0m
+[21.012s] [ 75%] [32mBuilding CXX object CMakeFiles/ldlidar.dir/home/wheeltec/wheeltec_ros2/src/wheeltec_lidar_ros2/LDlidar/ldlidar_stl06n_ros2/ldlidar_driver/src/dataprocess/lipkg.cpp.o[0m
+[22.718s] [ 87%] [32mBuilding CXX object CMakeFiles/ldlidar.dir/home/wheeltec/wheeltec_ros2/src/wheeltec_lidar_ros2/LDlidar/ldlidar_stl06n_ros2/ldlidar_driver/src/core/ldlidar_driver.cpp.o[0m
+[24.628s] [100%] [32m[1mLinking CXX executable ldlidar[0m
+[25.110s] [100%] Built target ldlidar
+[25.144s] Invoked command in '/home/wheeltec/wheeltec_ros2/build/ldlidar' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --build /home/wheeltec/wheeltec_ros2/build/ldlidar -- -j6 -l6
+[25.145s] Invoking command in '/home/wheeltec/wheeltec_ros2/build/ldlidar': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --install /home/wheeltec/wheeltec_ros2/build/ldlidar
+[25.162s] -- Install configuration: ""
+[25.163s] -- Installing: /home/wheeltec/wheeltec_ros2/install/ldlidar/lib/ldlidar/ldlidar
+[25.163s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/ldlidar/lib/ldlidar/ldlidar" to ""
+[25.163s] -- Installing: /home/wheeltec/wheeltec_ros2/install/ldlidar/share/ldlidar//launch
+[25.163s] -- Installing: /home/wheeltec/wheeltec_ros2/install/ldlidar/share/ldlidar//launch/ld06.launch.py
+[25.163s] -- Installing: /home/wheeltec/wheeltec_ros2/install/ldlidar/share/ldlidar//launch/stl27l.launch.py
+[25.163s] -- Installing: /home/wheeltec/wheeltec_ros2/install/ldlidar/share/ldlidar//launch/stl26.launch.py
+[25.163s] -- Installing: /home/wheeltec/wheeltec_ros2/install/ldlidar/share/ldlidar//launch/viewer_stl26.launch.py
+[25.163s] -- Installing: /home/wheeltec/wheeltec_ros2/install/ldlidar/share/ldlidar//launch/ld19.launch.py
+[25.164s] -- Installing: /home/wheeltec/wheeltec_ros2/install/ldlidar/share/ldlidar//launch/stl06p.launch.py
+[25.164s] -- Installing: /home/wheeltec/wheeltec_ros2/install/ldlidar/share/ldlidar//launch/viewer_stl27l.launch.py
+[25.164s] -- Installing: /home/wheeltec/wheeltec_ros2/install/ldlidar/share/ldlidar//launch/viewer_ld19.launch.py
+[25.164s] -- Installing: /home/wheeltec/wheeltec_ros2/install/ldlidar/share/ldlidar//launch/stl06n.launch.py
+[25.164s] -- Installing: /home/wheeltec/wheeltec_ros2/install/ldlidar/share/ldlidar//launch/viewer_ld06.launch.py
+[25.164s] -- Installing: /home/wheeltec/wheeltec_ros2/install/ldlidar/share/ldlidar//launch/viewer_stl06p.launch.py
+[25.164s] -- Installing: /home/wheeltec/wheeltec_ros2/install/ldlidar/share/ldlidar//launch/viewer_stl06n.launch.py
+[25.164s] -- Installing: /home/wheeltec/wheeltec_ros2/install/ldlidar/share/ldlidar//rviz2
+[25.164s] -- Installing: /home/wheeltec/wheeltec_ros2/install/ldlidar/share/ldlidar//rviz2/ldlidar.rviz
+[25.165s] -- Installing: /home/wheeltec/wheeltec_ros2/install/ldlidar/share/ament_index/resource_index/package_run_dependencies/ldlidar
+[25.165s] -- Installing: /home/wheeltec/wheeltec_ros2/install/ldlidar/share/ament_index/resource_index/parent_prefix_path/ldlidar
+[25.165s] -- Installing: /home/wheeltec/wheeltec_ros2/install/ldlidar/share/ldlidar/environment/ament_prefix_path.sh
+[25.166s] -- Installing: /home/wheeltec/wheeltec_ros2/install/ldlidar/share/ldlidar/environment/ament_prefix_path.dsv
+[25.167s] -- Installing: /home/wheeltec/wheeltec_ros2/install/ldlidar/share/ldlidar/environment/path.sh
+[25.168s] -- Installing: /home/wheeltec/wheeltec_ros2/install/ldlidar/share/ldlidar/environment/path.dsv
+[25.168s] -- Installing: /home/wheeltec/wheeltec_ros2/install/ldlidar/share/ldlidar/local_setup.bash
+[25.169s] -- Installing: /home/wheeltec/wheeltec_ros2/install/ldlidar/share/ldlidar/local_setup.sh
+[25.170s] -- Installing: /home/wheeltec/wheeltec_ros2/install/ldlidar/share/ldlidar/local_setup.zsh
+[25.170s] -- Installing: /home/wheeltec/wheeltec_ros2/install/ldlidar/share/ldlidar/local_setup.dsv
+[25.171s] -- Installing: /home/wheeltec/wheeltec_ros2/install/ldlidar/share/ldlidar/package.dsv
+[25.172s] -- Installing: /home/wheeltec/wheeltec_ros2/install/ldlidar/share/ament_index/resource_index/packages/ldlidar
+[25.173s] -- Installing: /home/wheeltec/wheeltec_ros2/install/ldlidar/share/ldlidar/cmake/ldlidarConfig.cmake
+[25.174s] -- Installing: /home/wheeltec/wheeltec_ros2/install/ldlidar/share/ldlidar/cmake/ldlidarConfig-version.cmake
+[25.174s] -- Installing: /home/wheeltec/wheeltec_ros2/install/ldlidar/share/ldlidar/package.xml
+[25.188s] Invoked command in '/home/wheeltec/wheeltec_ros2/build/ldlidar' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --install /home/wheeltec/wheeltec_ros2/build/ldlidar

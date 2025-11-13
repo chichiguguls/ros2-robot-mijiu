@@ -1,0 +1,394 @@
+[0.000000] (-) TimerEvent: {}
+[0.000335] (-) JobUnselected: {'identifier': 'ackermann_msgs'}
+[0.000549] (-) JobUnselected: {'identifier': 'aruco'}
+[0.001115] (-) JobUnselected: {'identifier': 'aruco_msgs'}
+[0.001329] (-) JobUnselected: {'identifier': 'aruco_ros'}
+[0.001541] (-) JobUnselected: {'identifier': 'astra_camera'}
+[0.001615] (-) JobUnselected: {'identifier': 'astra_camera_msgs'}
+[0.001670] (-) JobUnselected: {'identifier': 'auto_recharge_ros2'}
+[0.001722] (-) JobUnselected: {'identifier': 'bodyreader_msg'}
+[0.001771] (-) JobUnselected: {'identifier': 'costmap_queue'}
+[0.001820] (-) JobUnselected: {'identifier': 'dwb_core'}
+[0.001869] (-) JobUnselected: {'identifier': 'dwb_critics'}
+[0.001916] (-) JobUnselected: {'identifier': 'dwb_msgs'}
+[0.001964] (-) JobUnselected: {'identifier': 'dwb_plugins'}
+[0.002012] (-) JobUnselected: {'identifier': 'ldlidar'}
+[0.002059] (-) JobUnselected: {'identifier': 'ldlidar_sl_ros2'}
+[0.002108] (-) JobUnselected: {'identifier': 'ldlidar_stl_ros2'}
+[0.002157] (-) JobUnselected: {'identifier': 'lslidar_driver'}
+[0.002205] (-) JobUnselected: {'identifier': 'lslidar_msgs'}
+[0.002252] (-) JobUnselected: {'identifier': 'nav2_amcl'}
+[0.002301] (-) JobUnselected: {'identifier': 'nav2_behavior_tree'}
+[0.002348] (-) JobUnselected: {'identifier': 'nav2_behaviors'}
+[0.002396] (-) JobUnselected: {'identifier': 'nav2_bringup'}
+[0.002442] (-) JobUnselected: {'identifier': 'nav2_bt_navigator'}
+[0.002489] (-) JobUnselected: {'identifier': 'nav2_collision_monitor'}
+[0.002536] (-) JobUnselected: {'identifier': 'nav2_common'}
+[0.002583] (-) JobUnselected: {'identifier': 'nav2_constrained_smoother'}
+[0.002631] (-) JobUnselected: {'identifier': 'nav2_controller'}
+[0.002679] (-) JobUnselected: {'identifier': 'nav2_core'}
+[0.002727] (-) JobUnselected: {'identifier': 'nav2_costmap_2d'}
+[0.002774] (-) JobUnselected: {'identifier': 'nav2_dwb_controller'}
+[0.002821] (-) JobUnselected: {'identifier': 'nav2_lifecycle_manager'}
+[0.002868] (-) JobUnselected: {'identifier': 'nav2_map_server'}
+[0.002916] (-) JobUnselected: {'identifier': 'nav2_mppi_controller'}
+[0.002964] (-) JobUnselected: {'identifier': 'nav2_msgs'}
+[0.003014] (-) JobUnselected: {'identifier': 'nav2_navfn_planner'}
+[0.003065] (-) JobUnselected: {'identifier': 'nav2_planner'}
+[0.003114] (-) JobUnselected: {'identifier': 'nav2_regulated_pure_pursuit_controller'}
+[0.003164] (-) JobUnselected: {'identifier': 'nav2_rotation_shim_controller'}
+[0.003215] (-) JobUnselected: {'identifier': 'nav2_rviz_plugins'}
+[0.003257] (-) JobUnselected: {'identifier': 'nav2_simple_commander'}
+[0.003283] (-) JobUnselected: {'identifier': 'nav2_smac_planner'}
+[0.003307] (-) JobUnselected: {'identifier': 'nav2_smoother'}
+[0.003331] (-) JobUnselected: {'identifier': 'nav2_theta_star_planner'}
+[0.003354] (-) JobUnselected: {'identifier': 'nav2_util'}
+[0.003378] (-) JobUnselected: {'identifier': 'nav2_velocity_smoother'}
+[0.003401] (-) JobUnselected: {'identifier': 'nav2_voxel_grid'}
+[0.003424] (-) JobUnselected: {'identifier': 'nav2_waypoint_cycle'}
+[0.003447] (-) JobUnselected: {'identifier': 'nav2_waypoint_follower'}
+[0.003471] (-) JobUnselected: {'identifier': 'nav_2d_msgs'}
+[0.003657] (-) JobUnselected: {'identifier': 'nav_2d_utils'}
+[0.003714] (-) JobUnselected: {'identifier': 'navigation2'}
+[0.003756] (-) JobUnselected: {'identifier': 'nmea_msgs'}
+[0.003796] (-) JobUnselected: {'identifier': 'nmea_navsat_driver'}
+[0.003921] (-) JobUnselected: {'identifier': 'ollama_ros_chat'}
+[0.003977] (-) JobUnselected: {'identifier': 'ollama_ros_msgs'}
+[0.004003] (-) JobUnselected: {'identifier': 'openslam_gmapping'}
+[0.004028] (-) JobUnselected: {'identifier': 'orb_slam2_ros'}
+[0.004051] (-) JobUnselected: {'identifier': 'qt_ros_test'}
+[0.004074] (-) JobUnselected: {'identifier': 'rplidar_ros'}
+[0.004097] (-) JobUnselected: {'identifier': 'serial'}
+[0.004120] (-) JobUnselected: {'identifier': 'simple_follower_ros2'}
+[0.004149] (-) JobUnselected: {'identifier': 'slam_gmapping'}
+[0.004199] (-) JobUnselected: {'identifier': 'tf2_tools'}
+[0.004228] (-) JobUnselected: {'identifier': 'tts'}
+[0.004271] (-) JobUnselected: {'identifier': 'turn_on_wheeltec_robot'}
+[0.004297] (-) JobUnselected: {'identifier': 'ublox'}
+[0.004320] (-) JobUnselected: {'identifier': 'ublox_gps'}
+[0.004344] (-) JobUnselected: {'identifier': 'ublox_msgs'}
+[0.004367] (-) JobUnselected: {'identifier': 'ublox_serialization'}
+[0.004390] (-) JobUnselected: {'identifier': 'ultralytics_ros2'}
+[0.004413] (-) JobUnselected: {'identifier': 'usb_cam'}
+[0.004450] (-) JobUnselected: {'identifier': 'web_video_server'}
+[0.004558] (-) JobUnselected: {'identifier': 'wheeltec_aiui'}
+[0.004609] (-) JobUnselected: {'identifier': 'wheeltec_cartographer'}
+[0.004663] (-) JobUnselected: {'identifier': 'wheeltec_dual_rtk_driver'}
+[0.004704] (-) JobUnselected: {'identifier': 'wheeltec_gps_driver'}
+[0.004732] (-) JobUnselected: {'identifier': 'wheeltec_joy'}
+[0.004769] (-) JobUnselected: {'identifier': 'wheeltec_mic_msg'}
+[0.004818] (-) JobUnselected: {'identifier': 'wheeltec_mic_ros2'}
+[0.004845] (-) JobUnselected: {'identifier': 'wheeltec_multi'}
+[0.004869] (-) JobUnselected: {'identifier': 'wheeltec_nav2'}
+[0.004892] (-) JobUnselected: {'identifier': 'wheeltec_path_follow'}
+[0.004915] (-) JobUnselected: {'identifier': 'wheeltec_robot_kcf'}
+[0.004937] (-) JobUnselected: {'identifier': 'wheeltec_robot_keyboard'}
+[0.004982] (-) JobUnselected: {'identifier': 'wheeltec_robot_msg'}
+[0.005022] (-) JobUnselected: {'identifier': 'wheeltec_robot_rrt'}
+[0.005070] (-) JobUnselected: {'identifier': 'wheeltec_robot_rtab'}
+[0.005159] (-) JobUnselected: {'identifier': 'wheeltec_robot_urdf'}
+[0.005207] (-) JobUnselected: {'identifier': 'wheeltec_rrt_msg'}
+[0.005233] (-) JobUnselected: {'identifier': 'wheeltec_rviz2'}
+[0.005257] (-) JobUnselected: {'identifier': 'wheeltec_slam_toolbox'}
+[0.005280] (-) JobUnselected: {'identifier': 'yesense_interface'}
+[0.005303] (-) JobUnselected: {'identifier': 'yesense_std_ros2'}
+[0.005333] (bodyreader) JobQueued: {'identifier': 'bodyreader', 'dependencies': OrderedDict([('bodyreader_msg', '/home/wheeltec/wheeltec_ros2/install/bodyreader_msg'), ('nav2_common', '/home/wheeltec/wheeltec_ros2/install/nav2_common'), ('serial', '/home/wheeltec/wheeltec_ros2/install/serial'), ('nav2_msgs', '/home/wheeltec/wheeltec_ros2/install/nav2_msgs')])}
+[0.005385] (bodyreader) JobStarted: {'identifier': 'bodyreader'}
+[0.055931] (bodyreader) JobProgress: {'identifier': 'bodyreader', 'progress': 'cmake'}
+[0.057511] (bodyreader) JobProgress: {'identifier': 'bodyreader', 'progress': 'build'}
+[0.058779] (bodyreader) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/wheeltec/wheeltec_ros2/build/bodyreader', '--', '-j6', '-l6'], 'cwd': '/home/wheeltec/wheeltec_ros2/build/bodyreader', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'wheeltec'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/wheeltec/wheeltec_ros2/install/nav2_msgs/lib:/home/wheeltec/wheeltec_ros2/install/bodyreader_msg/lib:/usr/lib/aarch64-linux-gnu:/home/wheeltec/wheeltec_ros2/install/yesense_interface/lib:/home/wheeltec/wheeltec_ros2/install/wheeltec_rrt_msg/lib:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/lib:/home/wheeltec/wheeltec_ros2/install/turn_on_wheeltec_robot/lib:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_msg/lib:/home/wheeltec/wheeltec_ros2/install/wheeltec_mic_msg/lib:/home/wheeltec/wheeltec_ros2/install/usb_cam/lib:/home/wheeltec/wheeltec_ros2/install/ublox_gps/lib:/home/wheeltec/wheeltec_ros2/install/ublox_msgs/lib:/home/wheeltec/wheeltec_ros2/install/serial/lib:/home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/lib:/home/wheeltec/wheeltec_ros2/install/openslam_gmapping/lib:/home/wheeltec/wheeltec_ros2/install/ollama_ros_msgs/lib:/home/wheeltec/wheeltec_ros2/install/nmea_msgs/lib:/home/wheeltec/wheeltec_ros2/install/nav2_smoother/lib:/home/wheeltec/wheeltec_ros2/install/nav2_controller/lib:/home/wheeltec/wheeltec_ros2/install/dwb_plugins/lib:/home/wheeltec/wheeltec_ros2/install/dwb_critics/lib:/home/wheeltec/wheeltec_ros2/install/dwb_core/lib:/home/wheeltec/wheeltec_ros2/install/nav_2d_utils/lib:/home/wheeltec/wheeltec_ros2/install/dwb_msgs/lib:/home/wheeltec/wheeltec_ros2/install/nav_2d_msgs/lib:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_follower/lib:/home/wheeltec/wheeltec_ros2/install/nav2_theta_star_planner/lib:/home/wheeltec/wheeltec_ros2/install/nav2_smac_planner/lib:/home/wheeltec/wheeltec_ros2/install/nav2_rotation_shim_controller/lib:/home/wheeltec/wheeltec_ros2/install/nav2_regulated_pure_pursuit_controller/lib:/home/wheeltec/wheeltec_ros2/install/nav2_planner/lib:/home/wheeltec/wheeltec_ros2/install/nav2_navfn_planner/lib:/home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/lib:/home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/lib:/home/wheeltec/wheeltec_ros2/install/nav2_behaviors/lib:/home/wheeltec/wheeltec_ros2/install/nav2_collision_monitor/lib:/home/wheeltec/wheeltec_ros2/install/costmap_queue/lib:/home/wheeltec/wheeltec_ros2/install/nav2_costmap_2d/lib:/home/wheeltec/wheeltec_ros2/install/nav2_voxel_grid/lib:/home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother/lib:/home/wheeltec/wheeltec_ros2/install/nav2_rviz_plugins/lib:/home/wheeltec/wheeltec_ros2/install/nav2_map_server/lib:/home/wheeltec/wheeltec_ros2/install/nav2_lifecycle_manager/lib:/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib:/home/wheeltec/wheeltec_ros2/install/nav2_amcl/lib:/home/wheeltec/wheeltec_ros2/install/nav2_util/lib:/home/wheeltec/wheeltec_ros2/install/lslidar_msgs/lib:/home/wheeltec/wheeltec_ros2/install/astra_camera/lib:/home/wheeltec/wheeltec_ros2/install/astra_camera_msgs/lib:/home/wheeltec/wheeltec_ros2/install/aruco_ros/lib:/home/wheeltec/wheeltec_ros2/install/aruco_msgs/lib:/home/wheeltec/wheeltec_ros2/install/aruco/lib:/home/wheeltec/wheeltec_ros2/install/ackermann_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/wheeltec'), ('OLDPWD', '/home/wheeltec'), ('DESKTOP_SESSION', 'ubuntu'), ('JETSON_L4T', '36.4.3'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('JETSON_MODEL', 'NVIDIA Jetson Orin Nano Engineering Reference Developer Kit Super'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('MANAGERPID', '1443'), ('SYSTEMD_EXEC_PID', '2396'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator21a9d5db22c73a993ff0b42f64b396873'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '11844'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/wheeltec/wheeltec_ros2/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'wheeltec'), ('JETSON_MODULE', 'NVIDIA Jetson Orin NX (8GB ram)'), ('JETSON_SERIAL_NUMBER', '1421023065183'), ('JOURNAL_STREAM', '8:46596'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', ':/opt/opencv_410/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'wheeltec'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/wheeltec:@/tmp/.ICE-unix/1910,unix/wheeltec:/tmp/.ICE-unix/1910'), ('INVOCATION_ID', '4111bc9987ac42a39195b933b413689a'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('JETSON_SOC', 'tegra234'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/wheeltec/wheeltec_ros2/install/yesense_std_ros2:/home/wheeltec/wheeltec_ros2/install/yesense_interface:/home/wheeltec/wheeltec_ros2/install/wheeltec_slam_toolbox:/home/wheeltec/wheeltec_ros2/install/wheeltec_rviz2:/home/wheeltec/wheeltec_ros2/install/wheeltec_rrt_msg:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_urdf:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rtab:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/turn_on_wheeltec_robot:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_msg:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_kcf:/home/wheeltec/wheeltec_ros2/install/wheeltec_path_follow:/home/wheeltec/wheeltec_ros2/install/wheeltec_nav2:/home/wheeltec/wheeltec_ros2/install/wheeltec_multi:/home/wheeltec/wheeltec_ros2/install/wheeltec_mic_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_mic_msg:/home/wheeltec/wheeltec_ros2/install/wheeltec_joy:/home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver:/home/wheeltec/wheeltec_ros2/install/wheeltec_dual_rtk_driver:/home/wheeltec/wheeltec_ros2/install/wheeltec_cartographer:/home/wheeltec/wheeltec_ros2/install/wheeltec_aiui:/home/wheeltec/wheeltec_ros2/install/web_video_server:/home/wheeltec/wheeltec_ros2/install/usb_cam:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/ublox:/home/wheeltec/wheeltec_ros2/install/ublox_gps:/home/wheeltec/wheeltec_ros2/install/ublox_msgs:/home/wheeltec/wheeltec_ros2/install/ublox_serialization:/home/wheeltec/wheeltec_ros2/install/tts:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/slam_gmapping:/home/wheeltec/wheeltec_ros2/install/bodyreader:/home/wheeltec/wheeltec_ros2/install/serial:/home/wheeltec/wheeltec_ros2/install/rplidar_ros:/home/wheeltec/wheeltec_ros2/install/qt_ros_test:/home/wheeltec/wheeltec_ros2/install/orb_slam2_ros:/home/wheeltec/wheeltec_ros2/install/openslam_gmapping:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/ollama_ros_msgs:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nmea_msgs:/home/wheeltec/wheeltec_ros2/install/nav2_bringup:/home/wheeltec/wheeltec_ros2/install/navigation2:/home/wheeltec/wheeltec_ros2/install/nav2_smoother:/home/wheeltec/wheeltec_ros2/install/nav2_dwb_controller:/home/wheeltec/wheeltec_ros2/install/nav2_controller:/home/wheeltec/wheeltec_ros2/install/dwb_plugins:/home/wheeltec/wheeltec_ros2/install/dwb_critics:/home/wheeltec/wheeltec_ros2/install/dwb_core:/home/wheeltec/wheeltec_ros2/install/nav_2d_utils:/home/wheeltec/wheeltec_ros2/install/dwb_msgs:/home/wheeltec/wheeltec_ros2/install/nav_2d_msgs:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_follower:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_theta_star_planner:/home/wheeltec/wheeltec_ros2/install/nav2_smac_planner:/home/wheeltec/wheeltec_ros2/install/nav2_rotation_shim_controller:/home/wheeltec/wheeltec_ros2/install/nav2_regulated_pure_pursuit_controller:/home/wheeltec/wheeltec_ros2/install/nav2_planner:/home/wheeltec/wheeltec_ros2/install/nav2_navfn_planner:/home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller:/home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator:/home/wheeltec/wheeltec_ros2/install/nav2_behaviors:/home/wheeltec/wheeltec_ros2/install/nav2_core:/home/wheeltec/wheeltec_ros2/install/nav2_collision_monitor:/home/wheeltec/wheeltec_ros2/install/costmap_queue:/home/wheeltec/wheeltec_ros2/install/nav2_costmap_2d:/home/wheeltec/wheeltec_ros2/install/nav2_voxel_grid:/home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother:/home/wheeltec/wheeltec_ros2/install/nav2_rviz_plugins:/home/wheeltec/wheeltec_ros2/install/nav2_map_server:/home/wheeltec/wheeltec_ros2/install/nav2_lifecycle_manager:/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree:/home/wheeltec/wheeltec_ros2/install/nav2_amcl:/home/wheeltec/wheeltec_ros2/install/nav2_util:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/nav2_msgs:/home/wheeltec/wheeltec_ros2/install/nav2_common:/home/wheeltec/wheeltec_ros2/install/lslidar_driver:/home/wheeltec/wheeltec_ros2/install/lslidar_msgs:/home/wheeltec/wheeltec_ros2/install/ldlidar_stl_ros2:/home/wheeltec/wheeltec_ros2/install/ldlidar_sl_ros2:/home/wheeltec/wheeltec_ros2/install/ldlidar:/home/wheeltec/wheeltec_ros2/install/bodyreader_msg:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/home/wheeltec/wheeltec_ros2/install/astra_camera:/home/wheeltec/wheeltec_ros2/install/astra_camera_msgs:/home/wheeltec/wheeltec_ros2/install/aruco_ros:/home/wheeltec/wheeltec_ros2/install/aruco_msgs:/home/wheeltec/wheeltec_ros2/install/aruco:/home/wheeltec/wheeltec_ros2/install/ackermann_msgs:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:f42ad137-931b-45ac-b7e9-dd59f285cd4b'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('JETSON_CUDA_ARCH_BIN', '8.7'), ('PWD', '/home/wheeltec/wheeltec_ros2/build/bodyreader'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/wheeltec/wheeltec_ros2/install/yesense_interface/local/lib/python3.10/dist-packages:/home/wheeltec/wheeltec_ros2/install/wheeltec_rrt_msg/local/lib/python3.10/dist-packages:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2/lib/python3.10/site-packages:/home/wheeltec/wheeltec_ros2/install/turn_on_wheeltec_robot/local/lib/python3.10/dist-packages:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_msg/local/lib/python3.10/dist-packages:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard/lib/python3.10/site-packages:/home/wheeltec/wheeltec_ros2/install/wheeltec_mic_msg/local/lib/python3.10/dist-packages:/home/wheeltec/wheeltec_ros2/install/wheeltec_dual_rtk_driver/lib/python3.10/site-packages:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2/lib/python3.10/site-packages:/home/wheeltec/wheeltec_ros2/install/ublox_msgs/local/lib/python3.10/dist-packages:/home/wheeltec/wheeltec_ros2/install/tf2_tools/lib/python3.10/site-packages:/home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/local/lib/python3.10/dist-packages:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat/lib/python3.10/site-packages:/home/wheeltec/wheeltec_ros2/install/ollama_ros_msgs/local/lib/python3.10/dist-packages:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver/lib/python3.10/site-packages:/home/wheeltec/wheeltec_ros2/install/nmea_msgs/local/lib/python3.10/dist-packages:/home/wheeltec/wheeltec_ros2/install/dwb_msgs/local/lib/python3.10/dist-packages:/home/wheeltec/wheeltec_ros2/install/nav_2d_msgs/local/lib/python3.10/dist-packages:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle/lib/python3.10/site-packages:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander/lib/python3.10/site-packages:/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/wheeltec/wheeltec_ros2/install/nav2_common/local/lib/python3.10/dist-packages:/home/wheeltec/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages:/home/wheeltec/wheeltec_ros2/install/bodyreader_msg/local/lib/python3.10/dist-packages:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2/lib/python3.10/site-packages:/home/wheeltec/wheeltec_ros2/install/astra_camera_msgs/local/lib/python3.10/dist-packages:/home/wheeltec/wheeltec_ros2/install/aruco_msgs/local/lib/python3.10/dist-packages:/home/wheeltec/wheeltec_ros2/install/ackermann_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('JETSON_JETPACK', '6.2'), ('CMAKE_PREFIX_PATH', '/home/wheeltec/wheeltec_ros2/install/nav2_msgs:/home/wheeltec/wheeltec_ros2/install/serial:/home/wheeltec/wheeltec_ros2/install/nav2_common:/home/wheeltec/wheeltec_ros2/install/bodyreader_msg:/home/wheeltec/wheeltec_ros2/install/yesense_std_ros2:/home/wheeltec/wheeltec_ros2/install/yesense_interface:/home/wheeltec/wheeltec_ros2/install/wheeltec_slam_toolbox:/home/wheeltec/wheeltec_ros2/install/wheeltec_rviz2:/home/wheeltec/wheeltec_ros2/install/wheeltec_rrt_msg:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_urdf:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rtab:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt:/home/wheeltec/wheeltec_ros2/install/turn_on_wheeltec_robot:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_msg:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_kcf:/home/wheeltec/wheeltec_ros2/install/wheeltec_path_follow:/home/wheeltec/wheeltec_ros2/install/wheeltec_nav2:/home/wheeltec/wheeltec_ros2/install/wheeltec_multi:/home/wheeltec/wheeltec_ros2/install/wheeltec_mic_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_mic_msg:/home/wheeltec/wheeltec_ros2/install/wheeltec_joy:/home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver:/home/wheeltec/wheeltec_ros2/install/wheeltec_cartographer:/home/wheeltec/wheeltec_ros2/install/wheeltec_aiui:/home/wheeltec/wheeltec_ros2/install/web_video_server:/home/wheeltec/wheeltec_ros2/install/usb_cam:/home/wheeltec/wheeltec_ros2/install/ublox:/home/wheeltec/wheeltec_ros2/install/ublox_gps:/home/wheeltec/wheeltec_ros2/install/ublox_msgs:/home/wheeltec/wheeltec_ros2/install/ublox_serialization:/home/wheeltec/wheeltec_ros2/install/tts:/home/wheeltec/wheeltec_ros2/install/slam_gmapping:/home/wheeltec/wheeltec_ros2/install/bodyreader:/home/wheeltec/wheeltec_ros2/install/rplidar_ros:/home/wheeltec/wheeltec_ros2/install/qt_ros_test:/home/wheeltec/wheeltec_ros2/install/orb_slam2_ros:/home/wheeltec/wheeltec_ros2/install/openslam_gmapping:/home/wheeltec/wheeltec_ros2/install/ollama_ros_msgs:/home/wheeltec/wheeltec_ros2/install/nmea_msgs:/home/wheeltec/wheeltec_ros2/install/nav2_bringup:/home/wheeltec/wheeltec_ros2/install/navigation2:/home/wheeltec/wheeltec_ros2/install/nav2_smoother:/home/wheeltec/wheeltec_ros2/install/nav2_dwb_controller:/home/wheeltec/wheeltec_ros2/install/nav2_controller:/home/wheeltec/wheeltec_ros2/install/dwb_plugins:/home/wheeltec/wheeltec_ros2/install/dwb_critics:/home/wheeltec/wheeltec_ros2/install/dwb_core:/home/wheeltec/wheeltec_ros2/install/nav_2d_utils:/home/wheeltec/wheeltec_ros2/install/dwb_msgs:/home/wheeltec/wheeltec_ros2/install/nav_2d_msgs:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_follower:/home/wheeltec/wheeltec_ros2/install/nav2_theta_star_planner:/home/wheeltec/wheeltec_ros2/install/nav2_smac_planner:/home/wheeltec/wheeltec_ros2/install/nav2_rotation_shim_controller:/home/wheeltec/wheeltec_ros2/install/nav2_regulated_pure_pursuit_controller:/home/wheeltec/wheeltec_ros2/install/nav2_planner:/home/wheeltec/wheeltec_ros2/install/nav2_navfn_planner:/home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller:/home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator:/home/wheeltec/wheeltec_ros2/install/nav2_behaviors:/home/wheeltec/wheeltec_ros2/install/nav2_core:/home/wheeltec/wheeltec_ros2/install/nav2_collision_monitor:/home/wheeltec/wheeltec_ros2/install/costmap_queue:/home/wheeltec/wheeltec_ros2/install/nav2_costmap_2d:/home/wheeltec/wheeltec_ros2/install/nav2_voxel_grid:/home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother:/home/wheeltec/wheeltec_ros2/install/nav2_rviz_plugins:/home/wheeltec/wheeltec_ros2/install/nav2_map_server:/home/wheeltec/wheeltec_ros2/install/nav2_lifecycle_manager:/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree:/home/wheeltec/wheeltec_ros2/install/nav2_amcl:/home/wheeltec/wheeltec_ros2/install/nav2_util:/home/wheeltec/wheeltec_ros2/install/lslidar_driver:/home/wheeltec/wheeltec_ros2/install/lslidar_msgs:/home/wheeltec/wheeltec_ros2/install/ldlidar_stl_ros2:/home/wheeltec/wheeltec_ros2/install/ldlidar_sl_ros2:/home/wheeltec/wheeltec_ros2/install/ldlidar:/home/wheeltec/wheeltec_ros2/install/astra_camera:/home/wheeltec/wheeltec_ros2/install/astra_camera_msgs:/home/wheeltec/wheeltec_ros2/install/aruco_ros:/home/wheeltec/wheeltec_ros2/install/aruco_msgs:/home/wheeltec/wheeltec_ros2/install/aruco:/home/wheeltec/wheeltec_ros2/install/ackermann_msgs:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/wheeltec_dual_rtk_driver:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble'), ('JETSON_P_NUMBER', 'p3767-0001')]), 'shell': False}
+[0.099329] (-) TimerEvent: {}
+[0.185880] (bodyreader) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target main\x1b[0m\n'}
+[0.186352] (bodyreader) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target interaction\x1b[0m\n'}
+[0.186560] (bodyreader) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target follower\x1b[0m\n'}
+[0.187006] (bodyreader) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target image_trans\x1b[0m\n'}
+[0.190118] (bodyreader) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target bodydata_process\x1b[0m\n'}
+[0.196659] (bodyreader) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target feedback\x1b[0m\n'}
+[0.199469] (-) TimerEvent: {}
+[0.253352] (bodyreader) StdoutLine: {'line': b'[ 58%] Built target feedback\n'}
+[0.253788] (bodyreader) StdoutLine: {'line': b'[ 58%] Built target follower\n'}
+[0.253931] (bodyreader) StdoutLine: {'line': b'[ 58%] Built target main\n'}
+[0.254162] (bodyreader) StdoutLine: {'line': b'[ 75%] Built target interaction\n'}
+[0.254312] (bodyreader) StdoutLine: {'line': b'[ 58%] \x1b[32mBuilding CXX object CMakeFiles/bodydata_process.dir/src/bodydata_process.cpp.o\x1b[0m\n'}
+[0.254495] (bodyreader) StdoutLine: {'line': b'[ 91%] Built target image_trans\n'}
+[0.299640] (-) TimerEvent: {}
+[0.400276] (-) TimerEvent: {}
+[0.500955] (-) TimerEvent: {}
+[0.601578] (-) TimerEvent: {}
+[0.702220] (-) TimerEvent: {}
+[0.802907] (-) TimerEvent: {}
+[0.903545] (-) TimerEvent: {}
+[1.004158] (-) TimerEvent: {}
+[1.104770] (-) TimerEvent: {}
+[1.205407] (-) TimerEvent: {}
+[1.306018] (-) TimerEvent: {}
+[1.406648] (-) TimerEvent: {}
+[1.507331] (-) TimerEvent: {}
+[1.607929] (-) TimerEvent: {}
+[1.708517] (-) TimerEvent: {}
+[1.809134] (-) TimerEvent: {}
+[1.909744] (-) TimerEvent: {}
+[2.010357] (-) TimerEvent: {}
+[2.110955] (-) TimerEvent: {}
+[2.211561] (-) TimerEvent: {}
+[2.312191] (-) TimerEvent: {}
+[2.412822] (-) TimerEvent: {}
+[2.513453] (-) TimerEvent: {}
+[2.614055] (-) TimerEvent: {}
+[2.714659] (-) TimerEvent: {}
+[2.815260] (-) TimerEvent: {}
+[2.915867] (-) TimerEvent: {}
+[3.016468] (-) TimerEvent: {}
+[3.117094] (-) TimerEvent: {}
+[3.217691] (-) TimerEvent: {}
+[3.318297] (-) TimerEvent: {}
+[3.418889] (-) TimerEvent: {}
+[3.519489] (-) TimerEvent: {}
+[3.620067] (-) TimerEvent: {}
+[3.720652] (-) TimerEvent: {}
+[3.821300] (-) TimerEvent: {}
+[3.922022] (-) TimerEvent: {}
+[4.022646] (-) TimerEvent: {}
+[4.123290] (-) TimerEvent: {}
+[4.223907] (-) TimerEvent: {}
+[4.324544] (-) TimerEvent: {}
+[4.425180] (-) TimerEvent: {}
+[4.525793] (-) TimerEvent: {}
+[4.626405] (-) TimerEvent: {}
+[4.727012] (-) TimerEvent: {}
+[4.827622] (-) TimerEvent: {}
+[4.928225] (-) TimerEvent: {}
+[5.028751] (-) TimerEvent: {}
+[5.129386] (-) TimerEvent: {}
+[5.230021] (-) TimerEvent: {}
+[5.330631] (-) TimerEvent: {}
+[5.431208] (-) TimerEvent: {}
+[5.531725] (-) TimerEvent: {}
+[5.632298] (-) TimerEvent: {}
+[5.732778] (-) TimerEvent: {}
+[5.833321] (-) TimerEvent: {}
+[5.933948] (-) TimerEvent: {}
+[6.034556] (-) TimerEvent: {}
+[6.135174] (-) TimerEvent: {}
+[6.235784] (-) TimerEvent: {}
+[6.336401] (-) TimerEvent: {}
+[6.437023] (-) TimerEvent: {}
+[6.537720] (-) TimerEvent: {}
+[6.638393] (-) TimerEvent: {}
+[6.738984] (-) TimerEvent: {}
+[6.839589] (-) TimerEvent: {}
+[6.940197] (-) TimerEvent: {}
+[7.040811] (-) TimerEvent: {}
+[7.141446] (-) TimerEvent: {}
+[7.242048] (-) TimerEvent: {}
+[7.342644] (-) TimerEvent: {}
+[7.443253] (-) TimerEvent: {}
+[7.543850] (-) TimerEvent: {}
+[7.644449] (-) TimerEvent: {}
+[7.745022] (-) TimerEvent: {}
+[7.845623] (-) TimerEvent: {}
+[7.946221] (-) TimerEvent: {}
+[8.046832] (-) TimerEvent: {}
+[8.147436] (-) TimerEvent: {}
+[8.248022] (-) TimerEvent: {}
+[8.348626] (-) TimerEvent: {}
+[8.449235] (-) TimerEvent: {}
+[8.549833] (-) TimerEvent: {}
+[8.650433] (-) TimerEvent: {}
+[8.751023] (-) TimerEvent: {}
+[8.851614] (-) TimerEvent: {}
+[8.952197] (-) TimerEvent: {}
+[9.052813] (-) TimerEvent: {}
+[9.153474] (-) TimerEvent: {}
+[9.254088] (-) TimerEvent: {}
+[9.354705] (-) TimerEvent: {}
+[9.455340] (-) TimerEvent: {}
+[9.555968] (-) TimerEvent: {}
+[9.656589] (-) TimerEvent: {}
+[9.757188] (-) TimerEvent: {}
+[9.857799] (-) TimerEvent: {}
+[9.958400] (-) TimerEvent: {}
+[10.059000] (-) TimerEvent: {}
+[10.159601] (-) TimerEvent: {}
+[10.260202] (-) TimerEvent: {}
+[10.360806] (-) TimerEvent: {}
+[10.461429] (-) TimerEvent: {}
+[10.562057] (-) TimerEvent: {}
+[10.662669] (-) TimerEvent: {}
+[10.763277] (-) TimerEvent: {}
+[10.863853] (-) TimerEvent: {}
+[10.964431] (-) TimerEvent: {}
+[11.065000] (-) TimerEvent: {}
+[11.165599] (-) TimerEvent: {}
+[11.266192] (-) TimerEvent: {}
+[11.366781] (-) TimerEvent: {}
+[11.467380] (-) TimerEvent: {}
+[11.567996] (-) TimerEvent: {}
+[11.668646] (-) TimerEvent: {}
+[11.769255] (-) TimerEvent: {}
+[11.869858] (-) TimerEvent: {}
+[11.970460] (-) TimerEvent: {}
+[12.071070] (-) TimerEvent: {}
+[12.171681] (-) TimerEvent: {}
+[12.272304] (-) TimerEvent: {}
+[12.372934] (-) TimerEvent: {}
+[12.473588] (-) TimerEvent: {}
+[12.574206] (-) TimerEvent: {}
+[12.674813] (-) TimerEvent: {}
+[12.775392] (-) TimerEvent: {}
+[12.875965] (-) TimerEvent: {}
+[12.976532] (-) TimerEvent: {}
+[13.077114] (-) TimerEvent: {}
+[13.177689] (-) TimerEvent: {}
+[13.278277] (-) TimerEvent: {}
+[13.378855] (-) TimerEvent: {}
+[13.479433] (-) TimerEvent: {}
+[13.580004] (-) TimerEvent: {}
+[13.680576] (-) TimerEvent: {}
+[13.781162] (-) TimerEvent: {}
+[13.881741] (-) TimerEvent: {}
+[13.982316] (-) TimerEvent: {}
+[14.082906] (-) TimerEvent: {}
+[14.183512] (-) TimerEvent: {}
+[14.284118] (-) TimerEvent: {}
+[14.384709] (-) TimerEvent: {}
+[14.485322] (-) TimerEvent: {}
+[14.585905] (-) TimerEvent: {}
+[14.686490] (-) TimerEvent: {}
+[14.787061] (-) TimerEvent: {}
+[14.887645] (-) TimerEvent: {}
+[14.988255] (-) TimerEvent: {}
+[15.088836] (-) TimerEvent: {}
+[15.189438] (-) TimerEvent: {}
+[15.290023] (-) TimerEvent: {}
+[15.390602] (-) TimerEvent: {}
+[15.491192] (-) TimerEvent: {}
+[15.591770] (-) TimerEvent: {}
+[15.692352] (-) TimerEvent: {}
+[15.792932] (-) TimerEvent: {}
+[15.893527] (-) TimerEvent: {}
+[15.994109] (-) TimerEvent: {}
+[16.110878] (-) TimerEvent: {}
+[16.211455] (-) TimerEvent: {}
+[16.312034] (-) TimerEvent: {}
+[16.412615] (-) TimerEvent: {}
+[16.513200] (-) TimerEvent: {}
+[16.613804] (-) TimerEvent: {}
+[16.714444] (-) TimerEvent: {}
+[16.815056] (-) TimerEvent: {}
+[16.915675] (-) TimerEvent: {}
+[17.016301] (-) TimerEvent: {}
+[17.116915] (-) TimerEvent: {}
+[17.217562] (-) TimerEvent: {}
+[17.318185] (-) TimerEvent: {}
+[17.418825] (-) TimerEvent: {}
+[17.519454] (-) TimerEvent: {}
+[17.620063] (-) TimerEvent: {}
+[17.720683] (-) TimerEvent: {}
+[17.821324] (-) TimerEvent: {}
+[17.921908] (-) TimerEvent: {}
+[18.022491] (-) TimerEvent: {}
+[18.123054] (-) TimerEvent: {}
+[18.223625] (-) TimerEvent: {}
+[18.324203] (-) TimerEvent: {}
+[18.424790] (-) TimerEvent: {}
+[18.525374] (-) TimerEvent: {}
+[18.625942] (-) TimerEvent: {}
+[18.726470] (-) TimerEvent: {}
+[18.827050] (-) TimerEvent: {}
+[18.927616] (-) TimerEvent: {}
+[19.028171] (-) TimerEvent: {}
+[19.128753] (-) TimerEvent: {}
+[19.229402] (-) TimerEvent: {}
+[19.330014] (-) TimerEvent: {}
+[19.430634] (-) TimerEvent: {}
+[19.531204] (-) TimerEvent: {}
+[19.631770] (-) TimerEvent: {}
+[19.732333] (-) TimerEvent: {}
+[19.832886] (-) TimerEvent: {}
+[19.933497] (-) TimerEvent: {}
+[20.034060] (-) TimerEvent: {}
+[20.134622] (-) TimerEvent: {}
+[20.235196] (-) TimerEvent: {}
+[20.335909] (-) TimerEvent: {}
+[20.436782] (-) TimerEvent: {}
+[20.537421] (-) TimerEvent: {}
+[20.637994] (-) TimerEvent: {}
+[20.738577] (-) TimerEvent: {}
+[20.839151] (-) TimerEvent: {}
+[20.939989] (-) TimerEvent: {}
+[21.040577] (-) TimerEvent: {}
+[21.141170] (-) TimerEvent: {}
+[21.241738] (-) TimerEvent: {}
+[21.342317] (-) TimerEvent: {}
+[21.442962] (-) TimerEvent: {}
+[21.543544] (-) TimerEvent: {}
+[21.644170] (-) TimerEvent: {}
+[21.744776] (-) TimerEvent: {}
+[21.845401] (-) TimerEvent: {}
+[21.946018] (-) TimerEvent: {}
+[22.046613] (-) TimerEvent: {}
+[22.147200] (-) TimerEvent: {}
+[22.219826] (bodyreader) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable bodydata_process\x1b[0m\n'}
+[22.247375] (-) TimerEvent: {}
+[22.348036] (-) TimerEvent: {}
+[22.448838] (-) TimerEvent: {}
+[22.549747] (-) TimerEvent: {}
+[22.650442] (-) TimerEvent: {}
+[22.751472] (-) TimerEvent: {}
+[22.852701] (-) TimerEvent: {}
+[22.953328] (-) TimerEvent: {}
+[23.054090] (-) TimerEvent: {}
+[23.154707] (-) TimerEvent: {}
+[23.255337] (-) TimerEvent: {}
+[23.355971] (-) TimerEvent: {}
+[23.430890] (bodyreader) StdoutLine: {'line': b'[100%] Built target bodydata_process\n'}
+[23.456146] (-) TimerEvent: {}
+[23.467778] (bodyreader) CommandEnded: {'returncode': 0}
+[23.471274] (bodyreader) JobProgress: {'identifier': 'bodyreader', 'progress': 'install'}
+[23.488102] (bodyreader) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/wheeltec/wheeltec_ros2/build/bodyreader'], 'cwd': '/home/wheeltec/wheeltec_ros2/build/bodyreader', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'wheeltec'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/wheeltec/wheeltec_ros2/install/nav2_msgs/lib:/home/wheeltec/wheeltec_ros2/install/bodyreader_msg/lib:/usr/lib/aarch64-linux-gnu:/home/wheeltec/wheeltec_ros2/install/yesense_interface/lib:/home/wheeltec/wheeltec_ros2/install/wheeltec_rrt_msg/lib:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt/lib:/home/wheeltec/wheeltec_ros2/install/turn_on_wheeltec_robot/lib:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_msg/lib:/home/wheeltec/wheeltec_ros2/install/wheeltec_mic_msg/lib:/home/wheeltec/wheeltec_ros2/install/usb_cam/lib:/home/wheeltec/wheeltec_ros2/install/ublox_gps/lib:/home/wheeltec/wheeltec_ros2/install/ublox_msgs/lib:/home/wheeltec/wheeltec_ros2/install/serial/lib:/home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/lib:/home/wheeltec/wheeltec_ros2/install/openslam_gmapping/lib:/home/wheeltec/wheeltec_ros2/install/ollama_ros_msgs/lib:/home/wheeltec/wheeltec_ros2/install/nmea_msgs/lib:/home/wheeltec/wheeltec_ros2/install/nav2_smoother/lib:/home/wheeltec/wheeltec_ros2/install/nav2_controller/lib:/home/wheeltec/wheeltec_ros2/install/dwb_plugins/lib:/home/wheeltec/wheeltec_ros2/install/dwb_critics/lib:/home/wheeltec/wheeltec_ros2/install/dwb_core/lib:/home/wheeltec/wheeltec_ros2/install/nav_2d_utils/lib:/home/wheeltec/wheeltec_ros2/install/dwb_msgs/lib:/home/wheeltec/wheeltec_ros2/install/nav_2d_msgs/lib:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_follower/lib:/home/wheeltec/wheeltec_ros2/install/nav2_theta_star_planner/lib:/home/wheeltec/wheeltec_ros2/install/nav2_smac_planner/lib:/home/wheeltec/wheeltec_ros2/install/nav2_rotation_shim_controller/lib:/home/wheeltec/wheeltec_ros2/install/nav2_regulated_pure_pursuit_controller/lib:/home/wheeltec/wheeltec_ros2/install/nav2_planner/lib:/home/wheeltec/wheeltec_ros2/install/nav2_navfn_planner/lib:/home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller/lib:/home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator/lib:/home/wheeltec/wheeltec_ros2/install/nav2_behaviors/lib:/home/wheeltec/wheeltec_ros2/install/nav2_collision_monitor/lib:/home/wheeltec/wheeltec_ros2/install/costmap_queue/lib:/home/wheeltec/wheeltec_ros2/install/nav2_costmap_2d/lib:/home/wheeltec/wheeltec_ros2/install/nav2_voxel_grid/lib:/home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother/lib:/home/wheeltec/wheeltec_ros2/install/nav2_rviz_plugins/lib:/home/wheeltec/wheeltec_ros2/install/nav2_map_server/lib:/home/wheeltec/wheeltec_ros2/install/nav2_lifecycle_manager/lib:/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree/lib:/home/wheeltec/wheeltec_ros2/install/nav2_amcl/lib:/home/wheeltec/wheeltec_ros2/install/nav2_util/lib:/home/wheeltec/wheeltec_ros2/install/lslidar_msgs/lib:/home/wheeltec/wheeltec_ros2/install/astra_camera/lib:/home/wheeltec/wheeltec_ros2/install/astra_camera_msgs/lib:/home/wheeltec/wheeltec_ros2/install/aruco_ros/lib:/home/wheeltec/wheeltec_ros2/install/aruco_msgs/lib:/home/wheeltec/wheeltec_ros2/install/aruco/lib:/home/wheeltec/wheeltec_ros2/install/ackermann_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/wheeltec'), ('OLDPWD', '/home/wheeltec'), ('DESKTOP_SESSION', 'ubuntu'), ('JETSON_L4T', '36.4.3'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('JETSON_MODEL', 'NVIDIA Jetson Orin Nano Engineering Reference Developer Kit Super'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('MANAGERPID', '1443'), ('SYSTEMD_EXEC_PID', '2396'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator21a9d5db22c73a993ff0b42f64b396873'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '11844'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/wheeltec/wheeltec_ros2/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'wheeltec'), ('JETSON_MODULE', 'NVIDIA Jetson Orin NX (8GB ram)'), ('JETSON_SERIAL_NUMBER', '1421023065183'), ('JOURNAL_STREAM', '8:46596'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', ':/opt/opencv_410/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'wheeltec'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/wheeltec:@/tmp/.ICE-unix/1910,unix/wheeltec:/tmp/.ICE-unix/1910'), ('INVOCATION_ID', '4111bc9987ac42a39195b933b413689a'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('JETSON_SOC', 'tegra234'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/wheeltec/wheeltec_ros2/install/yesense_std_ros2:/home/wheeltec/wheeltec_ros2/install/yesense_interface:/home/wheeltec/wheeltec_ros2/install/wheeltec_slam_toolbox:/home/wheeltec/wheeltec_ros2/install/wheeltec_rviz2:/home/wheeltec/wheeltec_ros2/install/wheeltec_rrt_msg:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_urdf:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rtab:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/turn_on_wheeltec_robot:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_msg:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_kcf:/home/wheeltec/wheeltec_ros2/install/wheeltec_path_follow:/home/wheeltec/wheeltec_ros2/install/wheeltec_nav2:/home/wheeltec/wheeltec_ros2/install/wheeltec_multi:/home/wheeltec/wheeltec_ros2/install/wheeltec_mic_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_mic_msg:/home/wheeltec/wheeltec_ros2/install/wheeltec_joy:/home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver:/home/wheeltec/wheeltec_ros2/install/wheeltec_dual_rtk_driver:/home/wheeltec/wheeltec_ros2/install/wheeltec_cartographer:/home/wheeltec/wheeltec_ros2/install/wheeltec_aiui:/home/wheeltec/wheeltec_ros2/install/web_video_server:/home/wheeltec/wheeltec_ros2/install/usb_cam:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/ublox:/home/wheeltec/wheeltec_ros2/install/ublox_gps:/home/wheeltec/wheeltec_ros2/install/ublox_msgs:/home/wheeltec/wheeltec_ros2/install/ublox_serialization:/home/wheeltec/wheeltec_ros2/install/tts:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/slam_gmapping:/home/wheeltec/wheeltec_ros2/install/bodyreader:/home/wheeltec/wheeltec_ros2/install/serial:/home/wheeltec/wheeltec_ros2/install/rplidar_ros:/home/wheeltec/wheeltec_ros2/install/qt_ros_test:/home/wheeltec/wheeltec_ros2/install/orb_slam2_ros:/home/wheeltec/wheeltec_ros2/install/openslam_gmapping:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/ollama_ros_msgs:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nmea_msgs:/home/wheeltec/wheeltec_ros2/install/nav2_bringup:/home/wheeltec/wheeltec_ros2/install/navigation2:/home/wheeltec/wheeltec_ros2/install/nav2_smoother:/home/wheeltec/wheeltec_ros2/install/nav2_dwb_controller:/home/wheeltec/wheeltec_ros2/install/nav2_controller:/home/wheeltec/wheeltec_ros2/install/dwb_plugins:/home/wheeltec/wheeltec_ros2/install/dwb_critics:/home/wheeltec/wheeltec_ros2/install/dwb_core:/home/wheeltec/wheeltec_ros2/install/nav_2d_utils:/home/wheeltec/wheeltec_ros2/install/dwb_msgs:/home/wheeltec/wheeltec_ros2/install/nav_2d_msgs:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_follower:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_theta_star_planner:/home/wheeltec/wheeltec_ros2/install/nav2_smac_planner:/home/wheeltec/wheeltec_ros2/install/nav2_rotation_shim_controller:/home/wheeltec/wheeltec_ros2/install/nav2_regulated_pure_pursuit_controller:/home/wheeltec/wheeltec_ros2/install/nav2_planner:/home/wheeltec/wheeltec_ros2/install/nav2_navfn_planner:/home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller:/home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator:/home/wheeltec/wheeltec_ros2/install/nav2_behaviors:/home/wheeltec/wheeltec_ros2/install/nav2_core:/home/wheeltec/wheeltec_ros2/install/nav2_collision_monitor:/home/wheeltec/wheeltec_ros2/install/costmap_queue:/home/wheeltec/wheeltec_ros2/install/nav2_costmap_2d:/home/wheeltec/wheeltec_ros2/install/nav2_voxel_grid:/home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother:/home/wheeltec/wheeltec_ros2/install/nav2_rviz_plugins:/home/wheeltec/wheeltec_ros2/install/nav2_map_server:/home/wheeltec/wheeltec_ros2/install/nav2_lifecycle_manager:/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree:/home/wheeltec/wheeltec_ros2/install/nav2_amcl:/home/wheeltec/wheeltec_ros2/install/nav2_util:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/nav2_msgs:/home/wheeltec/wheeltec_ros2/install/nav2_common:/home/wheeltec/wheeltec_ros2/install/lslidar_driver:/home/wheeltec/wheeltec_ros2/install/lslidar_msgs:/home/wheeltec/wheeltec_ros2/install/ldlidar_stl_ros2:/home/wheeltec/wheeltec_ros2/install/ldlidar_sl_ros2:/home/wheeltec/wheeltec_ros2/install/ldlidar:/home/wheeltec/wheeltec_ros2/install/bodyreader_msg:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/home/wheeltec/wheeltec_ros2/install/astra_camera:/home/wheeltec/wheeltec_ros2/install/astra_camera_msgs:/home/wheeltec/wheeltec_ros2/install/aruco_ros:/home/wheeltec/wheeltec_ros2/install/aruco_msgs:/home/wheeltec/wheeltec_ros2/install/aruco:/home/wheeltec/wheeltec_ros2/install/ackermann_msgs:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:f42ad137-931b-45ac-b7e9-dd59f285cd4b'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('JETSON_CUDA_ARCH_BIN', '8.7'), ('PWD', '/home/wheeltec/wheeltec_ros2/build/bodyreader'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/wheeltec/wheeltec_ros2/install/yesense_interface/local/lib/python3.10/dist-packages:/home/wheeltec/wheeltec_ros2/install/wheeltec_rrt_msg/local/lib/python3.10/dist-packages:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2/lib/python3.10/site-packages:/home/wheeltec/wheeltec_ros2/install/turn_on_wheeltec_robot/local/lib/python3.10/dist-packages:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_msg/local/lib/python3.10/dist-packages:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard/lib/python3.10/site-packages:/home/wheeltec/wheeltec_ros2/install/wheeltec_mic_msg/local/lib/python3.10/dist-packages:/home/wheeltec/wheeltec_ros2/install/wheeltec_dual_rtk_driver/lib/python3.10/site-packages:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2/lib/python3.10/site-packages:/home/wheeltec/wheeltec_ros2/install/ublox_msgs/local/lib/python3.10/dist-packages:/home/wheeltec/wheeltec_ros2/install/tf2_tools/lib/python3.10/site-packages:/home/wheeltec/wheeltec_ros2/install/orb_slam2_ros/local/lib/python3.10/dist-packages:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat/lib/python3.10/site-packages:/home/wheeltec/wheeltec_ros2/install/ollama_ros_msgs/local/lib/python3.10/dist-packages:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver/lib/python3.10/site-packages:/home/wheeltec/wheeltec_ros2/install/nmea_msgs/local/lib/python3.10/dist-packages:/home/wheeltec/wheeltec_ros2/install/dwb_msgs/local/lib/python3.10/dist-packages:/home/wheeltec/wheeltec_ros2/install/nav_2d_msgs/local/lib/python3.10/dist-packages:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle/lib/python3.10/site-packages:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander/lib/python3.10/site-packages:/home/wheeltec/wheeltec_ros2/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/wheeltec/wheeltec_ros2/install/nav2_common/local/lib/python3.10/dist-packages:/home/wheeltec/wheeltec_ros2/install/lslidar_msgs/local/lib/python3.10/dist-packages:/home/wheeltec/wheeltec_ros2/install/bodyreader_msg/local/lib/python3.10/dist-packages:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2/lib/python3.10/site-packages:/home/wheeltec/wheeltec_ros2/install/astra_camera_msgs/local/lib/python3.10/dist-packages:/home/wheeltec/wheeltec_ros2/install/aruco_msgs/local/lib/python3.10/dist-packages:/home/wheeltec/wheeltec_ros2/install/ackermann_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('JETSON_JETPACK', '6.2'), ('CMAKE_PREFIX_PATH', '/home/wheeltec/wheeltec_ros2/install/nav2_msgs:/home/wheeltec/wheeltec_ros2/install/serial:/home/wheeltec/wheeltec_ros2/install/nav2_common:/home/wheeltec/wheeltec_ros2/install/bodyreader_msg:/home/wheeltec/wheeltec_ros2/install/yesense_std_ros2:/home/wheeltec/wheeltec_ros2/install/yesense_interface:/home/wheeltec/wheeltec_ros2/install/wheeltec_slam_toolbox:/home/wheeltec/wheeltec_ros2/install/wheeltec_rviz2:/home/wheeltec/wheeltec_ros2/install/wheeltec_rrt_msg:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_urdf:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rtab:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_rrt:/home/wheeltec/wheeltec_ros2/install/turn_on_wheeltec_robot:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_msg:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_kcf:/home/wheeltec/wheeltec_ros2/install/wheeltec_path_follow:/home/wheeltec/wheeltec_ros2/install/wheeltec_nav2:/home/wheeltec/wheeltec_ros2/install/wheeltec_multi:/home/wheeltec/wheeltec_ros2/install/wheeltec_mic_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_mic_msg:/home/wheeltec/wheeltec_ros2/install/wheeltec_joy:/home/wheeltec/wheeltec_ros2/install/wheeltec_gps_driver:/home/wheeltec/wheeltec_ros2/install/wheeltec_cartographer:/home/wheeltec/wheeltec_ros2/install/wheeltec_aiui:/home/wheeltec/wheeltec_ros2/install/web_video_server:/home/wheeltec/wheeltec_ros2/install/usb_cam:/home/wheeltec/wheeltec_ros2/install/ublox:/home/wheeltec/wheeltec_ros2/install/ublox_gps:/home/wheeltec/wheeltec_ros2/install/ublox_msgs:/home/wheeltec/wheeltec_ros2/install/ublox_serialization:/home/wheeltec/wheeltec_ros2/install/tts:/home/wheeltec/wheeltec_ros2/install/slam_gmapping:/home/wheeltec/wheeltec_ros2/install/bodyreader:/home/wheeltec/wheeltec_ros2/install/rplidar_ros:/home/wheeltec/wheeltec_ros2/install/qt_ros_test:/home/wheeltec/wheeltec_ros2/install/orb_slam2_ros:/home/wheeltec/wheeltec_ros2/install/openslam_gmapping:/home/wheeltec/wheeltec_ros2/install/ollama_ros_msgs:/home/wheeltec/wheeltec_ros2/install/nmea_msgs:/home/wheeltec/wheeltec_ros2/install/nav2_bringup:/home/wheeltec/wheeltec_ros2/install/navigation2:/home/wheeltec/wheeltec_ros2/install/nav2_smoother:/home/wheeltec/wheeltec_ros2/install/nav2_dwb_controller:/home/wheeltec/wheeltec_ros2/install/nav2_controller:/home/wheeltec/wheeltec_ros2/install/dwb_plugins:/home/wheeltec/wheeltec_ros2/install/dwb_critics:/home/wheeltec/wheeltec_ros2/install/dwb_core:/home/wheeltec/wheeltec_ros2/install/nav_2d_utils:/home/wheeltec/wheeltec_ros2/install/dwb_msgs:/home/wheeltec/wheeltec_ros2/install/nav_2d_msgs:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_follower:/home/wheeltec/wheeltec_ros2/install/nav2_theta_star_planner:/home/wheeltec/wheeltec_ros2/install/nav2_smac_planner:/home/wheeltec/wheeltec_ros2/install/nav2_rotation_shim_controller:/home/wheeltec/wheeltec_ros2/install/nav2_regulated_pure_pursuit_controller:/home/wheeltec/wheeltec_ros2/install/nav2_planner:/home/wheeltec/wheeltec_ros2/install/nav2_navfn_planner:/home/wheeltec/wheeltec_ros2/install/nav2_mppi_controller:/home/wheeltec/wheeltec_ros2/install/nav2_bt_navigator:/home/wheeltec/wheeltec_ros2/install/nav2_behaviors:/home/wheeltec/wheeltec_ros2/install/nav2_core:/home/wheeltec/wheeltec_ros2/install/nav2_collision_monitor:/home/wheeltec/wheeltec_ros2/install/costmap_queue:/home/wheeltec/wheeltec_ros2/install/nav2_costmap_2d:/home/wheeltec/wheeltec_ros2/install/nav2_voxel_grid:/home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother:/home/wheeltec/wheeltec_ros2/install/nav2_rviz_plugins:/home/wheeltec/wheeltec_ros2/install/nav2_map_server:/home/wheeltec/wheeltec_ros2/install/nav2_lifecycle_manager:/home/wheeltec/wheeltec_ros2/install/nav2_behavior_tree:/home/wheeltec/wheeltec_ros2/install/nav2_amcl:/home/wheeltec/wheeltec_ros2/install/nav2_util:/home/wheeltec/wheeltec_ros2/install/lslidar_driver:/home/wheeltec/wheeltec_ros2/install/lslidar_msgs:/home/wheeltec/wheeltec_ros2/install/ldlidar_stl_ros2:/home/wheeltec/wheeltec_ros2/install/ldlidar_sl_ros2:/home/wheeltec/wheeltec_ros2/install/ldlidar:/home/wheeltec/wheeltec_ros2/install/astra_camera:/home/wheeltec/wheeltec_ros2/install/astra_camera_msgs:/home/wheeltec/wheeltec_ros2/install/aruco_ros:/home/wheeltec/wheeltec_ros2/install/aruco_msgs:/home/wheeltec/wheeltec_ros2/install/aruco:/home/wheeltec/wheeltec_ros2/install/ackermann_msgs:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/wheeltec_dual_rtk_driver:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble'), ('JETSON_P_NUMBER', 'p3767-0001')]), 'shell': False}
+[23.506290] (bodyreader) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[23.507033] (bodyreader) StdoutLine: {'line': b'-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/bodyreader/lib/bodyreader/display.py\n'}
+[23.507272] (bodyreader) StdoutLine: {'line': b'-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/bodyreader/lib/bodyreader/compressed.py\n'}
+[23.508280] (bodyreader) StdoutLine: {'line': b'-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/bodyreader/lib/bodyreader/main\n'}
+[23.509574] (bodyreader) StdoutLine: {'line': b'-- Installing: /home/wheeltec/wheeltec_ros2/install/bodyreader/lib/bodyreader/bodydata_process\n'}
+[23.519560] (bodyreader) StdoutLine: {'line': b'-- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/bodyreader/lib/bodyreader/bodydata_process" to ""\n'}
+[23.520256] (bodyreader) StdoutLine: {'line': b'-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/bodyreader/lib/bodyreader/follower\n'}
+[23.521471] (bodyreader) StdoutLine: {'line': b'-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/bodyreader/lib/bodyreader/interaction\n'}
+[23.522666] (bodyreader) StdoutLine: {'line': b'-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/bodyreader/lib/bodyreader/feedback\n'}
+[23.523852] (bodyreader) StdoutLine: {'line': b'-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/bodyreader/lib/bodyreader/image_trans\n'}
+[23.524156] (bodyreader) StdoutLine: {'line': b'-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/bodyreader/share/bodyreader/launch\n'}
+[23.524417] (bodyreader) StdoutLine: {'line': b'-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/bodyreader/share/bodyreader/launch/final.launch.py\n'}
+[23.524616] (bodyreader) StdoutLine: {'line': b'-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/bodyreader/share/bodyreader/launch/bodyfollow.launch.py\n'}
+[23.524742] (bodyreader) StdoutLine: {'line': b'-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/bodyreader/share/bodyreader/launch/bodyinteraction.launch.py\n'}
+[23.524955] (bodyreader) StdoutLine: {'line': b'-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/bodyreader/share/bodyreader/audio\n'}
+[23.525188] (bodyreader) StdoutLine: {'line': b'-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/bodyreader/share/bodyreader/audio/forward.wav\n'}
+[23.525360] (bodyreader) StdoutLine: {'line': b'-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/bodyreader/share/bodyreader/audio/left_translation.wav\n'}
+[23.525480] (bodyreader) StdoutLine: {'line': b'-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/bodyreader/share/bodyreader/audio/right_translation.wav\n'}
+[23.525622] (bodyreader) StdoutLine: {'line': b'-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/bodyreader/share/bodyreader/audio/akimbo_cal.wav\n'}
+[23.525766] (bodyreader) StdoutLine: {'line': b'-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/bodyreader/share/bodyreader/audio/mode_switch.wav\n'}
+[23.525933] (bodyreader) StdoutLine: {'line': b'-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/bodyreader/share/bodyreader/audio/recovery.wav\n'}
+[23.526094] (bodyreader) StdoutLine: {'line': b'-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/bodyreader/share/bodyreader/audio/cal_finish.wav\n'}
+[23.526239] (bodyreader) StdoutLine: {'line': b'-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/bodyreader/share/bodyreader/audio/fall.wav\n'}
+[23.526401] (bodyreader) StdoutLine: {'line': b'-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/bodyreader/share/bodyreader/audio/turn_left.wav\n'}
+[23.526542] (bodyreader) StdoutLine: {'line': b'-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/bodyreader/share/bodyreader/audio/backward.wav\n'}
+[23.526659] (bodyreader) StdoutLine: {'line': b'-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/bodyreader/share/bodyreader/audio/turn_right.wav\n'}
+[23.526773] (bodyreader) StdoutLine: {'line': b'-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/bodyreader/share/ament_index/resource_index/package_run_dependencies/bodyreader\n'}
+[23.526889] (bodyreader) StdoutLine: {'line': b'-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/bodyreader/share/ament_index/resource_index/parent_prefix_path/bodyreader\n'}
+[23.527002] (bodyreader) StdoutLine: {'line': b'-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/bodyreader/share/bodyreader/environment/ament_prefix_path.sh\n'}
+[23.527170] (bodyreader) StdoutLine: {'line': b'-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/bodyreader/share/bodyreader/environment/ament_prefix_path.dsv\n'}
+[23.527291] (bodyreader) StdoutLine: {'line': b'-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/bodyreader/share/bodyreader/environment/path.sh\n'}
+[23.527480] (bodyreader) StdoutLine: {'line': b'-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/bodyreader/share/bodyreader/environment/path.dsv\n'}
+[23.527648] (bodyreader) StdoutLine: {'line': b'-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/bodyreader/share/bodyreader/local_setup.bash\n'}
+[23.527763] (bodyreader) StdoutLine: {'line': b'-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/bodyreader/share/bodyreader/local_setup.sh\n'}
+[23.527907] (bodyreader) StdoutLine: {'line': b'-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/bodyreader/share/bodyreader/local_setup.zsh\n'}
+[23.528022] (bodyreader) StdoutLine: {'line': b'-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/bodyreader/share/bodyreader/local_setup.dsv\n'}
+[23.528146] (bodyreader) StdoutLine: {'line': b'-- Installing: /home/wheeltec/wheeltec_ros2/install/bodyreader/share/bodyreader/package.dsv\n'}
+[23.528258] (bodyreader) StdoutLine: {'line': b'-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/bodyreader/share/ament_index/resource_index/packages/bodyreader\n'}
+[23.528369] (bodyreader) StdoutLine: {'line': b'-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/bodyreader/share/bodyreader/cmake/bodyreaderConfig.cmake\n'}
+[23.528480] (bodyreader) StdoutLine: {'line': b'-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/bodyreader/share/bodyreader/cmake/bodyreaderConfig-version.cmake\n'}
+[23.528591] (bodyreader) StdoutLine: {'line': b'-- Up-to-date: /home/wheeltec/wheeltec_ros2/install/bodyreader/share/bodyreader/package.xml\n'}
+[23.532025] (bodyreader) CommandEnded: {'returncode': 0}
+[23.557863] (-) TimerEvent: {}
+[23.581771] (bodyreader) JobEnded: {'identifier': 'bodyreader', 'rc': 0}
+[23.583914] (-) EventReactorShutdown: {}

@@ -1,0 +1,3 @@
+gmake[2]: *** [CMakeFiles/map_server_core.dir/build.make:76: CMakeFiles/map_server_core.dir/src/map_server/map_server.cpp.o] Interrupt
+gmake[1]: *** [CMakeFiles/Makefile2:373: CMakeFiles/map_server_core.dir/all] Interrupt
+gmake: *** [Makefile:146: all] Interrupt

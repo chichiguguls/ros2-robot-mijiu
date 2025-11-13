@@ -1,0 +1,3 @@
+gmake[2]: *** [test/CMakeFiles/velocity_smoother_tests.dir/build.make:76: test/CMakeFiles/velocity_smoother_tests.dir/test_velocity_smoother.cpp.o] Interrupt
+gmake[1]: *** [CMakeFiles/Makefile2:228: test/CMakeFiles/velocity_smoother_tests.dir/all] Interrupt
+gmake: *** [Makefile:146: all] Interrupt

@@ -1,0 +1,31 @@
+# UWB Follower 参数配置文件
+
+uwb_follower:
+  ros__parameters:
+    # 目标位置参数
+    goal_distance: 0.8        # 目标距离（米）
+    goal_azimuth: 0.0         # 目标方位角（度）
+    
+    # PID控制器参数 - 角度控制
+    angular_p: 1.5            # 角度P增益（比例控制，快速响应角度偏差）
+    angular_i: 0.0            # 角度I增益（积分控制，消除角度稳态误差）
+    angular_d: 0.02           # 角度D增益（微分控制，减少角度振荡）
+    
+    # PID控制器参数 - 距离控制
+    distance_p: 0.5           # 距离P增益（比例控制，快速响应距离偏差）
+    distance_i: 0.0           # 距离I增益（积分控制，消除距离稳态误差）
+    distance_d: 0.005         # 距离D增益（微分控制，减少距离振荡）
+    
+    # 速度限制
+    max_linear_speed: 0.4     # 最大线速度（m/s）
+    max_angular_speed: 0.4    # 最大角速度（rad/s）
+    
+    # 死区参数（避免小误差时的抖动）
+    distance_deadzone: 0.1    # 距离死区（米）- 误差小于此值时不产生运动
+    angle_deadzone: 0.02      # 角度死区（弧度，约1.1度）- 误差小于此值时不产生转向
+    
+    # 安全参数
+    max_follow_distance: 5.0  # 最大跟随距离（米）- 超过此距离停止跟随
+    min_follow_distance: 0.3  # 最小跟随距离（米）- 小于此距离停止跟随
+    uwb_timeout: 2.0          # UWB数据超时（秒）- 超时后停止运动
+

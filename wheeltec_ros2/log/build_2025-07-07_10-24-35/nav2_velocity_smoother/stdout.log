@@ -1,0 +1,40 @@
+[35m[1mConsolidate compiler generated dependencies of target gtest_main[0m
+[35m[1mConsolidate compiler generated dependencies of target gtest[0m
+[35m[1mConsolidate compiler generated dependencies of target velocity_smoother_core[0m
+[ 40%] Built target gtest_main
+[ 40%] Built target gtest
+[ 60%] Built target velocity_smoother_core
+[35m[1mConsolidate compiler generated dependencies of target velocity_smoother[0m
+[ 70%] [32mBuilding CXX object test/CMakeFiles/velocity_smoother_tests.dir/test_velocity_smoother.cpp.o[0m
+[ 90%] Built target velocity_smoother
+[100%] [32m[1mLinking CXX executable velocity_smoother_tests[0m
+[100%] Built target velocity_smoother_tests
+-- Install configuration: "Release"
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother/lib/libvelocity_smoother_core.so
+-- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother/lib/libvelocity_smoother_core.so" to ""
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother/lib/nav2_velocity_smoother/velocity_smoother
+-- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother/lib/nav2_velocity_smoother/velocity_smoother" to ""
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother/include/
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother/include//nav2_velocity_smoother
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother/include//nav2_velocity_smoother/velocity_smoother.hpp
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother/share/nav2_velocity_smoother/environment/library_path.sh
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother/share/nav2_velocity_smoother/environment/library_path.dsv
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother/share/ament_index/resource_index/package_run_dependencies/nav2_velocity_smoother
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother/share/ament_index/resource_index/parent_prefix_path/nav2_velocity_smoother
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother/share/nav2_velocity_smoother/environment/ament_prefix_path.sh
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother/share/nav2_velocity_smoother/environment/ament_prefix_path.dsv
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother/share/nav2_velocity_smoother/environment/path.sh
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother/share/nav2_velocity_smoother/environment/path.dsv
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother/share/nav2_velocity_smoother/local_setup.bash
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother/share/nav2_velocity_smoother/local_setup.sh
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother/share/nav2_velocity_smoother/local_setup.zsh
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother/share/nav2_velocity_smoother/local_setup.dsv
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother/share/nav2_velocity_smoother/package.dsv
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother/share/ament_index/resource_index/packages/nav2_velocity_smoother
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother/share/ament_index/resource_index/rclcpp_components/nav2_velocity_smoother
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother/share/nav2_velocity_smoother/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother/share/nav2_velocity_smoother/cmake/ament_cmake_export_libraries-extras.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother/share/nav2_velocity_smoother/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother/share/nav2_velocity_smoother/cmake/nav2_velocity_smootherConfig.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother/share/nav2_velocity_smoother/cmake/nav2_velocity_smootherConfig-version.cmake
+-- Installing: /home/wheeltec/wheeltec_ros2/install/nav2_velocity_smoother/share/nav2_velocity_smoother/package.xml

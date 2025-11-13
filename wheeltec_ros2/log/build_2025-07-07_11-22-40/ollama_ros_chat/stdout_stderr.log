@@ -1,0 +1,49 @@
+running egg_info
+creating ../../../build/ollama_ros_chat/ollama_ros_chat.egg-info
+writing ../../../build/ollama_ros_chat/ollama_ros_chat.egg-info/PKG-INFO
+writing dependency_links to ../../../build/ollama_ros_chat/ollama_ros_chat.egg-info/dependency_links.txt
+writing entry points to ../../../build/ollama_ros_chat/ollama_ros_chat.egg-info/entry_points.txt
+writing requirements to ../../../build/ollama_ros_chat/ollama_ros_chat.egg-info/requires.txt
+writing top-level names to ../../../build/ollama_ros_chat/ollama_ros_chat.egg-info/top_level.txt
+writing manifest file '../../../build/ollama_ros_chat/ollama_ros_chat.egg-info/SOURCES.txt'
+reading manifest file '../../../build/ollama_ros_chat/ollama_ros_chat.egg-info/SOURCES.txt'
+writing manifest file '../../../build/ollama_ros_chat/ollama_ros_chat.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/wheeltec/wheeltec_ros2/build/ollama_ros_chat/build
+creating /home/wheeltec/wheeltec_ros2/build/ollama_ros_chat/build/lib
+creating /home/wheeltec/wheeltec_ros2/build/ollama_ros_chat/build/lib/ollama_ros_chat
+copying ollama_ros_chat/ollama_topic_server.py -> /home/wheeltec/wheeltec_ros2/build/ollama_ros_chat/build/lib/ollama_ros_chat
+copying ollama_ros_chat/__init__.py -> /home/wheeltec/wheeltec_ros2/build/ollama_ros_chat/build/lib/ollama_ros_chat
+copying ollama_ros_chat/ollama_client.py -> /home/wheeltec/wheeltec_ros2/build/ollama_ros_chat/build/lib/ollama_ros_chat
+copying ollama_ros_chat/ollama_service.py -> /home/wheeltec/wheeltec_ros2/build/ollama_ros_chat/build/lib/ollama_ros_chat
+copying ollama_ros_chat/ollama_topic_client.py -> /home/wheeltec/wheeltec_ros2/build/ollama_ros_chat/build/lib/ollama_ros_chat
+running install
+running install_lib
+creating /home/wheeltec/wheeltec_ros2/install/ollama_ros_chat/lib/python3.10/site-packages/ollama_ros_chat
+copying /home/wheeltec/wheeltec_ros2/build/ollama_ros_chat/build/lib/ollama_ros_chat/ollama_topic_server.py -> /home/wheeltec/wheeltec_ros2/install/ollama_ros_chat/lib/python3.10/site-packages/ollama_ros_chat
+copying /home/wheeltec/wheeltec_ros2/build/ollama_ros_chat/build/lib/ollama_ros_chat/__init__.py -> /home/wheeltec/wheeltec_ros2/install/ollama_ros_chat/lib/python3.10/site-packages/ollama_ros_chat
+copying /home/wheeltec/wheeltec_ros2/build/ollama_ros_chat/build/lib/ollama_ros_chat/ollama_client.py -> /home/wheeltec/wheeltec_ros2/install/ollama_ros_chat/lib/python3.10/site-packages/ollama_ros_chat
+copying /home/wheeltec/wheeltec_ros2/build/ollama_ros_chat/build/lib/ollama_ros_chat/ollama_service.py -> /home/wheeltec/wheeltec_ros2/install/ollama_ros_chat/lib/python3.10/site-packages/ollama_ros_chat
+copying /home/wheeltec/wheeltec_ros2/build/ollama_ros_chat/build/lib/ollama_ros_chat/ollama_topic_client.py -> /home/wheeltec/wheeltec_ros2/install/ollama_ros_chat/lib/python3.10/site-packages/ollama_ros_chat
+byte-compiling /home/wheeltec/wheeltec_ros2/install/ollama_ros_chat/lib/python3.10/site-packages/ollama_ros_chat/ollama_topic_server.py to ollama_topic_server.cpython-310.pyc
+byte-compiling /home/wheeltec/wheeltec_ros2/install/ollama_ros_chat/lib/python3.10/site-packages/ollama_ros_chat/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/wheeltec/wheeltec_ros2/install/ollama_ros_chat/lib/python3.10/site-packages/ollama_ros_chat/ollama_client.py to ollama_client.cpython-310.pyc
+byte-compiling /home/wheeltec/wheeltec_ros2/install/ollama_ros_chat/lib/python3.10/site-packages/ollama_ros_chat/ollama_service.py to ollama_service.cpython-310.pyc
+byte-compiling /home/wheeltec/wheeltec_ros2/install/ollama_ros_chat/lib/python3.10/site-packages/ollama_ros_chat/ollama_topic_client.py to ollama_topic_client.cpython-310.pyc
+running install_data
+creating /home/wheeltec/wheeltec_ros2/install/ollama_ros_chat/share/ament_index
+creating /home/wheeltec/wheeltec_ros2/install/ollama_ros_chat/share/ament_index/resource_index
+creating /home/wheeltec/wheeltec_ros2/install/ollama_ros_chat/share/ament_index/resource_index/packages
+copying resource/ollama_ros_chat -> /home/wheeltec/wheeltec_ros2/install/ollama_ros_chat/share/ament_index/resource_index/packages
+copying package.xml -> /home/wheeltec/wheeltec_ros2/install/ollama_ros_chat/share/ollama_ros_chat
+creating /home/wheeltec/wheeltec_ros2/install/ollama_ros_chat/share/ollama_ros_chat/launch
+copying launch/ollama_ros_chat.launch.py -> /home/wheeltec/wheeltec_ros2/install/ollama_ros_chat/share/ollama_ros_chat/launch
+running install_egg_info
+Copying ../../../build/ollama_ros_chat/ollama_ros_chat.egg-info to /home/wheeltec/wheeltec_ros2/install/ollama_ros_chat/lib/python3.10/site-packages/ollama_ros_chat-0.0.0-py3.10.egg-info
+running install_scripts
+Installing chat_client script to /home/wheeltec/wheeltec_ros2/install/ollama_ros_chat/lib/ollama_ros_chat
+Installing chat_service script to /home/wheeltec/wheeltec_ros2/install/ollama_ros_chat/lib/ollama_ros_chat
+Installing topic_client script to /home/wheeltec/wheeltec_ros2/install/ollama_ros_chat/lib/ollama_ros_chat
+Installing topic_server script to /home/wheeltec/wheeltec_ros2/install/ollama_ros_chat/lib/ollama_ros_chat
+writing list of installed files to '/home/wheeltec/wheeltec_ros2/build/ollama_ros_chat/install.log'

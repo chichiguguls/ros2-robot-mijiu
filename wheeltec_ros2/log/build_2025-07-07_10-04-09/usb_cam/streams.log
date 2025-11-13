@@ -1,0 +1,134 @@
+[0.994s] Invoking command in '/home/wheeltec/wheeltec_ros2/build/usb_cam': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake /home/wheeltec/wheeltec_ros2/src/usb_cam-ros2 -DCMAKE_INSTALL_PREFIX=/home/wheeltec/wheeltec_ros2/install/usb_cam
+[1.222s] -- The C compiler identification is GNU 11.4.0
+[1.345s] -- The CXX compiler identification is GNU 11.4.0
+[1.364s] -- Detecting C compiler ABI info
+[1.535s] -- Detecting C compiler ABI info - done
+[1.551s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.553s] -- Detecting C compile features
+[1.562s] -- Detecting C compile features - done
+[1.570s] -- Detecting CXX compiler ABI info
+[1.788s] -- Detecting CXX compiler ABI info - done
+[1.799s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.800s] -- Detecting CXX compile features
+[1.802s] -- Detecting CXX compile features - done
+[1.816s] -- Found ament_cmake_auto: 1.3.11 (/opt/ros/humble/share/ament_cmake_auto/cmake)
+[2.351s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[3.233s] -- Looking for pthread.h
+[3.441s] -- Looking for pthread.h - found
+[3.441s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[3.619s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[3.621s] -- Found Threads: TRUE  
+[3.683s] -- Found CUDA: /usr/local/cuda (found suitable exact version "12.6") 
+[3.852s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[3.879s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[3.911s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[3.971s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.036s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.383s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[4.407s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[4.699s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[4.772s] -- Found FastRTPS: /opt/ros/humble/include  
+[4.901s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[5.497s] -- Found OpenCV: /usr/local (found version "4.10.0") 
+[5.505s] -- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") 
+[5.507s] -- Checking for module 'libavcodec'
+[5.544s] --   Found libavcodec, version 58.134.100
+[5.621s] -- Checking for module 'libavutil'
+[5.656s] --   Found libavutil, version 56.70.100
+[5.751s] -- Checking for module 'libswscale'
+[5.805s] --   Found libswscale, version 5.9.100
+[6.014s] -- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[6.137s] -- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[6.168s] -- Added test 'copyright' to check source files copyright and LICENSE
+[6.178s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[6.179s] -- Configured cppcheck include dirs: /home/wheeltec/wheeltec_ros2/src/usb_cam-ros2/include
+[6.179s] -- Configured cppcheck exclude dirs and/or files: 
+[6.188s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[6.188s] -- Configured cpplint exclude dirs and/or files: 
+[6.193s] -- Added test 'flake8' to check Python code syntax and style conventions
+[6.199s] -- Added test 'lint_cmake' to check CMake code style
+[6.205s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[6.213s] -- Added test 'uncrustify' to check C / C++ code style
+[6.213s] -- Configured uncrustify additional arguments: 
+[6.219s] -- Added test 'xmllint' to check XML markup files
+[6.233s] -- Configuring done
+[6.313s] -- Generating done
+[6.338s] -- Build files have been written to: /home/wheeltec/wheeltec_ros2/build/usb_cam
+[6.410s] Invoked command in '/home/wheeltec/wheeltec_ros2/build/usb_cam' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake /home/wheeltec/wheeltec_ros2/src/usb_cam-ros2 -DCMAKE_INSTALL_PREFIX=/home/wheeltec/wheeltec_ros2/install/usb_cam
+[6.413s] Invoking command in '/home/wheeltec/wheeltec_ros2/build/usb_cam': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --build /home/wheeltec/wheeltec_ros2/build/usb_cam -- -j6 -l6
+[6.566s] [  7%] [32mBuilding CXX object CMakeFiles/usb_cam.dir/src/usb_cam.cpp.o[0m
+[10.622s] [ 14%] [32m[1mLinking CXX shared library libusb_cam.so[0m
+[11.142s] [ 14%] Built target usb_cam
+[11.185s] [ 21%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[17.979s] [ 28%] [32m[1mLinking CXX static library libgtest.a[0m
+[18.099s] [ 28%] Built target gtest
+[18.139s] [ 35%] [32mBuilding CXX object CMakeFiles/usb_cam_node.dir/src/usb_cam_node.cpp.o[0m
+[31.969s] [ 42%] [32m[1mLinking CXX shared library libusb_cam_node.so[0m
+[33.547s] [ 42%] Built target usb_cam_node
+[33.595s] [ 50%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[35.188s] [ 57%] [32m[1mLinking CXX static library libgtest_main.a[0m
+[35.253s] [ 57%] Built target gtest_main
+[35.310s] [ 64%] [32mBuilding CXX object CMakeFiles/usb_cam_node_exe.dir/rclcpp_components/node_main_usb_cam_node_exe.cpp.o[0m
+[43.519s] [ 71%] [32m[1mLinking CXX executable usb_cam_node_exe[0m
+[43.798s] [ 71%] Built target usb_cam_node_exe
+[43.842s] [ 78%] [32mBuilding CXX object CMakeFiles/test_pixel_formats.dir/test/test_pixel_formats.cpp.o[0m
+[45.653s] [ 85%] [32m[1mLinking CXX executable test_pixel_formats[0m
+[46.975s] [ 85%] Built target test_pixel_formats
+[47.008s] [ 92%] [32mBuilding CXX object CMakeFiles/test_usb_cam_utils.dir/test/test_usb_cam_utils.cpp.o[0m
+[48.920s] [100%] [32m[1mLinking CXX executable test_usb_cam_utils[0m
+[50.267s] [100%] Built target test_usb_cam_utils
+[50.297s] Invoked command in '/home/wheeltec/wheeltec_ros2/build/usb_cam' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --build /home/wheeltec/wheeltec_ros2/build/usb_cam -- -j6 -l6
+[50.328s] Invoking command in '/home/wheeltec/wheeltec_ros2/build/usb_cam': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --install /home/wheeltec/wheeltec_ros2/build/usb_cam
+[50.356s] -- Install configuration: ""
+[50.360s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/share/usb_cam/environment/library_path.sh
+[50.360s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/share/usb_cam/environment/library_path.dsv
+[50.360s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/lib/usb_cam/usb_cam_node_exe
+[50.360s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/usb_cam/lib/usb_cam/usb_cam_node_exe" to ""
+[50.360s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/lib/usb_cam/show_image.py
+[50.360s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/lib/libusb_cam.so
+[50.361s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/usb_cam/lib/libusb_cam.so" to ""
+[50.361s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/lib/libusb_cam_node.so
+[50.361s] -- Set runtime path of "/home/wheeltec/wheeltec_ros2/install/usb_cam/lib/libusb_cam_node.so" to ""
+[50.361s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/include
+[50.361s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/include/usb_cam
+[50.361s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/include/usb_cam/conversions.hpp
+[50.361s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/include/usb_cam/utils.hpp
+[50.361s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/include/usb_cam/usb_cam_node.hpp
+[50.361s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/include/usb_cam/usb_cam.hpp
+[50.362s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/include/usb_cam/formats
+[50.362s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/include/usb_cam/formats/rgb.hpp
+[50.362s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/include/usb_cam/formats/m420.hpp
+[50.362s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/include/usb_cam/formats/uyvy.hpp
+[50.362s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/include/usb_cam/formats/mjpeg.hpp
+[50.362s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/include/usb_cam/formats/utils.hpp
+[50.362s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/include/usb_cam/formats/pixel_format_base.hpp
+[50.362s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/include/usb_cam/formats/mono.hpp
+[50.362s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/include/usb_cam/formats/yuyv.hpp
+[50.363s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/include/usb_cam/constants.hpp
+[50.363s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/usb_cam/lib/libusb_cam_node.so
+[50.363s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/share/usb_cam/launch
+[50.364s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/share/usb_cam/launch/demo.launch.py
+[50.364s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/share/usb_cam/launch/usb_cam_launch.py
+[50.365s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/share/usb_cam/config
+[50.365s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/share/usb_cam/config/camera_info.yaml
+[50.366s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/share/usb_cam/config/params.yaml
+[50.366s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/share/ament_index/resource_index/package_run_dependencies/usb_cam
+[50.367s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/share/ament_index/resource_index/parent_prefix_path/usb_cam
+[50.367s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/share/usb_cam/environment/ament_prefix_path.sh
+[50.367s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/share/usb_cam/environment/ament_prefix_path.dsv
+[50.368s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/share/usb_cam/environment/path.sh
+[50.368s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/share/usb_cam/environment/path.dsv
+[50.372s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/share/usb_cam/local_setup.bash
+[50.372s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/share/usb_cam/local_setup.sh
+[50.372s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/share/usb_cam/local_setup.zsh
+[50.373s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/share/usb_cam/local_setup.dsv
+[50.374s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/share/usb_cam/package.dsv
+[50.374s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/share/ament_index/resource_index/packages/usb_cam
+[50.376s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/share/ament_index/resource_index/rclcpp_components/usb_cam
+[50.376s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/share/usb_cam/cmake/ament_cmake_export_libraries-extras.cmake
+[50.377s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/share/usb_cam/cmake/ament_cmake_export_dependencies-extras.cmake
+[50.377s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/share/usb_cam/cmake/ament_cmake_export_include_directories-extras.cmake
+[50.377s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/share/usb_cam/cmake/usb_camConfig.cmake
+[50.377s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/share/usb_cam/cmake/usb_camConfig-version.cmake
+[50.378s] -- Installing: /home/wheeltec/wheeltec_ros2/install/usb_cam/share/usb_cam/package.xml
+[50.434s] Invoked command in '/home/wheeltec/wheeltec_ros2/build/usb_cam' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/opt/ros/humble /usr/bin/cmake --install /home/wheeltec/wheeltec_ros2/build/usb_cam

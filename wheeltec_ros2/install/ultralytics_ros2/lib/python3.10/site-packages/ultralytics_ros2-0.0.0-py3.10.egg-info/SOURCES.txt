@@ -1,0 +1,14 @@
+package.xml
+setup.cfg
+setup.py
+../../build/ultralytics_ros2/ultralytics_ros2.egg-info/PKG-INFO
+../../build/ultralytics_ros2/ultralytics_ros2.egg-info/SOURCES.txt
+../../build/ultralytics_ros2/ultralytics_ros2.egg-info/dependency_links.txt
+../../build/ultralytics_ros2/ultralytics_ros2.egg-info/entry_points.txt
+../../build/ultralytics_ros2/ultralytics_ros2.egg-info/requires.txt
+../../build/ultralytics_ros2/ultralytics_ros2.egg-info/top_level.txt
+../../build/ultralytics_ros2/ultralytics_ros2.egg-info/zip-safe
+launch/yolo.launch.py
+resource/ultralytics_ros2
+ultralytics_ros2/__init__.py
+ultralytics_ros2/detection_node.py

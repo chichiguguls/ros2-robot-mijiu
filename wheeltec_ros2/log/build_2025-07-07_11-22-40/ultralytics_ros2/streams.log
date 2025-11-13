@@ -1,0 +1,21 @@
+[1.620s] Invoking command in '/home/wheeltec/wheeltec_ros2/src/ultralytics_ros2': PYTHONPATH=/home/wheeltec/wheeltec_ros2/build/ultralytics_ros2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ultralytics_ros2 build --build-base /home/wheeltec/wheeltec_ros2/build/ultralytics_ros2/build install --record /home/wheeltec/wheeltec_ros2/build/ultralytics_ros2/install.log --single-version-externally-managed install_data
+[2.217s] running egg_info
+[2.218s] writing ../../build/ultralytics_ros2/ultralytics_ros2.egg-info/PKG-INFO
+[2.220s] writing dependency_links to ../../build/ultralytics_ros2/ultralytics_ros2.egg-info/dependency_links.txt
+[2.221s] writing entry points to ../../build/ultralytics_ros2/ultralytics_ros2.egg-info/entry_points.txt
+[2.221s] writing requirements to ../../build/ultralytics_ros2/ultralytics_ros2.egg-info/requires.txt
+[2.222s] writing top-level names to ../../build/ultralytics_ros2/ultralytics_ros2.egg-info/top_level.txt
+[2.228s] reading manifest file '../../build/ultralytics_ros2/ultralytics_ros2.egg-info/SOURCES.txt'
+[2.229s] writing manifest file '../../build/ultralytics_ros2/ultralytics_ros2.egg-info/SOURCES.txt'
+[2.230s] running build
+[2.230s] running build_py
+[2.231s] running install
+[2.232s] running install_lib
+[2.235s] running install_data
+[2.235s] running install_egg_info
+[2.239s] removing '/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2/lib/python3.10/site-packages/ultralytics_ros2-0.0.0-py3.10.egg-info' (and everything under it)
+[2.240s] Copying ../../build/ultralytics_ros2/ultralytics_ros2.egg-info to /home/wheeltec/wheeltec_ros2/install/ultralytics_ros2/lib/python3.10/site-packages/ultralytics_ros2-0.0.0-py3.10.egg-info
+[2.242s] running install_scripts
+[2.288s] Installing detection_node script to /home/wheeltec/wheeltec_ros2/install/ultralytics_ros2/lib/ultralytics_ros2
+[2.289s] writing list of installed files to '/home/wheeltec/wheeltec_ros2/build/ultralytics_ros2/install.log'
+[2.360s] Invoked command in '/home/wheeltec/wheeltec_ros2/src/ultralytics_ros2' returned '0': PYTHONPATH=/home/wheeltec/wheeltec_ros2/build/ultralytics_ros2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ultralytics_ros2 build --build-base /home/wheeltec/wheeltec_ros2/build/ultralytics_ros2/build install --record /home/wheeltec/wheeltec_ros2/build/ultralytics_ros2/install.log --single-version-externally-managed install_data

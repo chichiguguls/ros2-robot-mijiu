@@ -1,0 +1,30 @@
+robot_id: "1942761151209279488"
+
+mqtt:
+  brokers:
+    #- host: "1.13.177.87"
+    - host: "mqtt.lovelyrobot.cn"
+      port: 1883
+      username: root
+      password: 123456
+    # - host: "1.13.177.87"
+    #   port: 1883
+  heartbeat_interval: 60  # 秒
+  #task_topic: "cloud/robot1/tasks"    #下发任务 / 指令
+  task_msg_topic: "robotReplyTest"    #发布数据
+  task_topic: "robotReplyClientHardWare"  #接收数据
+  status_topic: "robot/robot1/status"   #机器人状态汇报
+  heartbeat_topic: "robot/robot1/heartbeat"    #心跳 / 在线检测
+
+ros2:
+  cmd_topic: "/cmd_vel"
+  msg_topic: "/robot_speak"  # 说话话题
+  vtm_topic: "/voice_words"  #订阅说话
+  vtmflag_topic: "/voice_flag"  # 说话结束标识
+  camera_topic: "/camera/color/image_raw"  # 彩色摄像头（实际话题）
+  lidar_topic: "/scan"                         # 示例
+
+xfyun:
+  api_key: "5e8dcea54fbe72d451df156c2bc7b339"
+  api_secret: "NzhmYTdjNjNmNTYyMDk4YzliMjM0NmQx"
+  api_id: "03501482"

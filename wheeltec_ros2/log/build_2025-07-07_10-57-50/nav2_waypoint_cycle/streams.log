@@ -1,0 +1,21 @@
+[2.097s] Invoking command in '/home/wheeltec/wheeltec_ros2/src/nav2_waypoint_cycle': PYTHONPATH=/home/wheeltec/wheeltec_ros2/build/nav2_waypoint_cycle/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/nav2_waypoint_cycle build --build-base /home/wheeltec/wheeltec_ros2/build/nav2_waypoint_cycle/build install --record /home/wheeltec/wheeltec_ros2/build/nav2_waypoint_cycle/install.log --single-version-externally-managed install_data
+[3.105s] running egg_info
+[3.108s] writing ../../build/nav2_waypoint_cycle/nav2_waypoint_cycle.egg-info/PKG-INFO
+[3.109s] writing dependency_links to ../../build/nav2_waypoint_cycle/nav2_waypoint_cycle.egg-info/dependency_links.txt
+[3.111s] writing entry points to ../../build/nav2_waypoint_cycle/nav2_waypoint_cycle.egg-info/entry_points.txt
+[3.112s] writing requirements to ../../build/nav2_waypoint_cycle/nav2_waypoint_cycle.egg-info/requires.txt
+[3.113s] writing top-level names to ../../build/nav2_waypoint_cycle/nav2_waypoint_cycle.egg-info/top_level.txt
+[3.127s] reading manifest file '../../build/nav2_waypoint_cycle/nav2_waypoint_cycle.egg-info/SOURCES.txt'
+[3.130s] writing manifest file '../../build/nav2_waypoint_cycle/nav2_waypoint_cycle.egg-info/SOURCES.txt'
+[3.131s] running build
+[3.131s] running build_py
+[3.133s] running install
+[3.135s] running install_lib
+[3.141s] running install_data
+[3.142s] running install_egg_info
+[3.150s] removing '/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle/lib/python3.10/site-packages/nav2_waypoint_cycle-0.0.0-py3.10.egg-info' (and everything under it)
+[3.151s] Copying ../../build/nav2_waypoint_cycle/nav2_waypoint_cycle.egg-info to /home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle/lib/python3.10/site-packages/nav2_waypoint_cycle-0.0.0-py3.10.egg-info
+[3.155s] running install_scripts
+[3.243s] Installing nav2_waypoint_cycle script to /home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle/lib/nav2_waypoint_cycle
+[3.245s] writing list of installed files to '/home/wheeltec/wheeltec_ros2/build/nav2_waypoint_cycle/install.log'
+[3.350s] Invoked command in '/home/wheeltec/wheeltec_ros2/src/nav2_waypoint_cycle' returned '0': PYTHONPATH=/home/wheeltec/wheeltec_ros2/build/nav2_waypoint_cycle/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/nav2_waypoint_cycle build --build-base /home/wheeltec/wheeltec_ros2/build/nav2_waypoint_cycle/build install --record /home/wheeltec/wheeltec_ros2/build/nav2_waypoint_cycle/install.log --single-version-externally-managed install_data

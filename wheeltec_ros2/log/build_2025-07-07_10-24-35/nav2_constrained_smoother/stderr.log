@@ -1,0 +1,16 @@
+[31mCMake Error at /usr/lib/cmake/Ceres/CeresConfig.cmake:85 (message):
+  Failed to find Ceres - Missing required Ceres dependency: glog.
+Call Stack (most recent call first):
+  /usr/lib/cmake/Ceres/CeresConfig.cmake:249 (ceres_report_not_found)
+  CMakeLists.txt:16 (find_package)
+
+[0m
+[31mCMake Error at CMakeLists.txt:16 (find_package):
+  Found package configuration file:
+
+    /usr/lib/cmake/Ceres/CeresConfig.cmake
+
+  but it set Ceres_FOUND to FALSE so package "Ceres" is considered to be NOT
+  FOUND.
+
+[0m
